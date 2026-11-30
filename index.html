@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ITI Employability Skills MCQ Portal (1st &amp; 2nd Year)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>ITI Employability Skills MCQ Portal</h1>
+        <p>Chapter-wise practice for 1st Year (Chapters 1–12) &amp; 2nd Year (Chapters 1–5)</p>
+    </header>
+
+    <main id="homeView">
+        <div class="toolbar">
+            <div class="filter-group" role="tablist" aria-label="Filter by year">
+                <button type="button" class="tab-btn active" onclick="setFilter('all', this)">All Chapters</button>
+                <button type="button" class="tab-btn" onclick="setFilter('1st', this)">1st Year (1–12)</button>
+                <button type="button" class="tab-btn" onclick="setFilter('2nd', this)">2nd Year (1–5)</button>
+            </div>
+            <input id="searchInput" class="search-box" type="search" placeholder="Search chapter or question..." oninput="renderHome()">
+        </div>
+        <div id="chapterGrid" class="grid"></div>
+    </main>
+    <section id="quizView" class="hidden" aria-live="polite">
+        <div class="quiz-top">
+            <button type="button" class="back-btn" onclick="goHome()">&larr; All Chapters</button>
+            <strong id="activeChapterTitle" class="quiz-title"></strong>
+            <div class="quiz-actions">
+                <span id="scoreDisplay" class="score-pill">Score: 0 / 0</span>
+                <button type="button" class="back-btn" onclick="resetChapter()">Reset</button>
+            </div>
+        </div>
+        <div id="questionsContainer"></div>
+    </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
