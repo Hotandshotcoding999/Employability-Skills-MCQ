@@ -7,7 +7,7 @@ const syllabusData = [
         chapter: "1. Introduction to Employability Skills",
         questions: [
             {
-                q: "1. ________________ are the essential skills, personal qualities and values that enable you to thrive in any workplace.",
+                q: " ________________ are the essential skills, personal qualities and values that enable you to thrive in any workplace.",
                 options: [
                     "Technological skills",
                     "Computer skills",
@@ -18,7 +18,7 @@ const syllabusData = [
                 exp: "Employability skills encompass the core workplace competencies, personal attitudes, teamwork, communication, and adaptability needed to get and succeed in a job across industries[cite: 135, 138, 139]."
             },
             {
-                q: "2. Which is/are not included in employability skills?",
+                q: " Which is/are not included in employability skills?",
                 options: [
                     "Leadership",
                     "Team work",
@@ -29,7 +29,7 @@ const syllabusData = [
                 exp: "Leadership, teamwork, and adaptability are key employability and life skills, whereas being a 'workaholic' is an unhealthy overwork habit rather than a core employability skill[cite: 135, 136, 139]."
             },
             {
-                q: "3. Employability Skills can help you to:",
+                q: " Employability Skills can help you to:",
                 options: [
                     "How to work with a team",
                     "Find a meaningful career path",
@@ -40,7 +40,7 @@ const syllabusData = [
                 exp: "Employability skills support effective teamwork, career planning and growth, and personal self-confidence—making (d) All of the above right[cite: 135, 139]."
             },
             {
-                q: "4. The COVID-19 pandemic has provided an opportunity to accelerate the ____________ learning programme.",
+                q: " The COVID-19 pandemic has provided an opportunity to accelerate the ____________ learning programme.",
                 options: [
                     "Digital",
                     "Classroom",
@@ -51,7 +51,7 @@ const syllabusData = [
                 exp: "During the COVID-19 pandemic, schools, ITIs, and training institutions rapidly expanded digital and online learning tools to continue instruction remotely[cite: 135, 139]."
             },
             {
-                q: "5. Skill development through ____________ is gaining momentum for both domain as well as soft skills.",
+                q: " Skill development through ____________ is gaining momentum for both domain as well as soft skills.",
                 options: [
                     "m-learning",
                     "e-learning",
@@ -62,7 +62,7 @@ const syllabusData = [
                 exp: "E-learning (electronic/online learning) platforms make both technical domain training and soft-skills courses widely accessible[cite: 135, 139]."
             },
             {
-                q: "6. Which of the following is/are not the benefit of e-learning?",
+                q: " Which of the following is/are not the benefit of e-learning?",
                 options: [
                     "Flexibility",
                     "Affordability",
@@ -73,7 +73,7 @@ const syllabusData = [
                 exp: "Flexibility, cost-effectiveness/affordability, and effective use of digital technology are advantages of e-learning, whereas 'limited collaboration' is a drawback rather than a benefit[cite: 135, 136, 139]."
             },
             {
-                q: "7. Which of the following is an example of e-learning?",
+                q: " Which of the following is an example of e-learning?",
                 options: [
                     "Students complete further education by using technology in distance learning.",
                     "Students use social networking for study.",
@@ -84,7 +84,7 @@ const syllabusData = [
                 exp: "Matched to the printed answer key for Q7: (a) Students complete further education by using technology in distance learning[cite: 136, 139]."
             },
             {
-                q: "8. Self-study is a method of learning where",
+                q: " Self-study is a method of learning where",
                 options: [
                     "teachers take charge of their students studying outside of the classroom, without direct supervision.",
                     "students take charge of their own studying outside of the classroom, without direct supervision.",
@@ -95,7 +95,7 @@ const syllabusData = [
                 exp: "In self-study, learners take personal responsibility for managing their own study schedule and understanding outside class without direct teacher supervision[cite: 136, 139]."
             },
             {
-                q: "9. Learning received online with the use of",
+                q: " Learning received online with the use of",
                 options: [
                     "Computers",
                     "Smartphones",
@@ -106,7 +106,7 @@ const syllabusData = [
                 exp: "Online learning can be accessed across computers, smartphones, and tablets—so (d) All of the above is correct[cite: 136, 139]."
             },
             {
-                q: "10. ASEEM stands for",
+                q: " ASEEM stands for",
                 options: [
                     "Aatamanirbhar Skilled Employer Employee Mapping",
                     "Aatamanirbhar Skilled Employee Employer Map",
@@ -117,7 +117,7 @@ const syllabusData = [
                 exp: "ASEEM stands for Aatamanirbhar Skilled Employee Employer Mapping, a portal initiative connecting skilled workforce talent with job opportunities[cite: 136, 137, 139]."
             },
             {
-                q: "11. NASSCOM stands for",
+                q: " NASSCOM stands for",
                 options: [
                     "National Associate of Software and Service Companies",
                     "National Association of Software and Service Company",
@@ -128,7 +128,7 @@ const syllabusData = [
                 exp: "NASSCOM stands for National Association of Software and Service Companies (matched to option (d) in the printed key)[cite: 137, 139]."
             },
             {
-                q: "12. The COVID-19 pandemic has accelerated the trend(s):",
+                q: " The COVID-19 pandemic has accelerated the trend(s):",
                 options: [
                     "remote work",
                     "Excessive use of e-commerce sites",
@@ -139,7 +139,7 @@ const syllabusData = [
                 exp: "The pandemic accelerated remote/digital work, online shopping/e-commerce, and workplace automation—so (d) All of these applies[cite: 137, 139]."
             },
             {
-                q: "13. Which of the following do(es) not come under soft skills?",
+                q: " Which of the following do(es) not come under soft skills?",
                 options: [
                     "Effective communication",
                     "Self-motivation",
@@ -150,7 +150,7 @@ const syllabusData = [
                 exp: "Communication, self-motivation, and problem-solving confidence are soft/interpersonal skills, whereas technical/domain knowledge is a hard/technical skill[cite: 137, 139]."
             },
             {
-                q: "14. Sectors that are in high demand in the post-Covid are:",
+                q: " Sectors that are in high demand in the post-Covid are:",
                 options: [
                     "Healthcare",
                     "OTT",
@@ -161,13 +161,13 @@ const syllabusData = [
                 exp: "Healthcare services, digital/OTT media, and e-commerce/e-retail saw strong growth and demand—making (d) All of these right[cite: 137, 139]."
             },
             {
-                q: "15. 21st Century skill is broken into ____________ categories.",
+                q: " 21st Century skill is broken into ____________ categories.",
                 options: ["Two", "Three", "Ten", "Twelve"],
                 answer: 1,
                 exp: "Matched to the printed answer key for Q15: (b) Three (learning skills, literacy skills, and life skills)[cite: 135, 136, 137, 139]."
             },
             {
-                q: "16. Learning skills teaches students about the",
+                q: " Learning skills teaches students about the",
                 options: [
                     "Four C's",
                     "IMT",
@@ -178,7 +178,7 @@ const syllabusData = [
                 exp: "21st-century learning skills cover the Four C's: Critical thinking, Creativity, Collaboration, and Communication[cite: 135, 137, 139]."
             },
             {
-                q: "17. Which of the following does not come under the 4 C's of 21st Century Skills?",
+                q: " Which of the following does not come under the 4 C's of 21st Century Skills?",
                 options: [
                     "Critical thinking",
                     "Creativity",
@@ -189,7 +189,7 @@ const syllabusData = [
                 exp: "The Four C's are Critical thinking, Creativity, Collaboration, and Communication—not 'Calculation'[cite: 135, 137, 139]."
             },
             {
-                q: "18. Leadership is a",
+                q: " Leadership is a",
                 options: [
                     "Learning skill",
                     "Literacy skill",
@@ -200,7 +200,7 @@ const syllabusData = [
                 exp: "Leadership—motivating and guiding a team toward a goal—is classified under 21st-century life skills (FLIPS)[cite: 136, 137, 139]."
             },
             {
-                q: "19. Creativity is the",
+                q: " Creativity is the",
                 options: [
                     "Learning skill",
                     "Literacy skill",
@@ -211,7 +211,7 @@ const syllabusData = [
                 exp: "Creativity ('thinking outside the box') is one of the Four C's under 21st-century learning skills[cite: 135, 137, 139]."
             },
             {
-                q: "20. Which of the following is/are not the literacy skill?",
+                q: " Which of the following is/are not the literacy skill?",
                 options: [
                     "Information",
                     "Media",
@@ -222,7 +222,7 @@ const syllabusData = [
                 exp: "Information, media, and technology (IMT) make up literacy skills, whereas critical thinking belongs to learning skills (the Four C's)[cite: 135, 137, 139]."
             },
             {
-                q: "21. Which of the options is not an Employability Skill?",
+                q: " Which of the options is not an Employability Skill?",
                 options: [
                     "Good runner",
                     "Good interview skill",
@@ -233,7 +233,7 @@ const syllabusData = [
                 exp: "Interview skills, communication skills, and quick learning support workplace readiness, whereas being a 'good runner' is a physical/athletic trait rather than an employability skill[cite: 137, 138, 139]."
             },
             {
-                q: "22. An employee is someone who ____________",
+                q: " An employee is someone who ____________",
                 options: [
                     "Goes to school to study",
                     "Does not work",
@@ -244,7 +244,7 @@ const syllabusData = [
                 exp: "An employee is a person hired by an employer to perform work in exchange for wages or a salary[cite: 138, 139]."
             },
             {
-                q: "23. Which are the two skills needed for good career growth?",
+                q: " Which are the two skills needed for good career growth?",
                 options: [
                     "Singing",
                     "Dancing",
@@ -255,7 +255,7 @@ const syllabusData = [
                 exp: "Combining trade/technical skills with employability skills (communication, teamwork, problem-solving, and adaptability) supports strong career growth[cite: 138, 139]."
             },
             {
-                q: "24. Gopi is always willing to learn and improve in his work. He has ____________",
+                q: " Gopi is always willing to learn and improve in his work. He has ____________",
                 options: [
                     "Love",
                     "Certificates",
@@ -266,7 +266,7 @@ const syllabusData = [
                 exp: "A growth mindset is the belief that abilities and skills can be developed through continuous learning, effort, and improvement[cite: 138, 139]."
             },
             {
-                q: "25. The meaning of Employability Skills are ____________",
+                q: " The meaning of Employability Skills are ____________",
                 options: [
                     "Skills to get a job",
                     "Skills to be a good employee",
@@ -277,7 +277,7 @@ const syllabusData = [
                 exp: "Employability skills help you land a job, perform effectively as an employee, and communicate well at work—so (d) All of the above is right[cite: 138, 139]."
             },
             {
-                q: "26. When we learn something online, it is called",
+                q: " When we learn something online, it is called",
                 options: [
                     "Unlearning",
                     "Teaching",
@@ -288,7 +288,7 @@ const syllabusData = [
                 exp: "Learning delivered electronically over the internet or digital devices is called e-learning[cite: 138, 139]."
             },
             {
-                q: "27. The benefits of learning online are ____________",
+                q: " The benefits of learning online are ____________",
                 options: [
                     "We can learn any time and from anywhere",
                     "Become friends with our classmates",
@@ -299,7 +299,7 @@ const syllabusData = [
                 exp: "Online learning offers anytime, anywhere access so learners can study at a convenient time and location[cite: 138, 139]."
             },
             {
-                q: "28. Which of these is an employability skills portal?",
+                q: " Which of these is an employability skills portal?",
                 options: [
                     "Facebook",
                     "Bharat skills",
@@ -310,7 +310,7 @@ const syllabusData = [
                 exp: "Bharat Skills is the official skill-training portal hosting ITI/CTS curricula, question banks, and employability skills learning resources[cite: 138, 139]."
             },
             {
-                q: "29. Ram works as a fitter in a company. He wants to upgrade his trade skills and employability skills in his free time. What should he do?",
+                q: " Ram works as a fitter in a company. He wants to upgrade his trade skills and employability skills in his free time. What should he do?",
                 options: [
                     "Play sports",
                     "Watch news",
@@ -321,7 +321,7 @@ const syllabusData = [
                 exp: "Enrolling in relevant online or offline upskilling courses helps a worker build trade and employability skills without leaving their current job[cite: 138, 139]."
             },
             {
-                q: "30. Zeena wants to enroll for e-learning course. The most important thing she needs are ____________",
+                q: " Zeena wants to enroll for e-learning course. The most important thing she needs are ____________",
                 options: [
                     "Books",
                     "Paper & Pen",
@@ -332,7 +332,7 @@ const syllabusData = [
                 exp: "Taking an online/e-learning course requires a digital device—such as a mobile phone, tablet, or computer—with internet access[cite: 138, 139]."
             },
             {
-                q: "31. In today's times, ____________ skills has become a basic skill requirement in many jobs.",
+                q: " In today's times, ____________ skills has become a basic skill requirement in many jobs.",
                 options: [
                     "Acting",
                     "Digital",
@@ -343,7 +343,7 @@ const syllabusData = [
                 exp: "Digital skills (using computers, smartphones, email, and digital tools) are now a standard requirement across modern workplaces[cite: 138, 139]."
             },
             {
-                q: "32. \"____________ jobs help to reduce pollution, preserve the environment and the planet.\"",
+                q: " \"____________ jobs help to reduce pollution, preserve the environment and the planet.\"",
                 options: [
                     "Software",
                     "Hardware",
@@ -354,7 +354,7 @@ const syllabusData = [
                 exp: "Green jobs contribute to preserving environmental quality, reducing emissions/pollution, and supporting sustainable energy and resource conservation[cite: 139]."
             },
             {
-                q: "33. Green Jobs are important because ____________",
+                q: " Green Jobs are important because ____________",
                 options: [
                     "They help protect the environment",
                     "They make more pollution",
@@ -365,7 +365,7 @@ const syllabusData = [
                 exp: "Green jobs support environmental protection, sustainability, and cleaner resource use[cite: 139]."
             },
             {
-                q: "34. Geetha has just completed her education. She joined a basic English course to improve her ____________ skills.",
+                q: " Geetha has just completed her education. She joined a basic English course to improve her ____________ skills.",
                 options: [
                     "Dancing",
                     "Fighting",
@@ -376,7 +376,7 @@ const syllabusData = [
                 exp: "Taking a basic English course builds communication skills that are valuable in interviews and workplace interactions[cite: 139]."
             },
             {
-                q: "35. Ram is planning to start his own business. Which option would you suggest?",
+                q: " Ram is planning to start his own business. Which option would you suggest?",
                 options: [
                     "Online retail",
                     "Audio cassette shop",
@@ -394,367 +394,781 @@ const syllabusData = [
         chapter: "2. Constitutional Values - Citizenship",
         questions: [
             {
-                q: "Values and ethics helps us to build good _____ .",
-                options: ["Games", "Behavior", "Rent", "Studies"],
-                answer: 1,
-                exp: "Values and ethics guide how we treat people, make decisions, and act at home or at work. Practicing strong moral principles naturally shapes respectful and positive behavior."
-            },
-
-            {
-                q: "Indian constitution is a set of _____ of our country.",
-                options: ["Laws and rules", "Tools", "Keys", "Watch"],
-                answer: 0,
-                exp: "The Constitution of India is the supreme legal framework that defines the fundamental laws, rules, rights, and duties governing the nation and its citizens."
-            },
-
-            {
-                q: "Addition of harmful smoke, gases and chemicals to the environment in large quantities is called :",
-                options: ["Air", "Pollution", "Storm", "Wind"],
-                answer: 1,
-                exp: "Pollution occurs when harmful substances like smoke, toxic gases, or industrial chemicals contaminate the natural environment and make it unsafe for living beings."
-            },
-
-            {
-                q: "Values decide the _____ of a person.",
-                options: ["Character", "Home", "System", "Laptop"],
-                answer: 0,
-                exp: "Personal values such as honesty, respect, and responsibility shape a person's inner qualities and moral integrity, which together define their character."
-            },
-
-            {
-                q: "It is not good to forward _____ on social media.",
-                options: ["Fake news", "Greetings", "Songs", "Messages"],
-                answer: 0,
-                exp: "Forwarding unverified or false information (fake news) spreads panic, misunderstanding, and harm in society. Responsible digital citizens verify facts before sharing."
-            },
-
-            {
-                q: "Rita found somone's purse in the office. She gives it to the office manager. This shows that she has :",
-                options: ["Pillar", "Honesty", "Friendship", "Anger"],
-                answer: 1,
-                exp: "Returning lost property instead of keeping it demonstrates truthfulness, trustworthiness, and moral integrity, which are core qualities of honesty."
-            },
-
-            {
-                q: "Scientists are warning us that the rise in earth's temperature causes :",
-                options: ["Land sliding", "Warm", "Destroy", "Global warming"],
+                q: " The set of rules which govern a person's behaviour is known as __________",
+                options: ["morals", "motivators", "cultures", "ethics"],
                 answer: 3,
-                exp: "The long-term increase in Earth's average surface temperature due to greenhouse gas emissions is known as global warming, leading to climate shifts and melting ice caps."
+                exp: "Ethics are principles and standards of conduct that govern how a person behaves and makes decisions in personal and professional life[cite: 139, 147, 148]."
             },
-
             {
-                q: "The Constitution of India is also called as :",
-                options: ["Bharatiya Academy", "Bhartiya Samvidhan", "Newspaper", "Novel"],
-                answer: 1,
-                exp: "In Hindi and Indian constitutional terminology, the Constitution of India is officially referred to as the 'Bhartiya Samvidhan'."
-            },
-
-            {
-                q: "Mr Johnson wants to employ an 8 year old girl for household work. In India we prohibit that because It is :",
-                options: ["General", "Right against exploitation", "Neutral", "Police"],
-                answer: 1,
-                exp: "The Indian Constitution guarantees the Fundamental Right against Exploitation, which strictly prohibits child labor and protects children from abuse and forced work."
-            },
-
-            {
-                q: "A person who respects and follows the law of a country is a :",
-                options: ["Bad Employee", "Business person", "Responsible Citizen", "Small Kid"],
-                answer: 2,
-                exp: "Obeying national laws, respecting public rules, and fulfilling civic duties are the defining traits of a responsible citizen."
-            },
-
-            {
-                q: "We have freedom to go to temple, church or mosque for prayer. This pillar of character is called :",
-                options: ["Cheating", "Honesty", "Responsibility", "Respect"],
+                q: " ____________ are beliefs about what is right and wrong or good or bad.",
+                options: ["morals", "motivators", "cultures", "ethics"],
                 answer: 3,
-                exp: "Allowing and honoring everyone's right to practice their own faith without discrimination reflects mutual respect, a key constitutional and character pillar."
+                exp: "Matched to the printed answer key for Q2: (d) ethics (following your textbook's answer key for this item)[cite: 139, 147, 148]."
             },
-
             {
-                q: "Cutting down of trees for farming and housing purpose is called :",
-                options: ["Deforestation", "Forest", "Destiny", "Land"],
-                answer: 0,
-                exp: "Clearing forests and cutting down large numbers of trees to make land available for agriculture, roads, or housing is called deforestation."
-            },
-
-            {
-                q: "Releasing chemicals, waste, plastics into water is called :",
-                options: ["Land pollution", "Sound pollution", "Water Pollution", "Air pollution"],
-                answer: 2,
-                exp: "Dumping industrial chemicals, sewage, and plastic waste into rivers, lakes, or oceans contaminates water bodies and causes water pollution."
-            },
-
-            {
-                q: "India is a Sovereign country. That means it can make its own :",
-                options: ["State", "Money", "Election", "Rules and Decisions"],
+                q: " ____________ can be defined as standards of behaviour.",
+                options: ["Motivators", "Cultures", "Ethics", "Values"],
                 answer: 3,
-                exp: "Sovereignty means India is completely independent and has supreme authority to govern itself and make its own laws, rules, and decisions without external control."
+                exp: "Values represent core standards, priorities, and principles that shape how individuals judge what is important and guide their behavior[cite: 139, 147, 148]."
             },
-
             {
-                q: "Shyam avoids the use of plastic and chemical fertilizers. He is following :",
-                options: ["Green lifestyle", "Busy lifestyle", "Modern lifestyle", "None"],
+                q: " Likes and dislikes are the examples of values.",
+                options: ["True", "False"],
                 answer: 0,
-                exp: "Reducing plastic waste and avoiding harmful chemicals protects soil, water, and nature, which are key habits of an eco-friendly green lifestyle."
+                exp: "Matched to the printed answer key for Q4: (a) True (personal preferences and dislikes are treated as examples of values in this chapter's exercise)[cite: 140, 147, 148]."
             },
-
             {
-                q: "What is the supreme law of India that defines the framework of fundamental political principles, rights, and duties?",
+                q: " ____________ refers to certain behaviours and beliefs that are shared within specific cultures and social groups.",
                 options: [
-                    "The Indian Penal Code",
-                    "The Constitution of India",
-                    "The Factories Act",
-                    "The Companies Act"
-                ],
-                answer: 1,
-                exp: "The Constitution of India is the supreme legal document establishing governance, Fundamental Rights, and Fundamental Duties."
-            },
-
-            {
-                q: "When did the Constitution of India come into effect?",
-                options: [
-                    "15th August 1947",
-                    "26th November 1949",
-                    "26th January 1950",
-                    "2nd October 1950"
+                    "Personal values",
+                    "Moral values",
+                    "Social values",
+                    "Ethical values"
                 ],
                 answer: 2,
-                exp: "Adopted on 26th November 1949, the Constitution came into force on 26th January 1950 (celebrated as Republic Day)."
+                exp: "Social values are shared norms, behaviors, and beliefs held within a society, community, or cultural group[cite: 140, 147, 148]."
             },
-
             {
-                q: "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+                q: " Ethics refers to a ____________ that guides an individual while dealing with others.",
                 options: [
-                    "Dr. Rajendra Prasad",
-                    "Dr. B. R. Ambedkar",
-                    "Jawaharlal Nehru",
-                    "Sardar Vallabhbhai Patel"
+                    "code",
+                    "conduct",
+                    "code of conduct",
+                    "rules of conduct"
                 ],
-                answer: 1,
-                exp: "Dr. B. R. Ambedkar chaired the Drafting Committee of the Constituent Assembly."
+                answer: 2,
+                exp: "Ethics provides a code of conduct—guiding principles of fairness, honesty, and respect—when interacting with coworkers, clients, and society[cite: 140, 147, 148]."
             },
-
             {
-                q: "What does the Preamble of the Indian Constitution declare India to be?",
+                q: " Ethics in compliance means",
                 options: [
-                    "Sovereign, Socialist, Secular, Democratic, Republic",
-                    "Monarchy with hereditary rule",
-                    "Theocratic state with one official religion",
-                    "Confederation without central law"
+                    "it is about obeying and adhering to rules and authority.",
+                    "it deals with the moral principles behind the operation and regulation of marketing.",
+                    "it deals with the duties of a company to ensure that products and production processes do not cause harm.",
+                    "None of the above"
                 ],
                 answer: 0,
-                exp: "The Preamble declares India a Sovereign, Socialist, Secular, Democratic Republic securing justice, liberty, equality, and fraternity."
+                exp: "Compliance ethics focuses on following laws, workplace rules, safety regulations, and established policies faithfully[cite: 141, 147, 148]."
             },
-
             {
-                q: "Which value in the Preamble ensures equal treatment and opportunity for all citizens without discrimination?",
+                q: " Values which demoralize and undermine the human growth and development can be termed as__________.",
                 options: [
-                    "Equality",
-                    "Monopoly",
-                    "Partiality",
-                    "Privilege"
+                    "Aesthetic values",
+                    "Democratic values",
+                    "Dis-values",
+                    "Intrinsic values"
                 ],
-                answer: 0,
-                exp: "Equality guarantees equal status, equal protection of the law, and equal opportunity without discrimination."
+                answer: 2,
+                exp: "Negative or harmful attitudes and behaviors that work against human dignity, growth, and well-being are termed dis-values[cite: 141, 147, 148]."
             },
-
             {
-                q: "What does 'Secular' mean in the Indian Constitution?",
+                q: " It is important to have a good ____________ to be successful in your career.",
                 options: [
-                    "The State favors one majority religion",
-                    "The State has no official religion and treats all religions with equal respect",
-                    "Religious freedom is banned",
-                    "Only religious leaders can vote"
+                    "Appearance",
+                    "Attendance",
+                    "Attitude",
+                    "Respect"
                 ],
-                answer: 1,
-                exp: "Secularism means the State remains neutral toward religions and protects every citizen's freedom of conscience and faith."
+                answer: 2,
+                exp: "A positive, proactive attitude toward learning, challenges, and teamwork strongly supports career growth and workplace success[cite: 141, 147, 148]."
             },
-
             {
-                q: "Fraternity in the Constitution promotes:",
+                q: " Strong ____________ means you have a high sense of moral and ethical behaviour that earns respect of others.",
                 options: [
-                    "A sense of brotherhood, unity, and dignity among all citizens",
-                    "Division between different regions",
-                    "Discrimination based on language",
-                    "Ignoring community welfare"
-                ],
-                answer: 0,
-                exp: "Fraternity fosters harmony, mutual respect, national unity, and the dignity of every individual."
-            },
-
-            {
-                q: "How many Fundamental Rights are currently recognized in the Constitution of India?",
-                options: [
-                    "5",
-                    "6",
-                    "7",
-                    "10"
-                ],
-                answer: 1,
-                exp: "There are 6 Fundamental Rights: Right to Equality, Right to Freedom, Right against Exploitation, Right to Freedom of Religion, Cultural and Educational Rights, and Right to Constitutional Remedies."
-            },
-
-            {
-                q: "Which Fundamental Right prohibits human trafficking, forced labor, and child labor in hazardous jobs?",
-                options: [
-                    "Right to Equality",
-                    "Right against Exploitation",
-                    "Cultural and Educational Rights",
-                    "Right to Freedom of Religion"
-                ],
-                answer: 1,
-                exp: "Articles 23 and 24 under the Right against Exploitation prohibit forced labor and hazardous employment of children under 14."
-            },
-
-            {
-                q: "Which part of the Indian Constitution contains Fundamental Duties?",
-                options: [
-                    "Part II",
-                    "Part III",
-                    "Part IV",
-                    "Part IV-A (Article 51A)"
+                    "Cooperation",
+                    "Confidence",
+                    "Attitude",
+                    "Character"
                 ],
                 answer: 3,
-                exp: "Fundamental Duties of citizens are listed in Part IV-A under Article 51A."
+                exp: "Strong character reflects consistent moral integrity, honesty, and ethical conduct that builds trust and respect from others[cite: 141, 147, 148]."
             },
-
             {
-                q: "Protecting forests, lakes, rivers, and wildlife is a:",
+                q: " ____________ is essential at work because you must be able to work with others, especially if you don't always agree with them.",
                 options: [
-                    "Fundamental Duty of every citizen",
-                    "Optional hobby only for forest officers",
-                    "Commercial tax rule",
-                    "Private company policy"
-                ],
-                answer: 0,
-                exp: "Article 51A(g) makes it a Fundamental Duty of every citizen to protect and improve the natural environment."
-            },
-
-            {
-                q: "Respecting the National Flag and the National Anthem is:",
-                options: [
-                    "A Fundamental Duty of every Indian citizen",
-                    "Required only for government employees",
-                    "Optional during national events",
-                    "A local municipal rule"
-                ],
-                answer: 0,
-                exp: "Article 51A(a) requires every citizen to abide by the Constitution and respect its ideals, institutions, the National Flag, and the National Anthem."
-            },
-
-            {
-                q: "What is the minimum voting age for a citizen in India?",
-                options: [
-                    "16 years",
-                    "18 years",
-                    "21 years",
-                    "25 years"
+                    "Communication",
+                    "Cooperation",
+                    "Honesty",
+                    "Integrity"
                 ],
                 answer: 1,
-                exp: "Under Universal Adult Suffrage (Article 326), every Indian citizen aged 18 or above is eligible to register and vote."
+                exp: "Cooperation enables team members to collaborate constructively and reach shared goals even when opinions or approaches differ[cite: 141, 147, 148]."
             },
-
             {
-                q: "Safeguarding public property and abjuring (giving up) violence is part of:",
+                q: " ____________ skills such as writing, speaking and body language are important work ethics so that you can be clear in your messages to others.",
                 options: [
-                    "Fundamental Duties",
-                    "Emergency powers",
-                    "Tax exemptions",
-                    "Trade union bylaws"
+                    "Communication",
+                    "Cooperation",
+                    "Honesty",
+                    "Integrity"
                 ],
                 answer: 0,
-                exp: "Article 51A(i) directs citizens to safeguard public property and reject violence."
+                exp: "Clear verbal, written, and non-verbal communication prevents misunderstandings and ensures instructions and ideas are shared accurately at work[cite: 141, 147, 148]."
             },
-
             {
-                q: "How does a responsible citizen apply constitutional values in daily workplace life?",
+                q: " You are a person with a high level of ____________ if you stand by your values even if others put pressure on you to do something that is wrong or if they make fun of you.",
                 options: [
-                    "By treating coworkers with dignity, following safety/legal rules, and working honestly",
-                    "By discriminating against teammates from other regions",
-                    "By damaging workshop tools and public transport",
-                    "By ignoring workplace safety guidelines"
+                    "Communication",
+                    "Cooperation",
+                    "Honesty",
+                    "Integrity"
                 ],
-                answer: 0,
-                exp: "Practicing fairness, non-discrimination, honesty, and respect for rules brings constitutional values into everyday work."
+                answer: 3,
+                exp: "Integrity means staying true to honest and ethical principles even under peer pressure or difficult circumstances[cite: 141, 147, 148]."
             },
-
-            // --- Extra Exam-Practice Questions (Q16–Q22) ---
             {
-                q: "Which Fundamental Right allows citizens to move the Supreme Court or High Courts to enforce their Fundamental Rights?",
+                q: " If you don't have ____________, you can really get in trouble for lying, cheating or deceiving others.",
                 options: [
-                    "Right to Constitutional Remedies (Article 32)",
-                    "Right to Property",
-                    "Right to Leisure",
-                    "Right to Trade Monopoly"
+                    "Communication",
+                    "Cooperation",
+                    "Honesty",
+                    "Integrity"
                 ],
-                answer: 0,
-                exp: "Article 32 (Right to Constitutional Remedies), which Dr. B. R. Ambedkar called the 'heart and soul' of the Constitution, empowers citizens to seek legal enforcement of their rights."
+                answer: 2,
+                exp: "Honesty involves truthfulness and openness; lying, cheating, or deceiving others damages trust and leads to serious consequences[cite: 141, 147, 148]."
             },
             {
-                q: "Which constitutional value means people elect their representatives and the government is accountable to the citizens?",
+                q: " If you can keep things at work in order and have a neat workplace, then you have great ____________.",
                 options: [
-                    "Democratic",
-                    "Autocratic",
-                    "Hereditary",
-                    "Colonial"
-                ],
-                answer: 0,
-                exp: "In a democracy, sovereignty rests with the people who elect representatives through free and fair elections."
-            },
-            {
-                q: "What does 'Republic' signify in the Indian Constitution?",
-                options: [
-                    "The Head of State (President) is elected rather than a hereditary monarch",
-                    "Rule by a royal family",
-                    "Rule without a written constitution",
-                    "No elections are held"
-                ],
-                answer: 0,
-                exp: "A republic has an elected Head of State (the President of India) for a fixed term rather than a hereditary ruler."
-            },
-            {
-                q: "Developing scientific temper, humanism, and the spirit of inquiry and reform is:",
-                options: [
-                    "A Fundamental Duty under Article 51A(h)",
-                    "Forbidden by law",
-                    "Only for university professors",
-                    "A traffic regulation"
-                ],
-                answer: 0,
-                exp: "Article 51A(h) encourages rational thinking, scientific inquiry, humanism, and continuous improvement."
-            },
-            {
-                q: "Right to Education (Article 21A) guarantees free and compulsory education for children aged:",
-                options: [
-                    "3 to 5 years",
-                    "6 to 14 years",
-                    "15 to 18 years",
-                    "18 to 25 years"
+                    "Loyalty",
+                    "Organizational Skills",
+                    "Productivity",
+                    "Respect"
                 ],
                 answer: 1,
-                exp: "Article 21A makes free and compulsory education a Fundamental Right for all children between 6 and 14 years of age."
+                exp: "Keeping tools, files, and work areas tidy and well-ordered demonstrates strong organizational skills and supports safe, efficient work[cite: 141, 147, 148]."
             },
             {
-                q: "Which action best reflects environmental citizenship in an ITI workshop or office?",
+                q: " It is always important to ____________ yourself, others and the place where you work.",
                 options: [
-                    "Switching off idle lights/equipment, saving water, and segregating e-waste/scrap properly",
-                    "Leaving machines running overnight unnecessarily",
-                    "Dumping chemical or battery waste in open drains",
-                    "Wasting printing paper daily"
+                    "Appearance",
+                    "Cooperate",
+                    "Communicate",
+                    "Respect"
                 ],
-                answer: 0,
-                exp: "Conserving energy and water and disposing of scrap or e-waste responsibly puts environmental duty into practice."
+                answer: 3,
+                exp: "Showing respect for yourself, colleagues, and your workplace environment builds a healthy, safe, and cooperative work culture[cite: 142, 147, 148]."
             },
             {
-                q: "Why are rights and duties considered two sides of the same coin for a citizen?",
+                q: " If you have ____________, you will be a trusted person because they will see that you are committed to your company.",
                 options: [
-                    "Enjoying rights requires every citizen to respect others' rights and fulfill civic duties",
-                    "Duties cancel out all rights",
-                    "Rights exist without any responsibility",
-                    "Only one person has rights while others only have duties"
+                    "Loyalty",
+                    "Organizational Skills",
+                    "Productivity",
+                    "Respect"
                 ],
                 answer: 0,
-                exp: "One citizen's right to freedom, equality, and safety is protected when fellow citizens uphold their corresponding duties."
+                exp: "Loyalty and reliability show dedication to your responsibilities and team, earning long-term trust[cite: 142, 147, 148]."
+            },
+            {
+                q: " ____________ work ethic is important because when you are at work, you are expected to perform your duties without wasting time or getting paid for doing very little.",
+                options: [
+                    "Loyalty",
+                    "Organizational Skills",
+                    "Productivity",
+                    "Respect"
+                ],
+                answer: 2,
+                exp: "Productivity focuses on using time and resources effectively to complete assigned tasks steadily and reliably[cite: 142, 147, 148]."
+            },
+            {
+                q: " Some jobs cannot be done alone and some can be done much better and faster if you possess the quality of ____________",
+                options: [
+                    "Responsibility",
+                    "Respect",
+                    "Teamwork",
+                    "Cooperation"
+                ],
+                answer: 2,
+                exp: "Teamwork combines complementary strengths and shared effort to solve problems and finish tasks more effectively[cite: 142, 147, 148]."
+            },
+            {
+                q: " Having ____________ means you can be trusted to do what you are expected to do at work.",
+                options: [
+                    "Responsibility",
+                    "Respect",
+                    "Teamwork",
+                    "Cooperation"
+                ],
+                answer: 0,
+                exp: "Taking responsibility means owning your duties, following through on commitments, and being accountable for your work[cite: 142, 147, 148]."
+            },
+            {
+                q: " It is important to dress appropriately for work and have good personal hygiene including brushing teeth, wearing deodorant (but not strong perfume or cologne) and having neat hair.",
+                options: [
+                    "Appearance",
+                    "Attendance",
+                    "Attitude",
+                    "Respect"
+                ],
+                answer: 0,
+                exp: "Appropriate work attire, grooming, and personal hygiene reflect professionalism and positive workplace appearance[cite: 142, 147, 148]."
+            },
+            {
+                q: " A written statement of policies and principles that guides the behaviour of all employees is called",
+                options: [
+                    "code of ethics",
+                    "word of ethics",
+                    "ethical dilemma",
+                    "None of the above"
+                ],
+                answer: 0,
+                exp: "An organization's written code of ethics outlines expected standards of conduct, integrity, and compliance for all employees[cite: 142, 147, 148]."
+            },
+            {
+                q: " The term ____________ refers to principles, values and beliefs that define right and wrong behaviour.",
+                options: [
+                    "Customer satisfaction",
+                    "Empowerment",
+                    "Innovation",
+                    "Ethics"
+                ],
+                answer: 3,
+                exp: "Ethics defines moral principles, values, and beliefs regarding right and wrong conduct[cite: 142, 147, 148]."
+            },
+            {
+                q: " Ethics are moral principles and values which",
+                options: [
+                    "Guide a firm's behavior",
+                    "Govern the actions of an individual",
+                    "Provide employees with rules on how to behave",
+                    "Are legally enforceable"
+                ],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q24: (b) Govern the actions of an individual[cite: 142, 147, 148]."
+            },
+            {
+                q: " ____________ are beliefs and attitudes we have that can actually conflict with our ethical decisions.",
+                options: [
+                    "Morals",
+                    "Principles",
+                    "Virtues",
+                    "Values"
+                ],
+                answer: 3,
+                exp: "Personal values and preferences can sometimes pull in competing directions during ethical choices[cite: 143, 147, 148]."
+            },
+            {
+                q: " Ethics is always Absolute.",
+                options: ["True", "False"],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q26: (b) False[cite: 143, 147, 148]."
+            },
+            {
+                q: " Ethics is populism.",
+                options: ["True", "False"],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q27: (b) False (doing what is ethically right is based on principle rather than mere popularity)[cite: 143, 147, 148]."
+            },
+            {
+                q: " A constitution is the ____________ for a state.",
+                options: [
+                    "Note book",
+                    "Rule book",
+                    "Drawing book",
+                    "Practice book"
+                ],
+                answer: 1,
+                exp: "A constitution serves as the fundamental rule book establishing how a state is governed, the powers of institutions, and the rights and duties of citizens[cite: 143, 147, 148]."
+            },
+            {
+                q: " The Constitution of India came into force on 26th January,____________.",
+                options: ["1949", "1947", "1950", "1955"],
+                answer: 2,
+                exp: "The Constitution of India came into force on 26 January 1950, celebrated each year as Republic Day[cite: 143, 147, 148]."
+            },
+            {
+                q: " Which of the following words indicates that \"People have the Supreme right to make decisions\" in our preamble?",
+                options: [
+                    "Republic",
+                    "Sovereign",
+                    "Secular",
+                    "Equality"
+                ],
+                answer: 1,
+                exp: "'Sovereign' in the Preamble means India is an independent state with supreme authority over its own internal and external affairs[cite: 143, 147, 148]."
+            },
+            {
+                q: " In the constitution of India, the Fundamental Rights",
+                options: [
+                    "Formed a part of the original constitution",
+                    "Were added by the fourth amendment",
+                    "Were added by the parliament in 1952",
+                    "Were added under the Forty Second amendment"
+                ],
+                answer: 0,
+                exp: "Fundamental Rights (Part III of the Constitution) were part of the original Constitution of India adopted on 26 January 1950[cite: 143, 147, 148]."
+            },
+            {
+                q: " Which of the following statement(s) is/are correct? 1. The Indian Constitution embodies the positive concept of secularism. 2. A democratic polity, as stipulated in the Preamble, is based on the doctrine of popular sovereignty. 3. The term 'democratic' used in the Preamble, embraces only political and social democracy.",
+                options: [
+                    "Only 1",
+                    "Both 1 and 2",
+                    "Both 1 and 3",
+                    "Both 2 and 3"
+                ],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q32: (b) Both 1 and 2[cite: 142, 143, 147, 148]."
+            },
+            {
+                q: " Freedom of religion is guaranteed by:",
+                options: [
+                    "The Preamble",
+                    "Convention",
+                    "Fundamental Rights",
+                    "Directive Principles"
+                ],
+                answer: 2,
+                exp: "Right to Freedom of Religion (Articles 25–28) is guaranteed as a Fundamental Right under Part III of the Constitution of India[cite: 142, 143, 147, 148]."
+            },
+            {
+                q: " At present how many Fundamental Duties are in the Constitution of India?",
+                options: ["6", "7", "10", "11"],
+                answer: 3,
+                exp: "Ten Fundamental Duties were originally added by the 42nd Amendment (1976) and an 11th duty (regarding education for children aged 6–14) was added by the 86th Amendment (2002), making 11 Fundamental Duties[cite: 142, 143, 147, 148]."
+            },
+            {
+                q: " 'Equality before law' in India is derived from",
+                options: [
+                    "Case Law",
+                    "Political Conventions",
+                    "Constitution",
+                    "Gandhian Philosophy"
+                ],
+                answer: 2,
+                exp: "'Equality before law and the equal protection of the laws' is enshrined directly in Article 14 of the Constitution of India[cite: 143, 147, 148]."
+            },
+            {
+                q: " The success of democracy depends upon the",
+                options: [
+                    "Right to criticize",
+                    "Right to association",
+                    "Right to personal liberty",
+                    "Right to property"
+                ],
+                answer: 2,
+                exp: "Matched to the printed answer key for Q36: (c) Right to personal liberty[cite: 144, 147, 148]."
+            },
+            {
+                q: " The essential feature of democracy is giving prominence to the:",
+                options: [
+                    "Executive",
+                    "Judiciary",
+                    "Citizen",
+                    "Civil Society"
+                ],
+                answer: 2,
+                exp: "In a democracy, power and sovereignty rest with the citizens—who participate in governance and elect their representatives[cite: 144, 147, 148]."
+            },
+            {
+                q: " In the Constitution of India, the 'Right to Constitutional Remedies' has been provided in Article ____________.",
+                options: ["30", "31", "32", "35"],
+                answer: 2,
+                exp: "Article 32 grants citizens the Fundamental Right to move the Supreme Court to enforce their Fundamental Rights[cite: 144, 147, 148]."
+            },
+            {
+                q: " The Preamble to our Constitution makes no mention of",
+                options: [
+                    "Justice",
+                    "Fraternity",
+                    "Equality of Status",
+                    "Adult franchise"
+                ],
+                answer: 3,
+                exp: "The Preamble highlights Justice, Liberty, Equality, and Fraternity, while universal adult franchise/voting rights are provided elsewhere in the Constitution (such as Article 326) rather than named in the Preamble text[cite: 144, 147, 148]."
+            },
+            {
+                q: " Which one of the following right of Indian Constitution guarantees all the fundamental rights to every resident of a country?",
+                options: [
+                    "Right against exploitation",
+                    "Right to freedom",
+                    "Right to equality",
+                    "Right to constitutional remedies"
+                ],
+                answer: 3,
+                exp: "Matched to the printed answer key for Q40: (d) Right to constitutional remedies (Article 32, which protects and enforces Fundamental Rights)[cite: 144, 147, 148]."
+            },
+            {
+                q: " Which one of the following is true with respect to the Fundamental Rights of Indian Constitution?",
+                options: [
+                    "The sovereignty of the people",
+                    "Equality of opportunity for all resident",
+                    "Limited government",
+                    "Democracy"
+                ],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q41: (b) Equality of opportunity for all resident[cite: 144, 147, 148]."
+            },
+            {
+                q: " Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth is a fundamental right classifiable under",
+                options: [
+                    "Right to freedom of religion",
+                    "Right to equality",
+                    "Right against exploitation",
+                    "None of these"
+                ],
+                answer: 1,
+                exp: "Article 15 prohibits discrimination on grounds of religion, race, caste, sex, or place of birth and falls under the Right to Equality[cite: 144, 147, 148]."
+            },
+            {
+                q: " Right to education to all children between the age of 6 to 14 year is-",
+                options: [
+                    "Included in the Directive Principle of State Policy",
+                    "A fundamental Right",
+                    "A Statutory Right",
+                    "None of the above"
+                ],
+                answer: 1,
+                exp: "Under Article 21A (inserted by the 86th Constitutional Amendment Act, 2002), free and compulsory education for children aged 6 to 14 is a Fundamental Right[cite: 144, 147, 148]."
+            },
+            {
+                q: " Which part of the Indian constitution has been described as the soul of the constitution?",
+                options: [
+                    "Fundamental Rights",
+                    "Directive Principles of State Policy",
+                    "The Preamble",
+                    "Right to Constitutional Remedies"
+                ],
+                answer: 3,
+                exp: "Matched to the printed answer key for Q44: (d) Right to Constitutional Remedies (Dr. B. R. Ambedkar famously called Article 32 the 'heart and soul' of the Constitution)[cite: 144, 147, 148]."
+            },
+            {
+                q: " How many Fundamental Rights are enjoyed by the Indians?",
+                options: ["Six", "Seven", "Eight", "Five"],
+                answer: 0,
+                exp: "Indian citizens currently have six categories of Fundamental Rights (after Right to Property was moved out of Fundamental Rights by the 44th Amendment)[cite: 145, 147, 148]."
+            },
+            {
+                q: " When were Fundamental Duties added to the Constitution of India?",
+                options: ["1976", "1965", "1970", "1992"],
+                answer: 0,
+                exp: "Fundamental Duties were added to Part IV-A (Article 51A) of the Constitution in 1976 by the 42nd Amendment Act[cite: 145, 147, 148]."
+            },
+            {
+                q: " Which of the following is not the Fundamental Duty?",
+                options: [
+                    "Safeguarding public property",
+                    "To obey the parents",
+                    "To make compulsory education to children of 6 to 14 years",
+                    "To spread brotherhood among the people"
+                ],
+                answer: 1,
+                exp: "Safeguarding public property, promoting harmony/brotherhood, and providing educational opportunity for children aged 6–14 relate to Fundamental Duties, whereas 'To obey the parents' is not listed as a constitutional Fundamental Duty[cite: 145, 147, 148]."
+            },
+            {
+                q: " Which among the following does not come under Fundamental Duties of a citizen in India?",
+                options: [
+                    "To protect and Improve Natural Environment",
+                    "To develop scientific temper, humanism, and spirit of inquiry and reform",
+                    "To strive towards the abolition of untouchability",
+                    "All comes under fundamental duties"
+                ],
+                answer: 2,
+                exp: "Abolition of untouchability is a Fundamental Right under Article 17 rather than one of the Article 51A Fundamental Duties[cite: 145, 147, 148]."
+            },
+            {
+                q: " Which among the following is not the fundamental duties?",
+                options: [
+                    "To abide by the constitution and respect the national flag and the national anthem",
+                    "To defame the country",
+                    "To promote the spirit of common brotherhood among all the people in India",
+                    "To develop the scientific temper and spirit of inquiry"
+                ],
+                answer: 1,
+                exp: "Defaming the country is opposite to a citizen's Fundamental Duty to uphold and protect the sovereignty, unity, and integrity of India[cite: 145, 147, 148]."
+            },
+            {
+                q: " The fundamental duties are confined to",
+                options: [
+                    "Citizens only",
+                    "Foreigners only",
+                    "Both Citizens and Foreigners",
+                    "None"
+                ],
+                answer: 0,
+                exp: "Article 51A specifies Fundamental Duties specifically for citizens of India[cite: 145, 147, 148]."
+            },
+            {
+                q: " Environment is the life support system that includes",
+                options: ["Air", "Water", "Land", "All of the above"],
+                answer: 3,
+                exp: "Our natural environment encompasses air, water, and land/soil systems that sustain life—so (d) All of the above applies[cite: 145, 146, 147]."
+            },
+            {
+                q: " The agents that bring undesirable changes in the environment are called",
+                options: [
+                    "Pollution",
+                    "Fragments",
+                    "Pollutants",
+                    "None of the above"
+                ],
+                answer: 2,
+                exp: "Substances or energy forms that cause harmful/undesirable changes in air, water, or soil are called pollutants[cite: 145, 147]."
+            },
+            {
+                q: " Noise is",
+                options: [
+                    "pleasant sound",
+                    "desirable level of sound",
+                    "undesirable high level of sound",
+                    "None of the above"
+                ],
+                answer: 2,
+                exp: "Noise pollution refers to unwanted or excessive/undesirable sound that disturbs health, hearing, or environment[cite: 145, 147]."
+            },
+            {
+                q: " E-wastes are referred to",
+                options: [
+                    "radioactive waste",
+                    "Nuclear waste",
+                    "Can be both (a) and (b)",
+                    "Electronic waste"
+                ],
+                answer: 3,
+                exp: "E-waste stands for discarded electrical and electronic equipment/waste[cite: 145, 146, 147]."
+            },
+            {
+                q: " Global Warming could affect:",
+                options: [
+                    "Climate",
+                    "Food production",
+                    "Melting of glaciers",
+                    "All of the above"
+                ],
+                answer: 3,
+                exp: "Global warming alters weather/climate patterns, accelerates glacier melt, and affects agriculture and food production—so (d) All of the above is right[cite: 145, 146, 147]."
+            },
+            {
+                q: " Which of the following is not a solution of global warming?",
+                options: [
+                    "Reducing fossil fuel consumption",
+                    "Planting more trees",
+                    "Deforestation",
+                    "None of the above"
+                ],
+                answer: 2,
+                exp: "Cutting down forests (deforestation) reduces carbon absorption and worsens global warming rather than solving it[cite: 146, 147]."
+            },
+            {
+                q: " Global atmospheric temperatures are likely to be increased due to:",
+                options: [
+                    "Burning of fossil fuel",
+                    "Water pollution",
+                    "Soil erosion",
+                    "None of the above"
+                ],
+                answer: 0,
+                exp: "Burning coal, oil, and natural gas releases greenhouse gases (such as CO₂) that trap heat in the atmosphere and drive global warming[cite: 145, 146, 147]."
+            },
+            {
+                q: " The result of the ozone hole is",
+                options: [
+                    "Acid rain",
+                    "UV radiation",
+                    "Global warming",
+                    "Green house effect"
+                ],
+                answer: 1,
+                exp: "Depletion of stratospheric ozone allows higher levels of harmful ultraviolet (UV) radiation to reach Earth's surface[cite: 145, 146, 147]."
+            },
+            {
+                q: " Which of the following is not influenced by human activities?",
+                options: [
+                    "Destruction of mangroves and wetlands",
+                    "Depletion of ground water",
+                    "Increased extinction rate of species",
+                    "None of the above"
+                ],
+                answer: 3,
+                exp: "Habitat destruction, over-extraction of groundwater, and biodiversity loss are all heavily influenced by human activity—so (d) None of the above is right[cite: 145, 146, 147, 148]."
+            },
+            {
+                q: " Development activities on the hydrosphere cause",
+                options: [
+                    "Air pollution",
+                    "Soil pollution",
+                    "Water pollution",
+                    "Soil erosion"
+                ],
+                answer: 2,
+                exp: "The hydrosphere covers Earth's water bodies, so unmitigated development/discharge into water systems causes water pollution[cite: 145, 146, 147, 148]."
+            },
+            {
+                q: " The most important remedy to avoid negative impact due to industrialisation is",
+                options: [
+                    "industry should be closed",
+                    "don't allow new industrial units",
+                    "industry should treat all the wastes generated by it before disposal",
+                    "industries should be shifted far away from human habitats"
+                ],
+                answer: 2,
+                exp: "Proper effluent and waste treatment before discharge—along with cleaner processes—prevents industrial pollution without halting economic development[cite: 145, 146, 147]."
+            },
+            {
+                q: " What would you do to prevent environmental damage?",
+                options: [
+                    "Plant trees",
+                    "Halt deforestation",
+                    "Control pollution",
+                    "All of the above"
+                ],
+                answer: 3,
+                exp: "Tree plantation, stopping deforestation, and controlling pollution all help protect the environment—making (d) All of the above right[cite: 146, 147]."
+            },
+            {
+                q: " Values and ethics helps us to build good ____________",
+                options: ["Games", "Behaviour", "Studies", "Rent"],
+                answer: 1,
+                exp: "Practicing sound values and ethics shapes positive, respectful workplace and social behavior[cite: 146, 147]."
+            },
+            {
+                q: " Values decide the ____________ of a person.",
+                options: ["Character", "Laptop", "Home", "System"],
+                answer: 0,
+                exp: "Core values guide choices and actions over time, shaping a person's character[cite: 146, 147, 148]."
+            },
+            {
+                q: " It is not good to forward ____________ on social media.",
+                options: [
+                    "Fake news",
+                    "Messages",
+                    "Greetings",
+                    "Songs"
+                ],
+                answer: 0,
+                exp: "Responsible digital citizenship means verifying facts and not spreading unverified or fake news on social media[cite: 147, 148]."
+            },
+            {
+                q: " A person who respects and follows the law of a country is a ____________",
+                options: [
+                    "Businessperson",
+                    "Bad Employee",
+                    "Responsible Citizen",
+                    "Small Kid"
+                ],
+                answer: 2,
+                exp: "Respecting and obeying the laws of the land while fulfilling civic duties defines a responsible citizen[cite: 147, 148]."
+            },
+            {
+                q: " Rita found somone's purse in the office. She gives it to the office manager. This shows that she has ____________",
+                options: [
+                    "Pillar",
+                    "Honesty",
+                    "Anger",
+                    "Friendship"
+                ],
+                answer: 1,
+                exp: "Returning lost property rather than keeping it demonstrates honesty and integrity[cite: 147, 148]."
+            },
+            {
+                q: " The Constitution Of India is also called as ____________",
+                options: [
+                    "Bharatiya Academy",
+                    "Bhartiya Samvidhan",
+                    "Novel",
+                    "Newspaper"
+                ],
+                answer: 1,
+                exp: "The Constitution of India is commonly known in Hindi/Indian usage as Bharatiya Samvidhan[cite: 147, 148]."
+            },
+            {
+                q: " India is a Sovereign country. That means it can make its own ____________",
+                options: [
+                    "Money",
+                    "State",
+                    "Election",
+                    "Rules and Decisions"
+                ],
+                answer: 3,
+                exp: "Sovereignty means India is independent and free to make its own laws, policies, and decisions without external interference[cite: 147, 148]."
+            },
+            {
+                q: " Indian constitution is a set of ____________ of our country.",
+                options: [
+                    "Laws and rules",
+                    "Keys",
+                    "Tools",
+                    "Watch"
+                ],
+                answer: 0,
+                exp: "The Constitution sets out the supreme laws, rules, and principles governing the country[cite: 147, 148]."
+            },
+            {
+                q: " Mr Johnson wants to employ an 8 year old girl for household work. In India we prohibit that because It is ____________",
+                options: [
+                    "Neutral",
+                    "General",
+                    "Right against exploitation",
+                    "Police"
+                ],
+                answer: 2,
+                exp: "Employing young children in labor is prohibited under the Right against Exploitation (Articles 23 and 24 of the Constitution)[cite: 147, 148]."
+            },
+            {
+                q: " We have freedom to go to temple, church or mosque for prayer. This pillar of character is called ____________",
+                options: [
+                    "Responsibility",
+                    "Cheating",
+                    "Honesty",
+                    "Respect"
+                ],
+                answer: 3,
+                exp: "Matched to the printed answer key for Q72: (d) Respect (respecting freedom of worship and different faiths)[cite: 147, 148]."
+            },
+            {
+                q: " Addition of harmful smoke, gases and chemicals to the environment in large quantities is called ____________",
+                options: [
+                    "Air",
+                    "Pollution",
+                    "Wind",
+                    "Storm"
+                ],
+                answer: 1,
+                exp: "Releasing harmful smoke, gases, and chemical contaminants into the environment causes pollution[cite: 147, 148]."
+            },
+            {
+                q: " Cutting down of trees for farming and housing purpose is called ____________",
+                options: [
+                    "Deforestation",
+                    "Land",
+                    "Forest",
+                    "Destiny"
+                ],
+                answer: 0,
+                exp: "Clearing or cutting down forest trees for agriculture, housing, or infrastructure is called deforestation[cite: 139, 147, 148]."
+            },
+            {
+                q: " Releasing chemicals, waste, plastics into water is called ____________",
+                options: [
+                    "Sound pollution",
+                    "Land pollution",
+                    "Water Pollution",
+                    "Air pollution"
+                ],
+                answer: 2,
+                exp: "Discharging chemicals, sewage/waste, and plastics into rivers, lakes, or oceans causes water pollution[cite: 147, 148]."
+            },
+            {
+                q: " Scientists are warning us that the rise in earth's temperature causes ____________",
+                options: [
+                    "Destroy",
+                    "Land sliding",
+                    "Warm",
+                    "Global warming"
+                ],
+                answer: 3,
+                exp: "Long-term rise in Earth's average surface and atmospheric temperature is known as global warming[cite: 147, 148]."
+            },
+            {
+                q: " Shyam avoids the use of plastic and chemical fertilizers. He is following ____________",
+                options: [
+                    "Green lifestyle",
+                    "Modern lifestyle",
+                    "Busy lifestyle",
+                    "None"
+                ],
+                answer: 0,
+                exp: "Avoiding plastics and chemical fertilizers in favor of eco-friendly habits reflects a green lifestyle[cite: 147, 148]."
             }
         ]
     },
