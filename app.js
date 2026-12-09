@@ -2,244 +2,389 @@ const syllabusData = [
     // ==========================================
     // 1ST YEAR EMPLOYABILITY SKILLS (CHAPTERS 1-12)
     // ==========================================
-    {
+  {
         year: "1st",
         chapter: "1. Introduction to Employability Skills",
         questions: [
             {
-                q: "Which of the options is not an Employability Skill?",
+                q: "1. ________________ are the essential skills, personal qualities and values that enable you to thrive in any workplace.",
                 options: [
-                    " Good runner",
-                    " Good Communication skills",
-                    " Quick learning",
-                    " Good interview skill"
-                ],
-                answer: 0,
-                exp: "(a)Good runner | Employability skills are transferable, non-technical or workplace-relevant abilities (such as communication, problem-solving, teamwork, leadership, and adaptability) that help you succeed in a job. • (b) Good communication skills, (c) Quick learning, and (d) Good interview skill are all essential workplace competencies valued by employers. • (a) Good runner is an athletic/physical ability rather than a general workplace or employability skill. (This matches the answer key (a) printed at the bottom right of the question)."
-            },
-
-             {
-                q: "Ram is planning to start his own business. which option would you suggest",
-                options: [
-                    " Online retail",
-                    " Film video rental",
-                    " Xerox shop",
-                    " Audio cassette shop"
-                ],
-                answer: 0,
-                exp: "(a) Online retail | Online retail is a modern, growing business model, whereas film video rentals and audio cassette shops are largely outdated, and standalone Xerox shops face declining demand due to digital documents."
-            },
-
-             {
-                q: "Which are the two skills needed for good career growth?",
-                options: [
-                    "Dancing",
-                    "Gardening",
-                    "Singing",
-                    "Technical Skills & Employability Skills"
+                    "Technological skills",
+                    "Computer skills",
+                    "Communication skills",
+                    "Employability skills"
                 ],
                 answer: 3,
-                exp: "(d)Technical Skills & Employability Skills | To achieve sustainable career growth, you need both Technical Skills (the specific, job-related knowledge required to perform your tasks) and Employability Skills (soft skills like communication, teamwork, and adaptability that help you succeed in the workplace)."
+                exp: "Employability skills encompass the core workplace competencies, personal attitudes, teamwork, communication, and adaptability needed to get and succeed in a job across industries[cite: 135, 138, 139]."
             },
-
-             {
-                q: "The benefits of learning online are :",
+            {
+                q: "2. Which is/are not included in employability skills?",
                 options: [
-                    "We can learn any time and from anywhere",
-                    "Go home fast",
-                    "See the library",
-                    "Become friends with our classmates"
+                    "Leadership",
+                    "Team work",
+                    "Adaptability",
+                    "Workaholic"
+                ],
+                answer: 3,
+                exp: "Leadership, teamwork, and adaptability are key employability and life skills, whereas being a 'workaholic' is an unhealthy overwork habit rather than a core employability skill[cite: 135, 136, 139]."
+            },
+            {
+                q: "3. Employability Skills can help you to:",
+                options: [
+                    "How to work with a team",
+                    "Find a meaningful career path",
+                    "Be confident as a person",
+                    "All of the above"
+                ],
+                answer: 3,
+                exp: "Employability skills support effective teamwork, career planning and growth, and personal self-confidence—making (d) All of the above right[cite: 135, 139]."
+            },
+            {
+                q: "4. The COVID-19 pandemic has provided an opportunity to accelerate the ____________ learning programme.",
+                options: [
+                    "Digital",
+                    "Classroom",
+                    "Both (a) and (b)",
+                    "None of them"
                 ],
                 answer: 0,
-                exp: "(a) We can learn any time and from anywhere | Online learning provides flexibility, allowing students and professionals to access courses, study materials, and lectures at their own pace regardless of their physical location or schedule."
+                exp: "During the COVID-19 pandemic, schools, ITIs, and training institutions rapidly expanded digital and online learning tools to continue instruction remotely[cite: 135, 139]."
             },
-
-             {
-                q: "Gopi is always willing to learn and improve in his work. He has :",
+            {
+                q: "5. Skill development through ____________ is gaining momentum for both domain as well as soft skills.",
                 options: [
-                    "Certificates",
-                    "Love",
-                    "Growth mindset",
-                    " Markscard"
+                    "m-learning",
+                    "e-learning",
+                    "p-learning",
+                    "w-learning"
+                ],
+                answer: 1,
+                exp: "E-learning (electronic/online learning) platforms make both technical domain training and soft-skills courses widely accessible[cite: 135, 139]."
+            },
+            {
+                q: "6. Which of the following is/are not the benefit of e-learning?",
+                options: [
+                    "Flexibility",
+                    "Affordability",
+                    "Optimum utilization of technology",
+                    "Limited collaboration"
+                ],
+                answer: 3,
+                exp: "Flexibility, cost-effectiveness/affordability, and effective use of digital technology are advantages of e-learning, whereas 'limited collaboration' is a drawback rather than a benefit[cite: 135, 136, 139]."
+            },
+            {
+                q: "7. Which of the following is an example of e-learning?",
+                options: [
+                    "Students complete further education by using technology in distance learning.",
+                    "Students use social networking for study.",
+                    "Teachers use the traditional chalk and talk method.",
+                    "Teachers give online tests to assess the progress of the students."
+                ],
+                answer: 0,
+                exp: "Matched to the printed answer key for Q7: (a) Students complete further education by using technology in distance learning[cite: 136, 139]."
+            },
+            {
+                q: "8. Self-study is a method of learning where",
+                options: [
+                    "teachers take charge of their students studying outside of the classroom, without direct supervision.",
+                    "students take charge of their own studying outside of the classroom, without direct supervision.",
+                    "students take charge of their own studying inside of the classroom, with the direct supervision.",
+                    "students take charge of their own studying outside of the classroom, with the direct supervision."
+                ],
+                answer: 1,
+                exp: "In self-study, learners take personal responsibility for managing their own study schedule and understanding outside class without direct teacher supervision[cite: 136, 139]."
+            },
+            {
+                q: "9. Learning received online with the use of",
+                options: [
+                    "Computers",
+                    "Smartphones",
+                    "Tablets",
+                    "All of the above"
+                ],
+                answer: 3,
+                exp: "Online learning can be accessed across computers, smartphones, and tablets—so (d) All of the above is correct[cite: 136, 139]."
+            },
+            {
+                q: "10. ASEEM stands for",
+                options: [
+                    "Aatamanirbhar Skilled Employer Employee Mapping",
+                    "Aatamanirbhar Skilled Employee Employer Map",
+                    "Aatamanirbhar Skilled Employee Employer Mapping",
+                    "Aatamasamarapit Skilled Employee Employer Mapping"
                 ],
                 answer: 2,
-                exp: "(c) Growth mindset | A growth mindset is the belief that abilities and intelligence can be developed through dedication, continuous learning, and hard work."
+                exp: "ASEEM stands for Aatamanirbhar Skilled Employee Employer Mapping, a portal initiative connecting skilled workforce talent with job opportunities[cite: 136, 137, 139]."
             },
-
-             {
-                q: "An employee is someone who :",
+            {
+                q: "11. NASSCOM stands for",
                 options: [
-                    "Does not work",
+                    "National Associate of Software and Service Companies",
+                    "National Association of Software and Service Company",
+                    "National Association of Soft and Service Companies",
+                    "National Association of Software and Service Companies"
+                ],
+                answer: 3,
+                exp: "NASSCOM stands for National Association of Software and Service Companies (matched to option (d) in the printed key)[cite: 137, 139]."
+            },
+            {
+                q: "12. The COVID-19 pandemic has accelerated the trend(s):",
+                options: [
+                    "remote work",
+                    "Excessive use of e-commerce sites",
+                    "moving towards automation",
+                    "All of these"
+                ],
+                answer: 3,
+                exp: "The pandemic accelerated remote/digital work, online shopping/e-commerce, and workplace automation—so (d) All of these applies[cite: 137, 139]."
+            },
+            {
+                q: "13. Which of the following do(es) not come under soft skills?",
+                options: [
+                    "Effective communication",
+                    "Self-motivation",
+                    "Technical knowledge",
+                    "Confidence to face problems"
+                ],
+                answer: 2,
+                exp: "Communication, self-motivation, and problem-solving confidence are soft/interpersonal skills, whereas technical/domain knowledge is a hard/technical skill[cite: 137, 139]."
+            },
+            {
+                q: "14. Sectors that are in high demand in the post-Covid are:",
+                options: [
+                    "Healthcare",
+                    "OTT",
+                    "eRetail",
+                    "All of these"
+                ],
+                answer: 3,
+                exp: "Healthcare services, digital/OTT media, and e-commerce/e-retail saw strong growth and demand—making (d) All of these right[cite: 137, 139]."
+            },
+            {
+                q: "15. 21st Century skill is broken into ____________ categories.",
+                options: ["Two", "Three", "Ten", "Twelve"],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q15: (b) Three (learning skills, literacy skills, and life skills)[cite: 135, 136, 137, 139]."
+            },
+            {
+                q: "16. Learning skills teaches students about the",
+                options: [
+                    "Four C's",
+                    "IMT",
+                    "FLIPS",
+                    "Four P's"
+                ],
+                answer: 0,
+                exp: "21st-century learning skills cover the Four C's: Critical thinking, Creativity, Collaboration, and Communication[cite: 135, 137, 139]."
+            },
+            {
+                q: "17. Which of the following does not come under the 4 C's of 21st Century Skills?",
+                options: [
+                    "Critical thinking",
+                    "Creativity",
+                    "Collaboration",
+                    "Calculation"
+                ],
+                answer: 3,
+                exp: "The Four C's are Critical thinking, Creativity, Collaboration, and Communication—not 'Calculation'[cite: 135, 137, 139]."
+            },
+            {
+                q: "18. Leadership is a",
+                options: [
+                    "Learning skill",
+                    "Literacy skill",
+                    "Life skill",
+                    "Technical skill"
+                ],
+                answer: 2,
+                exp: "Leadership—motivating and guiding a team toward a goal—is classified under 21st-century life skills (FLIPS)[cite: 136, 137, 139]."
+            },
+            {
+                q: "19. Creativity is the",
+                options: [
+                    "Learning skill",
+                    "Literacy skill",
+                    "Life skill",
+                    "Technical skill"
+                ],
+                answer: 0,
+                exp: "Creativity ('thinking outside the box') is one of the Four C's under 21st-century learning skills[cite: 135, 137, 139]."
+            },
+            {
+                q: "20. Which of the following is/are not the literacy skill?",
+                options: [
+                    "Information",
+                    "Media",
+                    "Technology",
+                    "Critical thinking"
+                ],
+                answer: 3,
+                exp: "Information, media, and technology (IMT) make up literacy skills, whereas critical thinking belongs to learning skills (the Four C's)[cite: 135, 137, 139]."
+            },
+            {
+                q: "21. Which of the options is not an Employability Skill?",
+                options: [
+                    "Good runner",
+                    "Good interview skill",
+                    "Good communication skills",
+                    "Quick learning"
+                ],
+                answer: 0,
+                exp: "Interview skills, communication skills, and quick learning support workplace readiness, whereas being a 'good runner' is a physical/athletic trait rather than an employability skill[cite: 137, 138, 139]."
+            },
+            {
+                q: "22. An employee is someone who ____________",
+                options: [
                     "Goes to school to study",
+                    "Does not work",
                     "Works for a salary",
                     "Goes to play"
                 ],
                 answer: 2,
-                exp: "(c) Works for a salary |An employee is an individual hired by an employer to perform specific duties or services in exchange for regular compensation, such as a wage or salary."
+                exp: "An employee is a person hired by an employer to perform work in exchange for wages or a salary[cite: 138, 139]."
             },
-
-             {
-                q: "When we learn something online, it is called :",
+            {
+                q: "23. Which are the two skills needed for good career growth?",
                 options: [
-                    "Unlearning",
-                    " E-learning",
-                    "Marketing",
-                    "Teaching"
+                    "Singing",
+                    "Dancing",
+                    "Gardening",
+                    "Technical Skills and Employability Skills"
                 ],
-                answer: 1,
-                exp: "(b) E-learning | E-learning (electronic learning) refers to acquiring knowledge and skills through digital resources and internet-connected devices such as computers, tablets, or smartphones."
+                answer: 3,
+                exp: "Combining trade/technical skills with employability skills (communication, teamwork, problem-solving, and adaptability) supports strong career growth[cite: 138, 139]."
             },
-
-             {
-                q: "Which of these is an employability skills portal?",
+            {
+                q: "24. Gopi is always willing to learn and improve in his work. He has ____________",
                 options: [
-                    "Facebook",
-                    "Bharat skills",
-                    "Hotstar",
-                    "Netflix"
+                    "Love",
+                    "Certificates",
+                    "Growth mindset",
+                    "Markscard"
                 ],
-                answer: 1,
-                exp: "(b) Bharat skills | Bharat Skills is the official digital learning portal developed by the Directorate General of Training (DGT), Government of India, providing e-learning resources, study materials, and question banks for ITI students—including the Employability Skills curriculum. (Facebook, Hotstar, and Netflix are social media and entertainment platforms.)"
+                answer: 2,
+                exp: "A growth mindset is the belief that abilities and skills can be developed through continuous learning, effort, and improvement[cite: 138, 139]."
             },
-
-             {
-                q: "The meaning of Employability Skills are :",
+            {
+                q: "25. The meaning of Employability Skills are ____________",
                 options: [
-                    "Skills to be a good employee",
                     "Skills to get a job",
+                    "Skills to be a good employee",
                     "Skills for good communication",
                     "All of the above"
                 ],
-                answer: 0,
-                exp: "(a) Skills to be a good employee | Employability skills are the essential non-technical competencies—such as workplace ethics, communication, teamwork, and adaptability—that make an individual effective and reliable in a professional role."
+                answer: 3,
+                exp: "Employability skills help you land a job, perform effectively as an employee, and communicate well at work—so (d) All of the above is right[cite: 138, 139]."
             },
-
-             {
-                q: "Ram works as a fitter in a company. He wants to upgrade his trade skills and employability skills in his free time. What should he do?",
+            {
+                q: "26. When we learn something online, it is called",
                 options: [
-                    "Watch news",
+                    "Unlearning",
+                    "Teaching",
+                    "E-learning",
+                    "Marketing"
+                ],
+                answer: 2,
+                exp: "Learning delivered electronically over the internet or digital devices is called e-learning[cite: 138, 139]."
+            },
+            {
+                q: "27. The benefits of learning online are ____________",
+                options: [
+                    "We can learn any time and from anywhere",
+                    "Become friends with our classmates",
+                    "Go home fast",
+                    "See the library"
+                ],
+                answer: 0,
+                exp: "Online learning offers anytime, anywhere access so learners can study at a convenient time and location[cite: 138, 139]."
+            },
+            {
+                q: "28. Which of these is an employability skills portal?",
+                options: [
+                    "Facebook",
+                    "Bharat skills",
+                    "Netflix",
+                    "Hotstar"
+                ],
+                answer: 1,
+                exp: "Bharat Skills is the official skill-training portal hosting ITI/CTS curricula, question banks, and employability skills learning resources[cite: 138, 139]."
+            },
+            {
+                q: "29. Ram works as a fitter in a company. He wants to upgrade his trade skills and employability skills in his free time. What should he do?",
+                options: [
                     "Play sports",
+                    "Watch news",
                     "Find courses: online or offline",
                     "Quit job"
                 ],
                 answer: 2,
-                exp: "(c) Find courses: online or offline | To upgrade trade and employability skills while continuing to work, taking relevant online or offline training courses during free time is the most practical and effective step. Quitting a job is unnecessary, and watching news or playing sports does not directly build specific trade skills."
+                exp: "Enrolling in relevant online or offline upskilling courses helps a worker build trade and employability skills without leaving their current job[cite: 138, 139]."
             },
-
-             {
-                q: "In today's times, ________ skills has become a basic skill requirement in many jobs.",
+            {
+                q: "30. Zeena wants to enroll for e-learning course. The most important thing she needs are ____________",
                 options: [
-                    "Acting",
-                    "Digital",
-                    "Dancing",
-                    "Painting"
-                ],
-                answer: 1,
-                exp: "(b) Digital | Basic digital literacy (using computers, smartphones, email, and common workplace software) is an essential requirement across almost all modern industries and job roles."
-            },
-
-             {
-                q: "Geetha has just completed her education. She joined a basic English course to improve her ________ skills.",
-                options: [
-                    "Dancing",
-                    "Communication",
-                    "Fighting",
-                    "None"
-                ],
-                answer: 1,
-                exp: "(b) Communication | Learning a language such as English directly improves a person's ability to speak, read, write, and interact effectively with others, which are core communication skills."
-            },
-
-             {
-                q: " '_______ jobs help to reduce pollution, preserve the environment and the planet.'",
-                options: [
-                    "Green",
-                    "Software",
-                    "Hardware",
-                    "Carpenter"
-                ],
-                answer: 0,
-                exp: "(a) Green | Green jobs are roles in agriculture, manufacturing, research, and services that contribute substantially to preserving or restoring environmental quality and reducing pollution."
-            },
-
-             {
-                q: "Zeena wants to enroll for e-learning course. The most important thing she needs are:",
-                options: [
-                    "Paper and Pen",
                     "Books",
+                    "Paper & Pen",
                     "Mobile phone or Computer",
                     "New clothes"
                 ],
                 answer: 2,
-                exp: "(c) Mobile phone or Computer | E-learning (electronic learning) requires digital access to online platforms, making a mobile phone or computer with an internet connection the primary requirement"
+                exp: "Taking an online/e-learning course requires a digital device—such as a mobile phone, tablet, or computer—with internet access[cite: 138, 139]."
             },
-
-             {
-                q: "Green Jobs are important because:",
+            {
+                q: "31. In today's times, ____________ skills has become a basic skill requirement in many jobs.",
                 options: [
-                    "They help to protect the environment",
+                    "Acting",
+                    "Digital",
+                    "Painting",
+                    "Dancing"
+                ],
+                answer: 1,
+                exp: "Digital skills (using computers, smartphones, email, and digital tools) are now a standard requirement across modern workplaces[cite: 138, 139]."
+            },
+            {
+                q: "32. \"____________ jobs help to reduce pollution, preserve the environment and the planet.\"",
+                options: [
+                    "Software",
+                    "Hardware",
+                    "Green",
+                    "Carpenter"
+                ],
+                answer: 2,
+                exp: "Green jobs contribute to preserving environmental quality, reducing emissions/pollution, and supporting sustainable energy and resource conservation[cite: 139]."
+            },
+            {
+                q: "33. Green Jobs are important because ____________",
+                options: [
+                    "They help protect the environment",
+                    "They make more pollution",
                     "It is easy to do",
-                    "It is for city employees",
-                    "They make more pollution"
+                    "It is for city employees"
                 ],
                 answer: 0,
-                exp: "(a) They help to protect the environment | The core purpose of green jobs is to promote sustainability, conserve natural resources, and protect the environment from degradation."
+                exp: "Green jobs support environmental protection, sustainability, and cleaner resource use[cite: 139]."
             },
-            
             {
-                q: "What is the primary purpose of Employability Skills in ITI training?",
+                q: "34. Geetha has just completed her education. She joined a basic English course to improve her ____________ skills.",
                 options: [
-                    "Only to pass written theory exams",
-                    "To build workplace readiness, life skills, digital and career skills",
-                    "To replace trade workshop practicals",
-                    "To avoid interviews"
+                    "Dancing",
+                    "Fighting",
+                    "Communication",
+                    "None"
                 ],
-                answer: 1,
-                exp: "Employability Skills equip trainees with communication, digital fluency, problem-solving, safety, and career skills needed for jobs and self-employment."
+                answer: 2,
+                exp: "Taking a basic English course builds communication skills that are valuable in interviews and workplace interactions[cite: 139]."
             },
             {
-                q: "Which of the following is a core pillar of the Employability Skills curriculum?",
+                q: "35. Ram is planning to start his own business. Which option would you suggest?",
                 options: [
-                    "Career Development & Goal Setting",
-                    "Deep-sea diving",
-                    "Stock market speculation",
-                    "Movie scriptwriting"
-                ],
-                answer: 0,
-                exp: "Career development, self-awareness, communication, digital literacy, entrepreneurship, and sustainability are core pillars."
-            },
-            {
-                q: "Self-awareness helps an individual to:",
-                options: [
-                    "Ignore personal weaknesses",
-                    "Understand strengths, areas for improvement, values, and goals",
-                    "Rely only on luck",
-                    "Avoid learning new skills"
-                ],
-                answer: 1,
-                exp: "Knowing your strengths, limitations, interests, and values helps you choose realistic goals and improve steadily."
-            },
-            {
-                q: "What is a growth mindset?",
-                options: [
-                    "Believing intelligence and abilities can be developed through effort and learning",
-                    "Believing skills are fixed at birth and cannot change",
-                    "Giving up immediately after a mistake",
-                    "Refusing feedback from mentors"
+                    "Online retail",
+                    "Audio cassette shop",
+                    "Film video rental",
+                    "Xerox shop"
                 ],
                 answer: 0,
-                exp: "A growth mindset views challenges and effort as ways to build capability over time."
-            },
-            {
-                q: "Which habit best supports continuous learning after completing ITI?",
-                options: [
-                    "Practicing skills, reading technical updates, and seeking feedback",
-                    "Stopping practice once an exam ends",
-                    "Hiding mistakes instead of learning from them",
-                    "Ignoring new tools in your trade"
-                ],
-                answer: 0,
-                exp: "Continuous practice, reflection, and adapting to new methods keep skills sharp across your career."
+                exp: "Matched to the printed answer key for Q35: (a) Online retail (a modern business avenue compared to obsolete media formats)[cite: 139]."
             }
         ]
     },
