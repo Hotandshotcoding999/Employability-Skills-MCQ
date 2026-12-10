@@ -2,7 +2,7 @@ const syllabusData = [
     // ==========================================
     // 1ST YEAR EMPLOYABILITY SKILLS (CHAPTERS 1-12)
     // ==========================================
-  {
+   {
         year: "1st",
         chapter: "1. Introduction to Employability Skills",
         questions: [
@@ -833,7 +833,7 @@ const syllabusData = [
                 exp: "Matched to the printed answer key for Q44: (d) Right to Constitutional Remedies (Dr. B. R. Ambedkar famously called Article 32 the 'heart and soul' of the Constitution)[cite: 144, 147, 148]."
             },
             {
-                q: " How many Fundamental Rights are enjoyed by the Indians?",
+                q: "45. How many Fundamental Rights are enjoyed by the Indians?",
                 options: ["Six", "Seven", "Eight", "Five"],
                 answer: 0,
                 exp: "Indian citizens currently have six categories of Fundamental Rights (after Right to Property was moved out of Fundamental Rights by the 44th Amendment)[cite: 145, 147, 148]."
@@ -1172,190 +1172,589 @@ const syllabusData = [
             }
         ]
     },
-    
+
     {
         year: "1st",
-        chapter: "3. Becoming a Professional in the 21st Century",
+        chapter: "3. Professional in the 21st Century",
         questions: [
             {
-                q: "Major changes took place in the manufacturing world with:",
-                options: ["Milk revolution", "Green revolution", "Industrial revolution", "White revolution"],
+                q: "The First Industrial Revolution used ____________ to mechanize production.",
+                options: [
+                    "electric power",
+                    "water and steam power",
+                    "electronics and information technology",
+                    "none of these"
+                ],
+                answer: 1,
+                exp: "The First Industrial Revolution introduced water and steam power to mechanize manufacturing processes that previously relied on human or animal muscle power[cite: 135, 141]."
+            },
+            {
+                q: "The Second industrial revolution used ____________ to create mass production.",
+                options: [
+                    "electric power",
+                    "water and steam power",
+                    "electronics and information technology",
+                    "none of these"
+                ],
+                answer: 0,
+                exp: "The Second Industrial Revolution centered on electric power and assembly-line production to enable large-scale mass manufacturing[cite: 135, 141]."
+            },
+            {
+                q: "The Third industrial revolution used ____________ to automate production.",
+                options: [
+                    "electric power",
+                    "water and steam power",
+                    "electronics and information technology",
+                    "none of these"
+                ],
                 answer: 2,
-                exp: "The Industrial Revolution transformed manufacturing by introducing mechanized production, factories, steam/electric power, and large-scale industrial processes. This shifted work from manual craft to modern industrial systems."
+                exp: "The Third Industrial Revolution (digital revolution) used electronics, programmable logic/computers, and information technology to automate production[cite: 135, 141]."
             },
             {
-                q: "Choosing between two or more options is known as _____ process.",
-                options: ["Manufacturing", "Decision-making", "Technical", "Scientific"],
-                answer: 1,
-                exp: "Decision-making is the process of comparing available options, weighing outcomes, and selecting the best course of action. It is a core skill in both everyday life and workplace planning."
-            },
-            {
-                q: "The process of manufacturing has changed due to technology and _____ development.",
-                options: ["Training", "Scientific", "Facilitation", "Teaching"],
-                answer: 1,
-                exp: "Scientific breakthroughs and technological advancements drive modern manufacturing methods, automation, and precision tools. Together, science and technology continually reshape how goods are designed and produced."
-            },
-            {
-                q: "\"Neetu has excellent story telling skills. What type of intelligence is it?\"",
-                options: ["Picture Smart", "Logic Smart", "Word Smart", "Body Smart"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q4: (b) Logic Smart. In multiple-intelligence exercises, it is keyed as option (b) according to your book's answer key."
-            },
-            {
-                q: "Revathi got a job offer out of her town. She decided to refuse the offer after listing the pros and cons. She followed _____ process.",
-                options: ["Decision-making", "Conflict resolution", "Negative attitude", "Positive attitude"],
-                answer: 0,
-                exp: "Listing pros and cons before making a choice is a classic step in structured decision-making. It helps evaluate benefits and trade-offs clearly before committing."
-            },
-            {
-                q: "Which of the following is not a part of one's personality?",
-                options: ["Weaknesses", "Strengths", "Beliefs", "Skin colour"],
+                q: "21st-century education is not just about technology but also includes",
+                options: [
+                    "Cultural awareness",
+                    "Problem-solving",
+                    "Productivity",
+                    "All of the above"
+                ],
                 answer: 3,
-                exp: "Personality reflects a person's traits, habits, attitudes, strengths, weaknesses, and beliefs rather than physical skin colour. Skin colour is a physical characteristic, not a personality trait."
+                exp: "Modern 21st-century learning pairs digital literacy with problem-solving, cultural awareness, collaboration, and workplace productivity—so (d) All of the above is right[cite: 135, 136, 141]."
             },
             {
-                q: "The block of work time is called a _____ technique.",
-                options: ["Pomo", "Doro", "Pomodoro", "Domo"],
+                q: "The 4Cs of 21st-century skills refers to",
+                options: [
+                    "Communication, cooperation, critical thinking, and creativity",
+                    "Communication, collaboration, critical thinking, and creativity",
+                    "Consistency, collaboration, critical thinking, and creativity",
+                    "Communication, collaboration, critical thinking, and commitment"
+                ],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q5: (b) Communication, collaboration, critical thinking, and creativity[cite: 136, 141]."
+            },
+            {
+                q: "What does ICT stand for?",
+                options: [
+                    "Information, Creativity, and Technology",
+                    "Information, Communication, and Technology",
+                    "Innovation, Communication, and Technology",
+                    "Information, Citizenship, and Training"
+                ],
+                answer: 1,
+                exp: "ICT stands for Information, Communication, and Technology—covering digital tools, networks, and systems used to create, store, share, and process information[cite: 136, 141]."
+            },
+            {
+                q: "What makes \"Communication\" a 21st Century Skill?",
+                options: [
+                    "Today, people are communicating less and less.",
+                    "Because it's the era of internet.",
+                    "People need to clearly express their ideas to others while listening carefully to them.",
+                    "It's just there."
+                ],
                 answer: 2,
-                exp: "The Pomodoro technique organizes focused work into timed intervals (traditionally 25 minutes) followed by short breaks. It helps maintain concentration and prevent mental fatigue."
+                exp: "Effective communication in modern teams and digital workspaces requires expressing ideas clearly and listening actively to others[cite: 136, 141]."
             },
             {
-                q: "Inability to do something well is one's _____ .",
-                options: ["Weakness", "Strength", "Aspiration", "Value"],
+                q: "21st-century skills have replaced the old traditional skills for better growth in the 21st-century.",
+                options: ["True", "False"],
                 answer: 0,
-                exp: "A weakness is an area where a person currently lacks skill, proficiency, or ease. Recognizing weaknesses honestly makes it easier to practice and improve."
+                exp: "Matched to the printed answer key for Q8: (a) True[cite: 137, 141]."
             },
             {
-                q: "Rehana faced a problem with her project. She is dealing with a problem with the right attitude. This is an example of:",
-                options: ["Technical skill", "Scientific skill", "Negative attitude", "Positive attitude"],
-                answer: 3,
-                exp: "Approaching a project challenge with a constructive, solution-focused mindset shows a positive attitude. A positive attitude helps teams stay calm and overcome obstacles."
-            },
-            {
-                q: "Bijo is not good at MS excel. With his hard work, he learns to overcome weaknesses and turn them into a:",
-                options: ["Value", "Leader", "Belief", "Strength"],
-                answer: 3,
-                exp: "By practicing consistently and mastering MS Excel, Bijo turns a former weak area into a capability or strength. Effort and learning can transform skill gaps into strong workplace abilities."
-            },
-            {
-                q: "Bhanu creates 25 minutes task planner and never gets distracted in the blocked time. Which method does she follow?",
-                options: ["Pomodoro", "Blocktime", "Calendar", "Timing"],
+                q: "21st-Century skills are required for students to prepare for success in",
+                options: [
+                    "A fast-changing digital society.",
+                    "Competition in the corporate world.",
+                    "An era of entrepreneurs.",
+                    "None of these."
+                ],
                 answer: 0,
-                exp: "Working in focused 25-minute intervals without distractions follows the Pomodoro time-management method. Short, timed focus blocks make starting and finishing tasks easier."
+                exp: "21st-century skills prepare learners to adapt, learn continuously, and thrive in a fast-changing digital society and workplace[cite: 137, 141]."
             },
             {
-                q: "The way we interact, manage and deal with our external environment is known as _____ skills.",
-                options: ["Behavioural", "Musical", "Teaching", "Technical"],
-                answer: 0,
-                exp: "Behavioural skills govern how we communicate, manage emotions, collaborate, and respond to situations and people around us. They are essential for smooth workplace relationships."
-            },
-            {
-                q: "Which of the following is not a step in problem solving?",
-                options: ["Divide problem into parts", "Identify the problem", "Set timer", "Find solutions"],
-                answer: 2,
-                exp: "Identifying the issue, breaking it down into smaller parts, and finding solutions are core problem-solving steps. Simply setting a timer is not a standard step in solving a problem."
-            },
-            {
-                q: "The way we manage/solve the problem is called:",
-                options: ["Positive attitude", "Conflict resolution", "Passion", "Negative attitude"],
+                q: "____________ means being willing to listen, learn and work with others to accomplish a goal together.",
+                options: [
+                    "Communication",
+                    "Collaboration",
+                    "Creativity",
+                    "Critical thinking"
+                ],
                 answer: 1,
-                exp: "Conflict resolution involves addressing disagreements or problems constructively to reach a practical resolution. It helps restore cooperation and solve friction fairly."
+                exp: "Collaboration is working cooperatively with others, sharing ideas, and contributing toward a shared team goal[cite: 137, 141]."
             },
             {
-                q: "Things that one is good at doing are:",
-                options: ["Interests", "Concerns", "Abilities", "Passion"],
+                q: "Which is NOT a trait of an adaptable employee?",
+                options: [
+                    "Works well with a team",
+                    "Can adapt to changing work conditions",
+                    "Flexible",
+                    "Does not like change"
+                ],
+                answer: 3,
+                exp: "Adaptable workers stay flexible and adjust to shifting conditions or teamwork needs, whereas resisting or disliking change works against adaptability[cite: 137, 141]."
+            },
+            {
+                q: "Which of the following is a strategy that can be used to maintain adaptability in the workplace?",
+                options: [
+                    "Stay calm",
+                    "Develop a solution",
+                    "Keep an open mind",
+                    "All of the above"
+                ],
+                answer: 3,
+                exp: "Staying calm under pressure, keeping an open mind, and focusing on practical solutions all support workplace adaptability—so (d) All of the above applies[cite: 137, 141]."
+            },
+            {
+                q: "Self-management is also referred to as ____________",
+                options: [
+                    "Self-control",
+                    "Self-awareness",
+                    "Self-motivation",
+                    "None of these"
+                ],
+                answer: 0,
+                exp: "Self-management involves regulating your emotions, impulses, habits, and actions—closely tied to self-control[cite: 137, 141]."
+            },
+            {
+                q: "____________ is the ability to control one's emotions, thoughts and behaviour effectively in different situations.",
+                options: [
+                    "Self-guided",
+                    "Self-awareness",
+                    "Self-motivation",
+                    "Self-management"
+                ],
+                answer: 3,
+                exp: "Managing your emotions, thoughts, and behavior constructively across varying situations is the core of self-management[cite: 137, 141]."
+            },
+            {
+                q: "Life skills are helpful in developing the ____________ and ____________ behaviour of people.",
+                options: [
+                    "Adaptable and accommodating",
+                    "Emotional and stable",
+                    "Adaptable and social",
+                    "Adaptable and positive"
+                ],
+                answer: 3,
+                exp: "Matched to the printed answer key for Q15: (d) Adaptable and positive[cite: 137, 141]."
+            },
+            {
+                q: "What is the constructivist view of learning?",
+                options: [
+                    "Learning is not an active receptive process",
+                    "Students always need support and guidance for learning through text books",
+                    "Learning is an active and meaningful process",
+                    "Learning is self centered process"
+                ],
                 answer: 2,
-                exp: "Abilities refer to the practical skills and things a person is capable of doing well. Knowing your abilities helps match tasks and roles to your strengths."
+                exp: "Constructivism views learning as an active process in which learners build meaningful understanding by connecting new experiences with prior knowledge[cite: 137, 141]."
             },
             {
-                q: "Alpan does yoga in the morning. He follows Youtube classes to motivate himself. This is an example of:",
-                options: ["Self-motivation", "Decision-Making", "Problem-Solving", "Time Management"],
+                q: "Gathering insights on your personality, work-specific proficiencies and knowing about your situation-handling skills is called ____________",
+                options: [
+                    "Self-awareness",
+                    "Responsibility",
+                    "Time management",
+                    "Adaptability"
+                ],
                 answer: 0,
-                exp: "Taking initiative on your own to stay encouraged and keep a healthy routine is self-motivation. It comes from internal drive rather than someone forcing you."
+                exp: "Examining your strengths, areas to improve, values, and how you react in different situations builds self-awareness[cite: 137, 141]."
             },
             {
-                q: "Soni is trying to fix the download problem on the laptop. She did not succeed on the first attempt. What should she do?",
-                options: ["Try another way", "Never solve the problem", "Quit the job", "Quit the task"],
-                answer: 0,
-                exp: "When a first troubleshooting attempt does not work, trying another method or approach is the right next step. Persistence and alternative checks are key to technical problem solving."
-            },
-            {
-                q: "Which of the following is not a part of decision-making?",
-                options: ["Generate options", "Implement decision", "Identify problem", "Performance"],
+                q: "Stay current with best practices and read up on new information always. Prepare yourself for new changes, so that you can transition seamlessly. This skill is known as ____________",
+                options: [
+                    "Self-awareness",
+                    "Responsibility",
+                    "Time management",
+                    "Adaptability"
+                ],
                 answer: 3,
-                exp: "Decision-making involves identifying the issue, generating options, choosing, and implementing the decision. Ongoing job performance is a broader outcome rather than a step of the decision process itself."
+                exp: "Continuously updating your knowledge and preparing to transition smoothly through new tools or processes is adaptability[cite: 137, 138, 141]."
             },
             {
-                q: "Regular assessment of skills is necessary for the growth of:",
-                options: ["Career", "Job", "Interview", "Skill"],
-                answer: 0,
-                exp: "Reviewing your skills regularly helps you spot gaps early, learn new tools, and plan steady career growth. Long-term career advancement depends on continuous self-assessment and upskilling."
-            },
-            {
-                q: "Manu thinks about a problem well before making any decision. This is an example of:",
-                options: ["Self-motivation", "Critical thinking", "Logical thinking", "Time Management"],
+                q: "____________ and regulation means understanding and managing yourself including your past, values, motivations and stressors.",
+                options: [
+                    "Time-management",
+                    "Self-awareness",
+                    "Leadership",
+                    "Adaptability"
+                ],
                 answer: 1,
-                exp: "Carefully analyzing a problem and thinking through consequences before deciding reflects critical thinking. It prevents rushed choices and leads to well-reasoned conclusions."
+                exp: "Self-awareness and self-regulation involve knowing your values, triggers, stressors, and motivations so you can respond thoughtfully[cite: 137, 138, 141]."
             },
             {
-                q: "What are the advantages of time management?",
-                options: ["Achieve daily goals", "Reduce stress", "Complete tasks on time", "All of these"],
+                q: "Productivity is about ____________",
+                options: [
+                    "Duty",
+                    "Hard working",
+                    "Service",
+                    "Efficiency"
+                ],
                 answer: 3,
-                exp: "Good time management helps you finish work on schedule, hit daily targets, and lower last-minute stress. All three listed benefits work together to improve productivity."
+                exp: "Productivity reflects how efficiently time, effort, and resources are turned into meaningful output without unnecessary waste[cite: 138, 141]."
+            },
+            {
+                q: "Which of these is not a soft skill?",
+                options: [
+                    "Flexibility",
+                    "Leadership",
+                    "Typing",
+                    "Honesty"
+                ],
+                answer: 2,
+                exp: "Flexibility, leadership, and honesty are interpersonal/soft traits, whereas keyboard typing is a practical technical/computer skill[cite: 138, 141]."
+            },
+            {
+                q: "What would be a good example of a hard skill?",
+                options: [
+                    "Reliability",
+                    "Web design",
+                    "Collaboration",
+                    "Verbal communication"
+                ],
+                answer: 1,
+                exp: "Web design is a specific, teachable, and measurable technical/hard skill, whereas reliability, collaboration, and verbal communication are soft skills[cite: 138, 141]."
+            },
+            {
+                q: "What would be the best definition of a hard skill?",
+                options: [
+                    "Quantifiable skills such as abilities or talents",
+                    "Interpersonal attributes",
+                    "People skills",
+                    "Subjective skills like communication"
+                ],
+                answer: 0,
+                exp: "Hard skills are specific, teachable, and quantifiable technical abilities or proficiencies used to perform concrete tasks[cite: 138, 141]."
+            },
+            {
+                q: "What would best define a soft skill?",
+                options: [
+                    "Skills as abilities and talents",
+                    "Easier to learn than hard skills",
+                    "Skills not valued in the workplace",
+                    "Valued interpersonal skills (people skills)"
+                ],
+                answer: 3,
+                exp: "Soft skills are interpersonal and behavioral attributes—such as communication, teamwork, empathy, and adaptability—that shape how you work with others[cite: 138, 141]."
+            },
+            {
+                q: "Major changes took place in the manufacturing world with ____________",
+                options: [
+                    "Green revolution",
+                    "Milk revolution",
+                    "Industrial revolution",
+                    "White revolution"
+                ],
+                answer: 2,
+                exp: "The Industrial Revolution transformed manufacturing from small-scale manual craft into mechanized and automated factory production[cite: 135, 138, 141]."
+            },
+            {
+                q: "The process of manufacturing has changed due to technology and ____________ development",
+                options: [
+                    "Training",
+                    "Scientific",
+                    "Teaching",
+                    "Facilitation"
+                ],
+                answer: 1,
+                exp: "Scientific breakthroughs and technological advances continuously reshape manufacturing tools, materials, and processes[cite: 138, 141]."
+            },
+            {
+                q: "Regular assessment of skills is necessary for the growth of ____________.",
+                options: ["Career", "Interview", "Job", "Skill"],
+                answer: 0,
+                exp: "Periodically reviewing your strengths and skill gaps helps guide continuous learning and long-term career growth[cite: 138, 141]."
+            },
+            {
+                q: "'Neetu has excellent story telling skills. What type of intelligence is it? '",
+                options: [
+                    "Picture Smart",
+                    "Logic Smart",
+                    "Body Smart",
+                    "Word Smart"
+                ],
+                answer: 3,
+                exp: "Strong storytelling, speaking, and verbal expression reflect linguistic ('Word Smart') intelligence[cite: 138, 141]."
             },
             {
                 q: "Swaraj is looking for Internet-based/data entry jobs. What is the most important skill he needs?",
-                options: ["Basic computer skills", "Beautician skills", "Wood cutting skills", "Entrepreneurial skills"],
+                options: [
+                    "\"Basic computer skills\"",
+                    "Entrepreneurial skills",
+                    "Beautician skills",
+                    "Wood cutting skills"
+                ],
                 answer: 0,
-                exp: "Internet-based and data entry roles rely directly on basic computer skills such as typing, file handling, browsers, and office tools. Without basic computer literacy, those tasks cannot be done efficiently."
+                exp: "Online and data-entry roles require basic computer skills such as keyboarding, spreadsheets/office tools, and safe internet use[cite: 138, 139, 141]."
             },
             {
-                q: "Good time management helps in improving _____ at work.",
-                options: ["Weakness", "Performance", "Pressure", "Stress"],
-                answer: 1,
-                exp: "Managing time well allows you to prioritize important tasks and deliver quality work consistently, improving overall performance. It reduces rushed mistakes and boosts reliability."
-            },
-            {
-                q: "Rahim learns MS Office during his lunch break. This is an example of:",
-                options: ["Time Management", "Online job", "Logical thinking", "Over thinking"],
-                answer: 0,
-                exp: "Using a short break intentionally to build a useful skill shows smart time management. Making good use of small pockets of time helps you learn without falling behind."
-            },
-            {
-                q: "Meena likes to learn music in her free time. It is one of her _____ to improve.",
-                options: ["Interests", "Value", "Weakness", "Logics"],
-                answer: 0,
-                exp: "Pursuing music during free time reflects a personal interest or hobby that she enjoys developing. Interests show what a person naturally likes exploring."
-            },
-            {
-                q: "Finding a solution to any problem is known as _____ skill.",
-                options: ["Critical thinking", "Decision-making", "Over thinking", "Problem solving"],
+                q: "Which of the following is not a part of one's personality?",
+                options: [
+                    "Strengths",
+                    "Weaknesses",
+                    "Beliefs",
+                    "Skin colour"
+                ],
                 answer: 3,
-                exp: "Problem-solving skill is the ability to diagnose a challenge and find a workable solution. It is essential in every technical trade and workplace role."
+                exp: "Personality involves a person's traits, strengths, weaknesses, attitudes, and beliefs rather than physical skin color[cite: 139, 141]."
             },
             {
-                q: "_____ is one of the behavioural skills that is required to organize work efficiently and complete it on time.",
-                options: ["Cooking", "Painting", "Time Management", "Dancing"],
+                q: "Things that one is good at doing are ____________",
+                options: [
+                    "Concerns",
+                    "Interests",
+                    "Abilities",
+                    "Passion"
+                ],
                 answer: 2,
-                exp: "Time management is a key workplace skill for planning tasks, staying organized, and meeting deadlines. It helps balance multiple duties smoothly."
+                exp: "The tasks or skills you perform well are your abilities/strengths, whereas interests are what you enjoy exploring[cite: 139, 141]."
             },
             {
-                q: "If one is capable of finding solutions to problems, one will get better at:",
-                options: ["Self-motivation", "Career", "Painting", "Problem-solving"],
-                answer: 3,
-                exp: "Practicing how to work through challenges builds stronger problem-solving capability over time. Each solved issue adds practical experience for future tasks."
-            },
-            {
-                q: "_____ is a way of thinking to solve a problem.",
-                options: ["Critical thinking", "Negative attitude", "Time Management", "Self confidence"],
+                q: "Inability to do something well is one's ____________",
+                options: [
+                    "Weakness",
+                    "Aspiration",
+                    "Strength",
+                    "Value"
+                ],
                 answer: 0,
-                exp: "Critical thinking provides a structured, analytical way to examine facts, question assumptions, and solve problems effectively. It helps separate real causes from guesswork."
+                exp: "An area where a person lacks proficiency or finds a task difficult is a weakness that can be improved through practice and training[cite: 139, 141]."
+            },
+            {
+                q: "Meena likes to learn music in her free time. It is one of her ____________ to improve.",
+                options: [
+                    "Logics",
+                    "Interests",
+                    "Value",
+                    "Weakness"
+                ],
+                answer: 1,
+                exp: "Pursuing a subject you enjoy in your spare time—like learning music—reflects personal interests[cite: 139, 141]."
+            },
+            {
+                q: "Bijoy is not good at MS Excel. With his hard work, he learns to overcome weaknesses and turn them into a ____________",
+                options: [
+                    "Belief",
+                    "Value",
+                    "Leader",
+                    "Strength"
+                ],
+                answer: 3,
+                exp: "By practicing deliberately and overcoming an initial weakness in MS Excel, Bijoy turns it into a capability/strength[cite: 139, 141]."
+            },
+            {
+                q: "The way we interact, manage and deal with our external environment is known as ____________ skills.",
+                options: [
+                    "Behavioural",
+                    "Technical",
+                    "Musical",
+                    "Teaching"
+                ],
+                answer: 0,
+                exp: "Behavioral skills govern how we manage ourselves, respond to situations, and interact with people and surroundings[cite: 139, 141]."
+            },
+            {
+                q: "____________ is one of the behavioural skills that is required to organize work efficiently and complete it on time.",
+                options: [
+                    "Painting",
+                    "Cooking",
+                    "Time Management",
+                    "Dancing"
+                ],
+                answer: 2,
+                exp: "Time management helps prioritize tasks, plan work schedules, and meet deadlines reliably[cite: 139, 141]."
+            },
+            {
+                q: "The way we manage/solve the problem is called ____________",
+                options: [
+                    "\"Positive attitude\"",
+                    "Conflict resolution",
+                    "Negative attitude",
+                    "Passion"
+                ],
+                answer: 1,
+                exp: "Addressing disagreements or friction constructively to reach a fair outcome is conflict resolution[cite: 139, 141]."
+            },
+            {
+                q: "Rehana faced a problem with her project. She is dealing with a problem with the right attitude. This is an example of;",
+                options: [
+                    "Negative attitude",
+                    "Technical skill",
+                    "Scientific skill",
+                    "\"Positive attitude\""
+                ],
+                answer: 3,
+                exp: "Approaching a project setback calmly and constructively shows a positive attitude[cite: 139, 141]."
+            },
+            {
+                q: "Alpana does yoga in the morning. He follows Youtube classes to motivate himself. This is an example of",
+                options: [
+                    "Self-motivation",
+                    "Time Management",
+                    "Decision-Making",
+                    "Problem-Solving"
+                ],
+                answer: 0,
+                exp: "Taking self-directed steps to stay energized, disciplined, and encouraged is self-motivation[cite: 139, 141]."
+            },
+            {
+                q: "____________ is a way of thinking to solve a problem.",
+                options: [
+                    "Critical thinking",
+                    "Self confidence",
+                    "Negative attitude",
+                    "Time Management"
+                ],
+                answer: 0,
+                exp: "Critical thinking involves analyzing facts, questioning assumptions, and evaluating options logically to solve problems[cite: 139, 140, 141]."
+            },
+            {
+                q: "Choosing between two or more options is known as ____________ process.",
+                options: [
+                    "Manufacturing",
+                    "Decision-making",
+                    "Scientific",
+                    "Technical"
+                ],
+                answer: 1,
+                exp: "Evaluating alternatives and selecting a course of action from two or more choices is decision-making[cite: 140, 141]."
+            },
+            {
+                q: "Which of the following is not a part of decision-making?",
+                options: [
+                    "Identify problem",
+                    "\"Generate options\"",
+                    "Implement decision",
+                    "Performance"
+                ],
+                answer: 3,
+                exp: "Identifying the issue, listing/generating options, and implementing a choice are steps in decision-making, whereas 'Performance' is not one of those decision-making steps[cite: 140, 141]."
+            },
+            {
+                q: "Manu thinks about a problem well before making any decision. This is an example of;",
+                options: [
+                    "Self-motivation",
+                    "Critical thinking",
+                    "Time Management",
+                    "Logical thinking"
+                ],
+                answer: 1,
+                exp: "Matched to the printed answer key for Q43: (b) Critical thinking (carefully analyzing a problem before deciding)[cite: 140, 141]."
+            },
+            {
+                q: "Revathi got a job offer out of her town. She decided to refuse the offer after listing the pros and cons. She followed ____________ process.",
+                options: [
+                    "Decision-making",
+                    "'Positive attitude'",
+                    "Conflict resolution",
+                    "Negative attitude"
+                ],
+                answer: 0,
+                exp: "Weighing advantages and disadvantages to choose between accepting or declining an offer is structured decision-making[cite: 140, 141]."
+            },
+            {
+                q: "What are the advantages of time management?",
+                options: [
+                    "Complete tasks on time",
+                    "Achieve daily goals",
+                    "Reduce stress",
+                    "All of these"
+                ],
+                answer: 3,
+                exp: "Good time management helps finish tasks on schedule, meet daily goals, and lower last-minute stress—so (d) All of these is right[cite: 140, 141]."
+            },
+            {
+                q: "Good time management helps in improving ____________ at work.",
+                options: [
+                    "Weakness",
+                    "Performance",
+                    "Stress",
+                    "Pressure"
+                ],
+                answer: 1,
+                exp: "Organizing time effectively improves task completion, reliability, and overall work performance[cite: 140, 141]."
+            },
+            {
+                q: "The block of work time is called a ____________ technique.",
+                options: ["Doro", "Pomo", "Pomodoro", "Domo"],
+                answer: 2,
+                exp: "The Pomodoro technique breaks focused work into timed intervals (traditionally 25-minute work blocks separated by short breaks)[cite: 135, 140, 141]."
+            },
+            {
+                q: "Rahim learns MS Office during his lunch break. This is an example of;",
+                options: [
+                    "Time Management",
+                    "Over thinking",
+                    "Online job",
+                    "Logical thinking"
+                ],
+                answer: 0,
+                exp: "Using a break slot intentionally to build a useful skill is an example of practical time management[cite: 140, 141]."
+            },
+            {
+                q: "Bhanu creates 25 minutes task planner and never gets distracted in the blocked time. Which method does she follow?",
+                options: [
+                    "Pomodoro",
+                    "Timing",
+                    "Blocktime",
+                    "Calendar"
+                ],
+                answer: 0,
+                exp: "Working in focused 25-minute intervals without distraction matches the Pomodoro time-management method[cite: 135, 140, 141]."
+            },
+            {
+                q: "Finding a solution to any problem is known as ____________ skill.",
+                options: [
+                    "Over thinking",
+                    "Critical thinking",
+                    "Decision-making",
+                    "Problem solving"
+                ],
+                answer: 3,
+                exp: "Identifying an issue and working through steps to reach a workable solution is problem-solving skill[cite: 140, 141]."
+            },
+            {
+                q: "Which of the following is not a step in problem solving?",
+                options: [
+                    "Identify the problem",
+                    "Divide problem into parts",
+                    "Set timer",
+                    "Find solutions"
+                ],
+                answer: 2,
+                exp: "Identifying the problem, breaking it into smaller parts, and finding solutions are problem-solving steps, whereas 'Set timer' is a time-boxing action rather than a core problem-solving step[cite: 140, 141]."
+            },
+            {
+                q: "If one is capable of finding solutions to problems, one will get better at",
+                options: [
+                    "Self-motivation",
+                    "Problem-solving",
+                    "Career",
+                    "Painting"
+                ],
+                answer: 1,
+                exp: "Practicing and resolving problems builds greater confidence and skill in problem-solving[cite: 141]."
+            },
+            {
+                q: "Soni is trying to fix the download problem on the laptop. She did not succeed on the first attempt. What should she do?",
+                options: [
+                    "Try another way",
+                    "Quit the task",
+                    "Never solve the problem",
+                    "Quit the job"
+                ],
+                answer: 0,
+                exp: "When a first troubleshooting attempt doesn't work, trying an alternative method or checking another cause is the constructive next step[cite: 135, 141]."
             },
             {
                 q: "Steve's mother told him that the mixer grinder is not working. What should be his first step in order to solve the problem?",
-                options: ["Complain", "Identify the problem", "Throw it", "Sell the mixer"],
+                options: [
+                    "Complain",
+                    "Identify the problem",
+                    "Sell the mixer",
+                    "Throw it"
+                ],
                 answer: 1,
-                exp: "Before repairing or replacing an appliance, the first step is to identify what is actually wrong (such as power, plug, or switch). Pinpointing the cause guides safe and effective troubleshooting."
+                exp: "Before fixing or replacing an appliance, the first step in problem-solving is to inspect and identify what the actual problem is[cite: 140, 141]."
             }
         ]
     },
@@ -1365,4043 +1764,844 @@ const syllabusData = [
         chapter: "4. Basic English Skills",
         questions: [
             {
-                q: "English is a _____ language.",
-                options: ["Common", "Night", "Evening", "Day"],
+                q: "English is a ________________ language.",
+                options: ["Common", "Day", "Night", "Evening"],
                 answer: 0,
-                exp: "English is widely used as a common bridge language across workplaces, education, and different regions. Knowing basic English helps people communicate clearly in varied environments."
+                exp: "English is widely used as a common link language across education, business, and international communication[cite: 119, 129]."
             },
             {
-                q: "Action words are also called:",
-                options: ["Are", "Center", "Verbs", "Is"],
+                q: "Using Internet is easy if we learn ________________",
+                options: ["Sports", "English", "Math's", "Science"],
+                answer: 1,
+                exp: "Learning basic English makes browsing websites, reading guides, and using online tools much easier[cite: 119, 129]."
+            },
+            {
+                q: "We can learn English by ________________",
+                options: ["Cooking", "Playing", "Reading newspaper", "None"],
                 answer: 2,
-                exp: "Words that show an action, activity, or state of being—such as run, write, work, or build—are called verbs. Every complete sentence relies on a verb to express what happens."
+                exp: "Reading English newspapers regularly builds vocabulary, sentence structure, and comprehension[cite: 119, 129]."
             },
             {
-                q: "We can learn English by:",
-                options: ["Playing", "Cooking", "Reading newspaper", "None"],
-                answer: 2,
-                exp: "Reading newspapers regularly exposes you to new vocabulary, sentence structure, and everyday grammar in real context. It is a practical way to build reading and language skills."
-            },
-            {
-                q: "Tom tries to read the name boards, advertisements and posters that are in English. This helps him to:",
-                options: ["Friends", "See", "Play", "Improve his English"],
+                q: "Tom tries to read the name boards, advertisements and posters that are in English. This helps him to ________________",
+                options: ["Play", "Friends", "See", "Improve his English"],
                 answer: 3,
-                exp: "Reading everyday signs, boards, and posters builds familiarity with common words and phrases. Turning daily surroundings into practice helps improve English steadily."
+                exp: "Reading everyday English signs and posters gives practical exposure that helps improve English skills[cite: 119, 129]."
             },
             {
-                q: "Ramesh is working in Chennai. _____ likes the office environment.",
-                options: ["He", "That", "What", "It"],
+                q: "When people from different states / countries meet officially, ________________ is the commonly used language to communicate with each other.",
+                options: ["Latin", "English", "Newspaper", "Action"],
+                answer: 1,
+                exp: "English commonly serves as a shared official working language across different states and countries[cite: 119, 129]."
+            },
+            {
+                q: "Words that are used to name people, places, animals and things are ________________",
+                options: ["Person", "Table", "Naming words", "Key"],
+                answer: 2,
+                exp: "Words that name people, places, animals, or things are called naming words (nouns)[cite: 119, 129]."
+            },
+            {
+                q: "Naming words are also called ________________",
+                options: ["Nouns", "Verbs", "Action", "Pronouns"],
                 answer: 0,
-                exp: "'He' is the correct subject pronoun used to refer to a male person ('Ramesh') already mentioned. It avoids repeating the name while keeping the sentence clear."
+                exp: "In grammar, naming words that identify people, places, animals, or things are known as nouns[cite: 119, 129]."
             },
             {
-                q: "Words that are used to name people, places, animals and things are:",
-                options: ["Table", "Person", "Naming words", "Key"],
-                answer: 2,
-                exp: "Words that name people, places, animals, or things are called naming words (also known as nouns). They help identify who or what a sentence is about."
-            },
-            {
-                q: "'They' is used when we want to refer to:",
-                options: ["She", "He", "Many people", "Our"],
-                answer: 2,
-                exp: "'They' is a plural pronoun used to refer to more than one person, animal, or thing. When talking about many people or a group, 'they' replaces their names."
-            },
-            {
-                q: "Bats fly during the night. In this sentence the word Bat is:",
-                options: ["An action word", "A cool word", "A boring word", "A Naming Word"],
+                q: "Bats fly during the night. In this sentence the word Bat is ________________",
+                options: [
+                    "A boring word",
+                    "An action word",
+                    "A cool word",
+                    "A Naming Word"
+                ],
                 answer: 3,
-                exp: "In this sentence, 'Bats' names nocturnal flying animals, making it a naming word (noun). Naming words identify living creatures, objects, places, or people."
+                exp: "Here 'Bats' names the flying animals, making it a naming word (noun)[cite: 119, 129]."
             },
             {
-                q: "\"Vinay visited the dentist because he was suffering from tooth ache. Dentist treats our teeth problems. In this sentence, which is the plural word?\"",
-                options: ["Teeth", "Vinay", "Dentist", "Tooth"],
-                answer: 0,
-                exp: "'Teeth' is the plural form of 'tooth', referring to more than one tooth. 'Vinay' and 'Dentist' are singular nouns, and 'Tooth' is singular."
+                q: "Ram was asked to measure his cupboard. It was 4 feet tall. Here feet mean ________________",
+                options: ["Taste", "Hand", "Leg", "Measurement"],
+                answer: 3,
+                exp: "In '4 feet tall', 'feet' refers to a unit of length/height measurement[cite: 119, 129]."
             },
             {
                 q: "John was travelling by bus to his village. He noted the names of places that he could see on his journey. What are these words called as?",
-                options: ["Naming words", "That", "See", "His"],
+                options: ["Naming words", "His", "That", "See"],
                 answer: 0,
-                exp: "Names of places—such as towns, villages, or stations—are naming words (nouns). They label specific or general locations in a sentence."
+                exp: "Names of places seen along a route are naming words (nouns)[cite: 120, 129]."
             },
             {
-                q: "Cats is an example of _____ word.",
-                options: ["Plural", "Words", "Singular", "Opposite"],
-                answer: 0,
-                exp: "Adding '-s' to 'cat' makes 'cats', which refers to more than one cat. Therefore, 'cats' is a plural word."
-            },
-            {
-                q: "Kim fell from her bike yesterday. The action in the sentence is in _____ tense.",
-                options: ["Future", "Past", "Clear", "Present"],
+                q: "Cats is an example of ________________ word.",
+                options: ["Words", "Plural", "Singular", "Opposite"],
                 answer: 1,
-                exp: "'Fell' is the past tense of 'fall', and 'yesterday' confirms the event already happened. This places the action clearly in the past tense."
+                exp: "'Cats' refers to more than one cat, so it is a plural naming word[cite: 120, 129]."
             },
             {
-                q: "Plural form of child is:",
-                options: ["Infant", "Kid", "Person", "Children"],
-                answer: 3,
-                exp: "'Child' has an irregular plural form—'children'—rather than simply adding '-s'. Using 'children' refers to two or more young people."
-            },
-            {
-                q: "A child was working in the computer lab which had many computers. The word \"computers\" is in the _____ form.",
-                options: ["Less", "Plural", "Maximum", "Minimum"],
-                answer: 1,
-                exp: "'Computers' ends in '-s' and refers to multiple computer units in the lab. In grammar, this form is the plural."
-            },
-            {
-                q: "Naming words are also called:",
-                options: ["Nouns", "Action", "Pronouns", "Verbs"],
-                answer: 0,
-                exp: "In English grammar, naming words that identify people, places, animals, things, or ideas are called nouns. Action words are verbs, and pronouns replace nouns."
-            },
-            {
-                q: "Pronouns (ex: he, she, her) can be used in the place of:",
-                options: ["Adjective", "Verb", "Spellings", "Naming words"],
-                answer: 3,
-                exp: "Pronouns stand in for naming words (nouns) so you don't have to repeat the same noun repeatedly. Words like he, she, and her replace nouns smoothly."
-            },
-            {
-                q: "When people from different states/ countries meet officially, _____ is the commonly used language to communicate with each other.",
-                options: ["Latin", "English", "Action", "Newspaper"],
-                answer: 1,
-                exp: "English is widely used as a shared official and business link language across different states and countries. It helps people with different native languages understand one another."
-            },
-            {
-                q: "The pronoun \"I\" is used for:",
-                options: ["Many", "Myself", "That", "Other"],
-                answer: 1,
-                exp: "'I' is the first-person singular pronoun used by a speaker to refer to oneself. It stands for the person speaking about their own actions or thoughts."
-            },
-            {
-                q: "Using Internet is easy if we learn _____ .",
-                options: ["Sports", "English", "Science", "Math's"],
-                answer: 1,
-                exp: "Much of the online interface, search guidance, and technical documentation uses English. Basic English makes navigating websites and tools much easier."
-            },
-            {
-                q: "Sita and I are friends. _____ stays in Gandhi Bazar.",
-                options: ["What", "She", "And", "A"],
-                answer: 1,
-                exp: "'She' refers back to the female friend 'Sita' as the subject of the next sentence. It keeps the reference clear without repeating 'Sita'."
-            },
-            {
-                q: "Singular naming words are used when _____ person, place or thing is present.",
-                options: ["Few", "Many", "One", "None"],
+                q: "Singular naming words are used when ________________ person, place or thing is present.",
+                options: ["Many", "Few", "One", "None"],
                 answer: 2,
-                exp: "A singular noun or naming word represents a single person, place, or thing—that is, one item. Plural forms are used when there is more than one."
+                exp: "A singular naming word refers to one person, place, or thing[cite: 120, 129]."
             },
             {
-                q: "Verbs tell the action of the.",
-                options: ["Change", "Act", "Cow", "Naming words"],
+                q: "Plural form of child is ________________",
+                options: ["Person", "Infant", "Kid", "Children"],
                 answer: 3,
-                exp: "Matched to the printed corner answer key for Q22: (d) Naming words. Verbs express what the naming word (subject/noun) does or is."
+                exp: "The plural form of 'child' is 'children'[cite: 120, 129]."
             },
             {
-                q: "Ram was asked to measure his cupboard . It was 4 feet tall. Here feet mean.",
-                options: ["Hand", "Leg", "Taste", "Measurement"],
-                answer: 3,
-                exp: "In '4 feet tall', 'feet' is a unit of length used to measure height or distance. Here it functions as a measurement rather than a body part."
-            },
-            {
-                q: "\"It is going to be a sunny day tomorrow\". The action in this sentence is in _____ tense.",
-                options: ["Future", "Date", "Day", "Past"],
-                answer: 0,
-                exp: "The phrase 'is going to be' together with 'tomorrow' points to an event that has not happened yet. That makes it the future tense."
-            },
-            {
-                q: "The most effective way to get information is by:",
-                options: ["Talking", "Writing", "Reading", "Activity"],
-                answer: 2,
-                exp: "Reading lets you take in detailed, structured information accurately and review facts at your own pace. It is a core way to gather knowledge from books, guides, and notices."
-            },
-            {
-                q: "Adjectives are _____ words.",
-                options: ["Finish", "Sound", "Describing", "Neutral"],
-                answer: 2,
-                exp: "Adjectives are describing words that add detail about a noun, such as its size, color, shape, or quality. They help make descriptions more specific."
-            },
-            {
-                q: "Choose the correct sentence:",
-                options: ["The road runs on cat.", "The cat runs on the road.", "Runs on thr road cat.", "Cat road runs."],
+                q: "A child was working in the computer lab which had many computers. The word \"computers\" is in the ________________ form.",
+                options: ["Less", "Plural", "Minimum", "Maximum"],
                 answer: 1,
-                exp: "'The cat runs on the road.' follows proper English word order and makes logical sense. The other choices are either scrambled or reversed in meaning."
+                exp: "'Computers' indicates more than one computer, placing it in the plural form[cite: 120, 129]."
             },
             {
-                q: "It is a _____ knife. Fill in the correct adjective:",
-                options: ["This", "and", "There", "Sharp"],
-                answer: 3,
-                exp: "'Sharp' is an adjective that describes a key quality of a knife's blade. It tells us what kind of knife it is."
-            },
-            {
-                q: "The correct order for a sentence is:",
-                options: ["Subject, Verb, Object", "Verb, Object, Subject", "Subject, Verb", "Verb, Verb, Subject"],
+                q: "\"Vinay visited the dentist because he was suffering from tooth ache. Dentist treats our teeth problems.\" In this sentence, which is the plural word?",
+                options: ["Teeth", "Tooth", "Vinay", "Dentist"],
                 answer: 0,
-                exp: "Standard English statement order places the Subject first, followed by the Verb (action) and then the Object. This structure makes sentences clear and natural."
+                exp: "'Teeth' is the plural form of 'tooth' in the sentence[cite: 120, 129]."
             },
             {
-                q: "\"\"Arjun filled water into a large pot\". In this sentence the describing word is:",
-                options: ["Large", "Water", "Arjun", "None"],
-                answer: 0,
-                exp: "'Large' describes the size of the 'pot', acting as an adjective in the sentence. 'Arjun' and 'water' are nouns."
-            },
-            {
-                q: "Yash bought a bag which had recycle symbol. What should he do when the bag is old?",
-                options: ["Throw it in the river", "Put it in soil", "Burn", "Should dispose it in recyclable items"],
-                answer: 3,
-                exp: "A recycle symbol indicates the material should go into proper recycling rather than polluting rivers, soil, or air by burning. Disposing of it in recyclable items supports environmental care."
-            },
-            {
-                q: "The police were questioning about his crime. What type of sentence is it?",
-                options: ["Declarative (.)", "Exclamatory (!)", "Interrogative (?)", "None"],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q32: (a) Declarative (.). A declarative sentence states a fact or observation."
-            },
-            {
-                q: "Comma is used to show a _____ within the sentence.",
-                options: ["Pair", "Full stop", "Break", "Capital letter"],
-                answer: 2,
-                exp: "A comma signals a brief pause or break inside a sentence to separate clauses, items in a list, or introductory words. It keeps reading smooth and clear."
-            },
-            {
-                q: "An exclamatory sentence ends with the:",
-                options: ["Comma (,)", "Question mark (?)", "Full stop (.)", "Exclamatory mark (!)"],
-                answer: 3,
-                exp: "Sentences expressing strong emotion, surprise, or excitement end with an exclamation mark (!). Full stops end statements, and question marks end questions."
-            },
-            {
-                q: "\"Add comma wherever it is necessary. After the meeting we will go out.\"",
+                q: "Pronouns (ex: he, she, her) can be used in the place of ________________",
                 options: [
-                    "After, the meeting we will go out.",
-                    "After the meeting, we will go out.",
-                    "After the meetingwe will go out.",
-                    "After the, eeting we will go out."
+                    "Spellings",
+                    "Adjective",
+                    "Verb",
+                    "Naming words"
                 ],
-                answer: 1,
-                exp: "An introductory phrase like 'After the meeting' is followed by a comma before the main clause 'we will go out'. Option (b) places the comma properly."
-            },
-            {
-                q: "Radha has learnt how to write a sentence. Which is the subject in this sentence?",
-                options: ["How", "Sentence", "Learnt", "Radha"],
                 answer: 3,
-                exp: "'Radha' is the person performing the action of learning in the sentence, making 'Radha' the subject. 'Learnt' is the verb, and 'sentence' is part of the object."
+                exp: "Pronouns replace naming words (nouns) to avoid repeating the same name or noun[cite: 120, 129]."
             },
             {
-                q: "Sentences are:",
-                options: ["Group of words with complete meaning.", "Verbs", "Nouns", "Letters"],
+                q: "'They' is used when we want to refer to ________________",
+                options: ["He", "She", "Many people", "Our"],
+                answer: 2,
+                exp: "'They' is a plural pronoun referring to multiple people or things[cite: 120, 129]."
+            },
+            {
+                q: "The pronoun \"I\" is used for ________________",
+                options: ["Many", "Myself", "Other", "That"],
+                answer: 1,
+                exp: "The first-person singular pronoun 'I' refers to oneself ('myself')[cite: 120, 129]."
+            },
+            {
+                q: "Ramesh is working in Chennai. ________________ likes the office environment.",
+                options: ["He", "It", "She", "What"],
                 answer: 0,
-                exp: "A complete sentence is a group of words arranged to express a complete thought or meaning. Single words, letters, or parts of speech alone do not form a full sentence."
+                exp: "'He' replaces the male singular subject Ramesh[cite: 121, 129]."
+            },
+            {
+                q: "Sita and I are friends. ________________ stays in Gandhi Bazar.",
+                options: ["What", "She", "A", "And"],
+                answer: 1,
+                exp: "'She' refers to the female singular subject Sita[cite: 121, 129]."
+            },
+            {
+                q: "Action words are also called ________________",
+                options: ["Center", "Are", "Verbs", "Is"],
+                answer: 2,
+                exp: "Words that express an action or state are called verbs[cite: 121, 129]."
+            },
+            {
+                q: "Verbs tell the action of the ________________",
+                options: ["Cow", "Change", "Act", "Naming words"],
+                answer: 3,
+                exp: "Verbs tell what the naming words (nouns/pronouns) in a sentence do[cite: 121, 129]."
+            },
+            {
+                q: "Kim fell from her bike yesterday. The action in the sentence is in ________________ tense.",
+                options: ["Future", "Past", "Present", "Clear"],
+                answer: 1,
+                exp: "'Fell' and 'yesterday' indicate an action that happened in the past tense[cite: 121, 129]."
+            },
+            {
+                q: "\"It is going to be a sunny day tomorrow\". The action in this sentence is in ________________ tense.",
+                options: ["Future", "Past", "Date", "Day"],
+                answer: 0,
+                exp: "'Is going to be' and 'tomorrow' point to an event in the future tense[cite: 121, 129]."
+            },
+            {
+                q: "Arun travels to school by bus. The action word in the sentence is ________________",
+                options: ["bus", "travels", "school", "Arun"],
+                answer: 1,
+                exp: "'Travels' shows the action being performed, so it is the verb[cite: 121, 129]."
+            },
+            {
+                q: "Adjectives are ________________ words.",
+                options: ["Sound", "Finish", "Describing", "Neutral"],
+                answer: 2,
+                exp: "Adjectives are describing words that give more detail about nouns[cite: 121, 129]."
+            },
+            {
+                q: "Describing words add more information to the ________________",
+                options: ["Naming words", "Bad", "Sad", "Numbers"],
+                answer: 0,
+                exp: "Describing words (adjectives) add information about naming words (nouns)[cite: 121, 129]."
+            },
+            {
+                q: "It is a ________________ knife. Fill in the correct adjective.",
+                options: ["this", "sharp", "and", "there"],
+                answer: 1,
+                exp: "'Sharp' describes a quality of the knife[cite: 121, 129]."
+            },
+            {
+                q: "\"The sea is blue\". In this sentence ________________ is an adjective.",
+                options: ["sea", "the", "is", "blue"],
+                answer: 3,
+                exp: "'Blue' describes the color of the sea, acting as an adjective[cite: 121, 129]."
+            },
+            {
+                q: "\"Arjun filled water into a large pot\". In this sentence the describing word is ________________",
+                options: ["large", "Arjun", "water", "None"],
+                answer: 0,
+                exp: "'Large' describes the size of the pot[cite: 121, 129]."
+            },
+            {
+                q: "The punctuation in a sentence makes the meaning ________________ to understand.",
+                options: ["ambiguous", "unclear", "think", "clear"],
+                answer: 3,
+                exp: "Proper punctuation makes a sentence's meaning clear and easy to follow[cite: 121, 129]."
+            },
+            {
+                q: "The beginning of a sentence should start with ________________ letter",
+                options: ["Capital", "Small", "Cursive", "Italics"],
+                answer: 0,
+                exp: "Every sentence begins with a capital letter[cite: 121, 129]."
+            },
+            {
+                q: "Comma is used to show a ________________ within the sentence.",
+                options: ["Full stop", "Pair", "Break", "Capital letter"],
+                answer: 2,
+                exp: "A comma marks a short pause or break inside a sentence[cite: 122, 129]."
             },
             {
                 q: "Sita wanted to ask Nina about her summer plan. Choose the correct answer.",
-                options: ["Nina, what is your summer plan?", "Nina is your plan.", "What Nina asked?", "None"],
-                answer: 0,
-                exp: "Option (a) is phrased directly as a polite question addressed to Nina and ends with a question mark. It accurately asks about her summer plan."
-            },
-            {
-                q: "The punctuation in a sentence makes the meaning _____ to understand.",
-                options: ["unclear", "think", "ambiguous", "clear"],
-                answer: 3,
-                exp: "Proper punctuation marks—like periods, commas, and question marks—show pauses and sentence boundaries, making meaning clear. Without punctuation, sentences can easily confuse readers."
-            },
-            {
-                q: "\"Wow! The flowers in the park are beautiful. This is a _____ sentence.\"",
-                options: ["Exclamatory (!)", "Declarative (.)", "Interrogative (?)", "None"],
-                answer: 0,
-                exp: "Starting with 'Wow!' and ending with an exclamation mark shows strong admiration or surprise. That makes it an exclamatory sentence."
-            },
-            {
-                q: "\"The sea is blue\". In this sentence _____ is an adjective.",
-                options: ["the", "is", "sea", "Blue"],
-                answer: 3,
-                exp: "'Blue' describes the color of 'the sea', so it functions as an adjective. 'Sea' is a noun, 'is' is a verb, and 'the' is an article."
-            },
-            {
-                q: "Every complete sentence has:",
-                options: ["2 parts", "1 part", "3 parts", "4 parts"],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q42: (c) 3 parts. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "A declarative sentence tells us some information or explanation. It ends with:",
-                options: ["Question mark (?)", "Comma (,)", "Full stop (.)", "Exclamatory mark (!)"],
-                answer: 2,
-                exp: "A declarative sentence makes a statement, shares information, or gives an explanation and ends with a full stop (.). Question marks and exclamation marks serve other sentence types."
-            },
-            {
-                q: "The _____ is what or whom a sentence is about.",
-                options: ["Subject", "Object", "Predicate", "Verb"],
-                answer: 0,
-                exp: "The subject of a sentence is the person, place, thing, or idea that the sentence is about. It usually appears before the verb in standard sentences."
-            },
-            {
-                q: "Arun travels to school by bus. The action word in the sentence is:",
-                options: ["Bus", "travels", "Arun", "school"],
+                options: [
+                    "Nina is your plan.",
+                    "Nina, what is your summer plan?",
+                    "What Nina asked?",
+                    "None"
+                ],
                 answer: 1,
-                exp: "'Travels' shows the action that Arun performs to get to school, making it the verb (action word). 'Arun', 'school', and 'bus' are nouns."
+                exp: "'Nina, what is your summer plan?' uses a comma after the name and a question mark at the end[cite: 122, 129]."
             },
             {
-                q: "A poster presents information by using:",
-                options: ["Story", "Novel", "Images and colours", "Exercise for practice"],
-                answer: 2,
-                exp: "Posters attract attention and communicate key messages quickly through visual elements like images, colors, and short text. Good visuals make information easy to spot at a glance."
-            },
-            {
-                q: "Describing words add more information to the:",
-                options: ["Bad", "Sad", "Numbers", "Naming words"],
-                answer: 3,
-                exp: "Describing words (adjectives) give extra details about naming words (nouns), such as color, size, shape, or condition. They enrich what we know about the noun."
-            },
-            {
-                q: "Symbols gives us information through:",
-                options: ["Colours", "Images", "Posters", "Words"],
+                q: "Add comma wherever it is necessary. \"After the meeting we will go out.\"",
+                options: [
+                    "After, the meeting, we will go out.",
+                    "After the meeting, we will go out.",
+                    "After the, meeting we will go, out.",
+                    "After the meeting we will go out."
+                ],
                 answer: 1,
-                exp: "Symbols convey meaning visually through recognizable shapes and images—such as warning, recycling, or directional icons. They often communicate quickly without needing long sentences."
+                exp: "Place a comma after the introductory phrase: 'After the meeting, we will go out.'[cite: 122, 129]."
             },
             {
-                q: "The beginning of a sentence should start with _____ letter.",
-                options: ["Capital", "cursive", "Italics", "Small"],
+                q: "Sentences are ________________",
+                options: [
+                    "group of words with complete meaning.",
+                    "Verbs",
+                    "Nouns",
+                    "Letters"
+                ],
                 answer: 0,
-                exp: "In standard English writing, the first word of every sentence starts with a capital letter. Capitalization signals where a new sentence begins."
+                exp: "A sentence is a group of words that expresses a complete meaning[cite: 122, 129]."
+            },
+            {
+                q: "A declarative sentence tells us some information or explanation. It ends with ________________",
+                options: [
+                    "Comma (,)",
+                    "Question mark (?)",
+                    "Full stop (.)",
+                    "Exclamatory mark (!)"
+                ],
+                answer: 2,
+                exp: "A declarative statement ends with a full stop (.)[cite: 122, 129]."
+            },
+            {
+                q: "An exclamatory sentence ends with the ________________",
+                options: [
+                    "Full stop (.)",
+                    "Comma (,)",
+                    "Question mark (?)",
+                    "Exclamatory mark (!)"
+                ],
+                answer: 3,
+                exp: "An exclamatory sentence expressing strong feeling ends with an exclamation mark (!)[cite: 122, 129]."
+            },
+            {
+                q: "\"Wow! The flowers in the park are beautiful. This is a ________________ sentence.\"",
+                options: [
+                    "Declarative (.)",
+                    "Exclamatory (!)",
+                    "None",
+                    "Interrogative (?)"
+                ],
+                answer: 1,
+                exp: "Expressing excitement/admiration with '!' makes this an exclamatory sentence[cite: 122, 129]."
+            },
+            {
+                q: "The police were questioning about his crime. What type of sentence is it?",
+                options: [
+                    "Declarative (.)",
+                    "None",
+                    "Exclamatory (!)",
+                    "Interrogative (?)"
+                ],
+                answer: 0,
+                exp: "It states information ending with a period, which is a declarative sentence[cite: 122, 129]."
+            },
+            {
+                q: "Every complete sentence has ________________",
+                options: ["1 part", "2 parts", "3 parts", "4 parts"],
+                answer: 1,
+                exp: "A complete sentence has two main parts: the subject and the predicate[cite: 122, 129]."
+            },
+            {
+                q: "The ________________ is what or whom a sentence is about.",
+                options: ["Subject", "Predicate", "Object", "Verb"],
+                answer: 0,
+                exp: "The subject is the person, place, or thing the sentence is about[cite: 122, 129]."
+            },
+            {
+                q: "The correct order for a sentence is ________________",
+                options: [
+                    "Subject, Verb, Object",
+                    "Subject, Verb",
+                    "Verb, Object, Subject",
+                    "Verb, Verb, Subject"
+                ],
+                answer: 0,
+                exp: "Standard sentence order in English is Subject, Verb, Object[cite: 122, 129]."
+            },
+            {
+                q: "Radha has learnt how to write a sentence. Which is the subject in this sentence?",
+                options: ["learnt", "how", "sentence", "Radha"],
+                answer: 3,
+                exp: "'Radha' is the subject performing the action of learning[cite: 123, 129]."
+            },
+            {
+                q: "Choose the correct sentence.",
+                options: [
+                    "The road runs on cat.",
+                    "The cat runs on the road.",
+                    "Cat road runs.",
+                    "Runs on thr road cat."
+                ],
+                answer: 1,
+                exp: "'The cat runs on the road.' is grammatically complete and logical[cite: 123, 129]."
+            },
+            {
+                q: "The most effective way to get information is by ________________",
+                options: ["Writing", "Talking", "Reading", "Activity"],
+                answer: 2,
+                exp: "Reading helps gather clear, structured information from written sources[cite: 123, 129]."
+            },
+            {
+                q: "A poster presents information by using ________________",
+                options: [
+                    "Novel",
+                    "Story",
+                    "Images and colours",
+                    "Activity"
+                ],
+                answer: 2,
+                exp: "Posters communicate visually using images, colors, and short text[cite: 123, 129]."
+            },
+            {
+                q: "Symbols gives us information through ________________",
+                options: ["Colours", "Images", "Words", "Posters"],
+                answer: 1,
+                exp: "Symbols convey meaning visually through recognizable images/icons[cite: 123, 129]."
+            },
+            {
+                q: "Yash bought a bag which had recycle symbol. What should he do when the bag is old?",
+                options: [
+                    "Burn",
+                    "Throw it in the river",
+                    "Put it in soil",
+                    "Should dispose it in recyclable items"
+                ],
+                answer: 3,
+                exp: "Recyclable items should be disposed of in recycling bins rather than burned or dumped[cite: 123, 129]."
             },
             {
                 q: "Raj was driving towards Mysore. On the way he found few arrows marked next to Mysore on the board. What does it suggest ?",
-                options: ["Direction", "Way", "Map", "None"],
+                options: ["Direction", "Map", "Way", "None"],
                 answer: 0,
-                exp: "Arrows pointing alongside a destination name on a road sign indicate which direction to turn or travel. They guide drivers toward their intended route."
+                exp: "Arrows on a road sign indicate the direction to travel[cite: 123, 129]."
             },
             {
-                q: "_____ questions gives clear indications of the information the person wants to know.",
-                options: ["Wh-", "No", "Yes or No", "Both (b) and (c)"],
+                q: "People can hear the emotions and see our facial expression when we ________________",
+                options: ["Speak", "Listen", "Taste", "See"],
                 answer: 0,
-                exp: "Wh- questions (such as who, what, where, when, why, and how) ask for specific details or facts. They guide the speaker toward exact information rather than just a yes or no."
+                exp: "Speaking conveys tone/emotion vocally while facial expressions show feelings visually[cite: 123, 129]."
             },
             {
-                q: "_____ contact with the people we are speaking help us to communicate confidently.",
-                options: ["Nose", "Eye", "Skin", "Ear"],
+                q: "________________ contact with the people we are speaking help us to communicate confidently.",
+                options: ["Nose", "Eye", "Ear", "Skin"],
                 answer: 1,
-                exp: "Maintaining natural eye contact shows attentiveness, sincerity, and confidence during a conversation. It helps build connection and trust with the listener."
+                exp: "Eye contact supports confident, attentive communication[cite: 123, 129]."
             },
             {
-                q: "Naveen is fond of dogs, but Sheetal hates dogs. In this sentence who likes dogs?",
-                options: ["Naveen", "Sheetal", "Both A&B", "Dog"],
-                answer: 0,
-                exp: "The sentence states that Naveen is 'fond of dogs' (likes them), while Sheetal 'hates dogs'. Therefore, Naveen is the one who likes dogs."
+                q: "Emotions can be expressed through your ________________",
+                options: ["Height", "Weight", "Voice", "Situation"],
+                answer: 2,
+                exp: "Tone and inflection in your voice help express emotions while speaking[cite: 123, 129]."
             },
             {
                 q: "Sudha said \"I feel that these lights are too bright.\" What is she communicating?",
-                options: ["Answer", "Idiom", "Question", "Opinion Phrase"],
+                options: [
+                    "Question",
+                    "Answer",
+                    "Idiom",
+                    "Opinion Phrase"
+                ],
                 answer: 3,
-                exp: "'I feel that...' expresses a personal viewpoint or feeling rather than a question or fixed idiom. It acts as an opinion phrase sharing her reaction to the lighting."
+                exp: "'I feel that...' expresses a personal opinion/impression[cite: 123, 129]."
             },
             {
-                q: "Malini is attending her new school today. She introduces herself as:",
-                options: ["Hello everyone!", "Good bye", "What's up guys", "Longtime everyone"],
-                answer: 0,
-                exp: "'Hello everyone!' is a friendly, polite, and appropriate greeting when meeting a new class or group for the first time. Farewells or overly casual slang fit different situations."
-            },
-            {
-                q: "Effective communication is to both:",
-                options: ["speak and listen well", "See well", "Learn well", "Speak well"],
-                answer: 0,
-                exp: "Good communication is a two-way process that requires expressing ideas clearly and listening carefully to others. Speaking without listening—or listening without clear expression—misses half the exchange."
-            },
-            {
-                q: "'I adore' phrase is used to express _____ of something.",
-                options: ["A bad feeling", "A dislike", "A strong admiration", "A poor admiration"],
-                answer: 2,
-                exp: "To 'adore' someone or something means to like or admire it deeply and affectionately. It expresses strong positive appreciation or fondness."
-            },
-            {
-                q: "Listening is important to _____ the information given.",
-                options: ["Overcome", "Forget", "Understand", "Disobey"],
-                answer: 2,
-                exp: "Careful listening allows you to catch key details, instructions, and meaning accurately. Without listening well, it is easy to misunderstand what was said."
-            },
-            {
-                q: "_____ greetings are used while speaking to friends and family.",
-                options: ["Due", "Formal", "Informal", "None"],
-                answer: 2,
-                exp: "Informal greetings are warm, relaxed expressions used with close friends, family, and familiar peers. Formal greetings are reserved for workplaces, interviews, and official settings."
-            },
-            {
-                q: "Teacher Meena advised her students to write down 2 or 3 sentences when she explains the lesson. How does it help the students?",
-                options: ["Speak", "Recollect what she said", "Read", "Write"],
+                q: "How should Tom tell others that he prefers teacher John is better than teacher Jack?",
+                options: [
+                    "I order",
+                    "In my opinion",
+                    "I disagree",
+                    "I want"
+                ],
                 answer: 1,
-                exp: "Writing brief summary notes helps students capture key points and recall what was taught later. Short notes act as a memory aid during revision."
+                exp: "Using 'In my opinion' states a personal preference politely[cite: 123, 129]."
             },
             {
-                q: "Things or activities that we enjoy are:",
-                options: ["Negative", "Dislikes", "Both (a) and (b)", "Likes"],
-                answer: 3,
-                exp: "Activities, subjects, or things we enjoy doing are our likes. Things we do not enjoy or want to avoid are dislikes."
+                q: "Effective communication is to both.",
+                options: [
+                    "Speak and listen well",
+                    "Speak well",
+                    "See well",
+                    "Learn well"
+                ],
+                answer: 0,
+                exp: "Effective communication involves both speaking/expressing clearly and listening well[cite: 123, 124, 129]."
+            },
+            {
+                q: "We have to ________________ for instructions in classroom",
+                options: ["Learn", "Listen", "Work", "None"],
+                answer: 1,
+                exp: "Listening carefully to instructions in class ensures accuracy and safety[cite: 123, 124, 129]."
+            },
+            {
+                q: "Listening is important to ________________ the information given.",
+                options: [
+                    "Forget",
+                    "Overcome",
+                    "Understand",
+                    "Disobey"
+                ],
+                answer: 2,
+                exp: "Listening helps us understand shared information correctly[cite: 123, 124, 129]."
             },
             {
                 q: "Rahul spends 30 minutes everyday watching news. He writes down few sentences about what is said. What is he trying to do?",
-                options: ["Practicing listening", "Practicing Movements", "Practicing News", "None"],
+                options: [
+                    "Practicing listening",
+                    "Practicing News",
+                    "Practicing Movements",
+                    "None"
+                ],
                 answer: 0,
-                exp: "Listening to spoken news and summarizing what he hears builds active listening and comprehension skills. Taking short notes reinforces attention to spoken details."
+                exp: "Listening to news and summarizing points builds active listening skills[cite: 123, 124, 129]."
             },
             {
-                q: "How should Tom tell other that he prefers teacher John is better than Jack? _____ teacher John is a better teacher than teacher Jack.",
-                options: ["I order", "In my opinion", "I want", "I disagree"],
+                q: "Teacher Meena advised her students to write down 2 or 3 sentences when she explains the lesson. How does it help the students?",
+                options: [
+                    "Speak",
+                    "Recollect what she said",
+                    "Write",
+                    "Read"
+                ],
                 answer: 1,
-                exp: "'In my opinion' politely frames a personal preference or judgment about the teachers. It shows he is sharing his own view rather than stating an absolute command."
+                exp: "Short notes help students recall and recollect what was taught[cite: 123, 124, 129]."
             },
             {
-                q: "People can hear the emotions and see our facial expression when we:",
-                options: ["Speak", "Taste", "See", "Listen"],
+                q: "Things or activities that we enjoy are ________________",
+                options: [
+                    "Dislikes",
+                    "Negative",
+                    "Both (a) & (b)",
+                    "Likes"
+                ],
+                answer: 3,
+                exp: "Things or activities we enjoy are our likes[cite: 123, 124, 129]."
+            },
+            {
+                q: "Dislikes are things towards which we have ________________",
+                options: [
+                    "Negative emotion",
+                    "Positive emotion",
+                    "Likes",
+                    "None"
+                ],
                 answer: 0,
-                exp: "When we speak, our tone of voice conveys emotion while our facial expressions show feeling visually. Both vocal tone and expression shape how spoken words are received."
+                exp: "Dislikes reflect negative feelings or preference against something[cite: 123, 124, 129]."
             },
             {
-                q: "Smith! Would you like playing cricket or football this evening? If Smith likes to play both how will he answer? _____ playing any of them.",
-                options: ["I don't mind", "I want", "I won't", "I hate"],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q65: (a) I don't mind. It follows your book's answer key for this exercise question."
+                q: "'I adore' phrase is used to express ________________ of something.",
+                options: [
+                    "A dislike",
+                    "A bad feeling",
+                    "A strong admiration",
+                    "A poor admiration"
+                ],
+                answer: 2,
+                exp: "'I adore' expresses strong admiration or affection[cite: 123, 124, 129]."
             },
             {
-                q: "Dislikes are things towards which we have:",
-                options: ["Negative emotion", "Likes", "Positive emotion", "None"],
-                answer: 0,
-                exp: "Dislikes involve an unfavorable or negative feeling or reluctance toward an activity or object. Likes reflect positive interest or enjoyment."
-            },
-            {
-                q: "Formal greetings are used in:",
-                options: ["Family", "Workplace", "Friends", "House"],
+                q: "Naveen is fond of dogs. but Sheetal hates dogs. In this sentence who likes dogs?",
+                options: ["Sheetal", "Naveen", "Both (a) & (b)", "Dog"],
                 answer: 1,
-                exp: "Formal greetings (such as 'Good morning' or polite professional salutations) fit workplaces, offices, interviews, and official meetings. Casual greetings are used at home with family and friends."
+                exp: "Naveen is fond of dogs, whereas Sheetal dislikes them[cite: 123, 124, 129]."
             },
             {
-                q: "We have to _____ for instructions in classroom.",
-                options: ["Listen", "Work", "Learn", "None"],
+                q: "Smith! Would you like playing cricket or football this evening? If Smith likes to play both how will he answer?",
+                options: [
+                    "I don't mind",
+                    "I hate",
+                    "I want",
+                    "I won't"
+                ],
                 answer: 0,
-                exp: "Listening attentively in class ensures you follow instructions accurately and avoid mistakes. Good listening is the foundation for understanding tasks and lessons."
+                exp: "'I don't mind' shows he is happy playing either sport[cite: 123, 124, 129]."
+            },
+            {
+                q: "Formal greetings are used in ________________",
+                options: [
+                    "Family",
+                    "Workplace",
+                    "House",
+                    "Friends"
+                ],
+                answer: 1,
+                exp: "Formal greetings are appropriate in a workplace or professional setting[cite: 123, 124, 129]."
+            },
+            {
+                q: "________________ greetings are used while speaking to friends and family.",
+                options: ["Formal", "Due", "Informal", "None"],
+                answer: 2,
+                exp: "Informal greetings are used with friends and family[cite: 123, 124, 129]."
             },
             {
                 q: "Which of these is an informal greeting?",
-                options: ["Good morning", "Good evening", "Good day", "Hey"],
+                options: ["Good day", "Good morning", "Good evening", "Hey"],
                 answer: 3,
-                exp: "'Hey' is a casual, informal greeting used with friends or familiar acquaintances. Phrases like 'Good morning' or 'Good evening' are more formal or polite standard greetings."
+                exp: "'Hey' is a casual, informal greeting[cite: 123, 124, 129]."
             },
             {
-                q: "Emotions can be expressed through your:",
-                options: ["Weight", "Height", "Voice", "Situation"],
-                answer: 2,
-                exp: "Pitch, pace, warmth, and tone in your voice naturally express emotions such as excitement, calm, or concern. Weight and height do not convey emotion."
-            },
-            {
-                q: "Sanju met her cousin Kheerti accidentally in a mall. How should she greet her?",
-                options: ["Long time, no see!", "Thank you!", "Take care!", "What are you doing here?"],
-                answer: 0,
-                exp: "'Long time, no see!' is a friendly, natural greeting when bumping into someone you haven't seen in a while. It fits a warm, informal reunion with a cousin."
-            },
-            {
-                q: "Phone call has _____ phases.",
-                options: ["Middle", "Different", "End", "Three"],
-                answer: 3,
-                exp: "A standard phone call follows three main phases: opening/greeting, the main body/purpose of the call, and closing/goodbye. Structuring calls this way keeps them clear and polite."
-            },
-            {
-                q: "Vinutha was questioned whether she has completed her degree in an interview. How should she respond stating that she has completed?",
-                options: ["No", "Yes", "Yes, I have completed my degree", "Completed my degree"],
-                answer: 2,
-                exp: "In an interview, 'Yes, I have completed my degree' is a complete, clear, and polite answer. One-word replies like 'Yes' alone sound less complete in formal interviews."
-            },
-            {
-                q: "A person who makes a call:",
-                options: ["Keypad", "Caller", "Contacts", "Phase"],
+                q: "Malini is attending her new school today. She introduces herself as ________________",
+                options: [
+                    "Good bye",
+                    "Hello everyone!",
+                    "What's up guys",
+                    "Longtime everyone"
+                ],
                 answer: 1,
-                exp: "The person who initiates or places a phone call is called the caller. The person who answers it is the receiver."
+                exp: "'Hello everyone!' is a polite, welcoming way to greet a new group[cite: 124, 125, 129]."
             },
             {
-                q: "When two or more people give their thoughts and view on a topic. It is:",
-                options: ["Listening", "Reading", "Group discussion", "Speaking"],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q75: (d) Group discussion. Sharing and exchanging viewpoints on a topic among participants is a group discussion."
+                q: "Sanju met her cousin Keerti accidentally in a mall. How should she greet her?",
+                options: [
+                    "Long time, no see!",
+                    "What are you doing here?",
+                    "Thank you!",
+                    "Take care!"
+                ],
+                answer: 0,
+                exp: "'Long time, no see!' fits meeting a cousin unexpectedly after a gap[cite: 124, 125, 129]."
             },
             {
-                q: "Ryan wants to speak to HR about his work. He should specify the name of his job, place of work and _____ .",
-                options: ["Senior name", "His needs", "Team mates", "Some information about his responsibilities"],
+                q: "When you ask someone something it is ________________",
+                options: ["Answer", "Blank", "Question", "Response"],
+                answer: 2,
+                exp: "Asking someone for information is a question[cite: 125, 129]."
+            },
+            {
+                q: "Question always end with a ________________",
+                options: [
+                    "Comma",
+                    "Question mark ?",
+                    "Exclamation mark !",
+                    "Full stop"
+                ],
+                answer: 1,
+                exp: "Questions end with a question mark (?)[cite: 125, 129]."
+            },
+            {
+                q: "________________ questions gives clear indications of the information the person wants to know.",
+                options: [
+                    "Wh-",
+                    "Yes or No",
+                    "No",
+                    "Both (b) & (c)"
+                ],
+                answer: 0,
+                exp: "Wh- questions ask specifically for details like who, what, when, where, or why[cite: 125, 129]."
+            },
+            {
+                q: "Vinitha was questioned whether she has completed her degree in an interview. How should she respond stating that she has completed?",
+                options: [
+                    "Yes",
+                    "No",
+                    "Yes, I have completed my degree",
+                    "Completed my degree"
+                ],
+                answer: 2,
+                exp: "'Yes, I have completed my degree' is a clear, complete interview answer[cite: 125, 129]."
+            },
+            {
+                q: "Tutor asked his student whether he knew to use Windows? How should the student answer?",
+                options: [
+                    "Done",
+                    "Yes, I know how to use Windows",
+                    "Yup",
+                    "I will know"
+                ],
+                answer: 1,
+                exp: "'Yes, I know how to use Windows' is a direct, polite response[cite: 125, 129]."
+            },
+            {
+                q: "When two or more people give their thoughts and view on a topic, It is ________________",
+                options: [
+                    "Speaking",
+                    "Listening",
+                    "Reading",
+                    "Group discussion"
+                ],
                 answer: 3,
-                exp: "Sharing your job title, work location, and a brief note on your responsibilities gives HR clear context right away. This helps them locate your record and understand your role."
+                exp: "Multiple people sharing thoughts and views on a topic is a group discussion[cite: 125, 129]."
+            },
+            {
+                q: "Group discussion helps us ________________",
+                options: [
+                    "Learn more",
+                    "Solve big problems",
+                    "Create problems",
+                    "Both (a) & (b)"
+                ],
+                answer: 3,
+                exp: "Group discussion helps both learn more and solve bigger problems together[cite: 125, 129]."
             },
             {
                 q: "Which of these should not be used to express your opinion in a group discussion?",
-                options: ["It seems to me that", "Listen to me", "I don't quite agree", "In my opinion"],
+                options: [
+                    "It seems to me that",
+                    "Listen to me",
+                    "In my opinion",
+                    "I don't quite agree"
+                ],
                 answer: 1,
-                exp: "Phrases like 'In my opinion', 'It seems to me that', and 'I don't quite agree' state viewpoints respectfully. Simply barking 'Listen to me' sounds demanding rather than constructive."
-            },
-            {
-                q: "Shyam and Ram applied for the same job. Shyam read Job description in detail and made note of important details. Who will know more about the company?",
-                options: ["Shyam", "Ram", "Both A&B", "None"],
-                answer: 0,
-                exp: "Because Shyam carefully read the job description and noted key details, he is better informed about the role and company. Preparation gives a clear advantage during applications and interviews."
-            },
-            {
-                q: "Rita had to attend a group discussion on behalf of her company. What is she supposed to do before the meeting?",
-                options: ["Attend classes", "Attend party", "Be prepared about the topic", "Take leave"],
-                answer: 2,
-                exp: "Preparing on the discussion topic beforehand helps Rita share relevant points clearly and confidently. Going in prepared represents her company professionally."
-            },
-            {
-                q: "Question always end with a:",
-                options: ["Comma ,", "Question mark ?", "Full stop .", "Exclamation mark !"],
-                answer: 1,
-                exp: "Direct questions in English end with a question mark (?). Full stops end statements, and exclamation marks end exclamations."
-            },
-            {
-                q: "Receiver is a person who _____ the call.",
-                options: ["Dialer", "Blocked", "Receives", "None"],
-                answer: 2,
-                exp: "The receiver is the person who answers or receives an incoming phone call. The dialer or caller is the person placing the call."
-            },
-            {
-                q: "When you ask someone something it is:",
-                options: ["Blank", "Answer", "Question", "Response"],
-                answer: 2,
-                exp: "Asking someone for information or clarification forms a question. An answer or response is what comes back in reply."
-            },
-            {
-                q: "Bindu receives a call from JJ company promoting a discount sale. She couldn't clearly hear the details. How is she supposed to ask the person to repeat the information?",
-                options: ["What is it?", "Could you please repeat?", "I don't know", "Speak loud"],
-                answer: 1,
-                exp: "'Could you please repeat?' is a polite, clear way to ask someone to say something again when you missed details. Polite requests keep phone interactions courteous."
-            },
-            {
-                q: "Harish made a call to the Senior manager in a company. How is he supposed to start the conversation?",
-                options: ["Greet the person", "Thank the person", "Good bye", "Purpose of call"],
-                answer: 0,
-                exp: "Starting a call with a polite greeting sets a respectful tone before stating the purpose of the call. Thanking and saying goodbye belong later in or at the end of the call."
-            },
-            {
-                q: "Document which has details of a job is:",
-                options: ["Responsibilities", "Skill", "Job details", "None"],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q85: (c) Job details. It describes the duties, role information, and requirements of a job."
-            },
-            {
-                q: "Location for the job means:",
-                options: ["Description", "Name", "Title", "Place"],
-                answer: 3,
-                exp: "Job location refers to the physical place, city, site, or work setup where the job is based. It tells applicants where they will be working."
+                exp: "'Listen to me' is abrupt; polite phrases are preferred in group discussions[cite: 125, 129]."
             },
             {
                 q: "Mahesh and his team discussed about the steps to be followed to complete the project at the earliest. He was happy with the suggestions given by his teammates and granted to follow the same. How would he convey it?",
                 options: [
                     "I agree with your plan of action",
+                    "You must follow what I tell you",
                     "Don't come here to talk",
-                    "I don't agree with your plan",
-                    "You must follow what I tell you"
+                    "I don't agree with your plan"
                 ],
                 answer: 0,
-                exp: "'I agree with your plan of action' clearly and positively confirms that Mahesh accepts the team's approach. Collaborative agreement keeps team morale high."
+                exp: "'I agree with your plan of action' politely confirms support for the team's steps[cite: 125, 126, 129]."
             },
             {
-                q: "Ravi read job description which specified \"Familiarity with MS office\". Should he have a:",
-                options: ["Certification", "Degree", "Know how to use MS Office", "Study"],
+                q: "Rita had to attend a group discussion on behalf of her company. What is she supposed to do before the meeting?",
+                options: [
+                    "Attend party",
+                    "Attend classes",
+                    "Be prepared about the topic",
+                    "Take leave"
+                ],
                 answer: 2,
-                exp: "'Familiarity with MS Office' means practical working knowledge—knowing how to use tools like Word, Excel, or PowerPoint. It does not strictly require a separate degree."
+                exp: "Preparing on the discussion topic beforehand helps her participate effectively[cite: 126, 129]."
+            },
+            {
+                q: "A person who makes a call:",
+                options: ["Keypad", "Caller", "Phase", "Contacts"],
+                answer: 1,
+                exp: "The person making a call is the caller[cite: 126, 129]."
+            },
+            {
+                q: "Receiver is a person who ________________ the call.",
+                options: ["Blocked", "Dialer", "Receives", "None"],
+                answer: 2,
+                exp: "The receiver is the person who receives/answers the call[cite: 126, 129]."
+            },
+            {
+                q: "Phone call has ________________ phases",
+                options: ["End", "Middle", "Different", "Three"],
+                answer: 3,
+                exp: "A phone call has three main phases: opening, middle/purpose, and closing[cite: 126, 129]."
+            },
+            {
+                q: "Bindu receives a call from JJ company promoting a discount sale. She couldn't clearly hear the details. How is she supposed to ask the person to repeat the information?",
+                options: [
+                    "What is it?",
+                    "Could you please repeat?",
+                    "Speak loud",
+                    "I don't know"
+                ],
+                answer: 1,
+                exp: "'Could you please repeat?' politely asks for unclear details to be repeated[cite: 126, 129]."
+            },
+            {
+                q: "Harish made a call to the Senior manager in a company. How is he supposed to start the conversation?",
+                options: [
+                    "Greet the person",
+                    "Purpose of call",
+                    "Thank the person",
+                    "Good bye"
+                ],
+                answer: 0,
+                exp: "Starting a call by greeting the person sets a respectful tone[cite: 126, 129]."
+            },
+            {
+                q: "Document which has details of a job is ________________",
+                options: [
+                    "Skill",
+                    "Responsibilities",
+                    "Job details",
+                    "None"
+                ],
+                answer: 2,
+                exp: "A job details document outlines the role and requirements[cite: 126, 129]."
+            },
+            {
+                q: "Job title is the name of ________________",
+                options: [
+                    "Company name",
+                    "Role you join",
+                    "Company Job",
+                    "Summary"
+                ],
+                answer: 1,
+                exp: "A job title names the specific role or position[cite: 126, 129]."
+            },
+            {
+                q: "Location for the job means ________________",
+                options: ["Title", "Description", "Name", "Place"],
+                answer: 3,
+                exp: "Job location refers to the place where the job is situated[cite: 126, 129]."
+            },
+            {
+                q: "Ravi read job description which specified \"Familiarity with MS office\". Should he have a ________________",
+                options: [
+                    "Degree",
+                    "Certification",
+                    "Know how to use MS Office",
+                    "Study"
+                ],
+                answer: 2,
+                exp: "Familiarity with MS Office means knowing how to use MS Office tools[cite: 126, 129]."
+            },
+            {
+                q: "Shyam and Ram applied for the same job. Shyam read Job description in detail and made note of important details. Who will know more about the company?",
+                options: ["Ram", "Shyam", "Both (a) & (b)", "None"],
+                answer: 1,
+                exp: "Shyam read and noted the job details carefully, so he knows more[cite: 127, 129]."
             },
             {
                 q: "If you work in a large & popular company, what type of information is good to share about the workplace?",
-                options: ["Type of job & Company name", "Location", "Name of the workplace alone", "None of the above"],
+                options: [
+                    "Type of job & Company name",
+                    "Name of the workplace alone",
+                    "Location",
+                    "None of the above"
+                ],
                 answer: 0,
-                exp: "Sharing both the company name and the type of job you do gives clear, complete context about your role. Mentioning only the workplace name leaves out what you actually do."
+                exp: "Sharing both the company name and the type of job gives clear context[cite: 127, 129]."
             },
             {
                 q: "Which of these is not a positive word about your work?",
-                options: ["Exciting", "Fun", "Boring", "Interesting"],
+                options: ["Fun", "Exciting", "Boring", "Interesting"],
                 answer: 2,
-                exp: "'Exciting', 'fun', and 'interesting' express positive engagement with work, whereas 'boring' describes a lack of interest. Therefore, 'boring' is not a positive word."
+                exp: "'Boring' is not a positive word compared to fun, exciting, or interesting[cite: 127, 129]."
             },
             {
-                q: "A person who works with us is a:",
-                options: ["Family", "Co-worker", "Friend", "None"],
+                q: "A person who works with us is a ________________",
+                options: ["Friend", "Coworker", "Family", "None"],
                 answer: 1,
-                exp: "A colleague or teammate who works alongside you in an organization is called a co-worker. While coworkers can become friends, 'co-worker' is the exact workplace term."
+                exp: "Someone working alongside you at your job is a coworker[cite: 127, 129]."
             },
             {
-                q: "Group discussion helps us:",
-                options: ["Learn more", "Solve big problems", "Create problems", "Both (a) and (b)"],
+                q: "Rai is answering a interview question about his work place. He was not happy with the current team mates. Should he specify ?",
+                options: ["Yes", "No", "His wish", "None"],
+                answer: 1,
+                exp: "Avoid complaining about teammates during a job interview[cite: 127, 129]."
+            },
+            {
+                q: "Ryan wants to speak to HR about his work. He should specify the name of his job. place of work and ________________",
+                options: [
+                    "Team mates",
+                    "Senior name",
+                    "His needs",
+                    "Some information about his responsibilities"
+                ],
                 answer: 3,
-                exp: "Group discussions pool different ideas and perspectives to solve complex problems and learn new viewpoints from others. Both (a) and (b) are key benefits."
+                exp: "Sharing brief details of his responsibilities helps HR understand his role[cite: 127, 128, 129]."
             },
             {
-                q: "Rai is answering an interview question about his work place. He was not happy with the current team mates. Should he specify ?",
-                options: ["His wish", "No", "Yes", "None"],
-                answer: 1,
-                exp: "Complaining or speaking negatively about teammates in an interview creates a poor impression. Keeping answers constructive and professional is much better."
-            },
-            {
-                q: "Tutor asked his student whether he knew to use Windows? How should the student answer?",
-                options: ["Done", "Yes, I know how to use Windows", "I will know", "Yup"],
-                answer: 1,
-                exp: "'Yes, I know how to use Windows' is a clear, polite, and complete response that directly answers the tutor's question. Slang or one-word replies are less clear."
-            },
-            {
-                q: "Most of the government job calls will be in _____ format.",
-                options: ["Paper format", "Indirect", "In person", "Direct"],
+                q: "Most of the government job calls will be in ________________ format.",
+                options: [
+                    "Paper format",
+                    "Direct",
+                    "Indirect",
+                    "In person"
+                ],
                 answer: 0,
-                exp: "Matched to the printed corner answer key for Q95: (a) Paper format. It follows your book's answer key for this item."
+                exp: "Government job notifications and applications commonly follow formal paper/printed formats[cite: 128, 129]."
             },
             {
-                q: "Job title is the name of:",
-                options: ["Company name", "Role you join", "Summary", "Company Job"],
+                q: "An introduction letter is a ________________",
+                options: [
+                    "e-mail",
+                    "Cover letter",
+                    "Letter",
+                    "Mail"
+                ],
                 answer: 1,
-                exp: "A job title names the specific role or position you hold—such as Electrician, Technician, or Support Executive. It identifies your function within the organization."
+                exp: "A letter introducing yourself alongside an application is a cover letter[cite: 128, 129]."
             },
             {
-                q: "When you are interested in working for a company, you will write a _____ letter.",
-                options: ["Referral", "Leave", "Application", "Prospecting"],
+                q: "When you are interested in working for a company, you will write a ________________ letter",
+                options: [
+                    "Application",
+                    "Referral",
+                    "Leave",
+                    "Prospecting"
+                ],
                 answer: 3,
-                exp: "Matched to the printed corner answer key for Q97: (d) Prospecting. It follows your book's answer key for this question."
+                exp: "A prospecting letter expresses interest in working with a company[cite: 128, 129]."
+            },
+            {
+                q: "Latha's uncle works in the company where she has applied for job. He gives her his employer details to her. What type of cover letter will Latha write?",
+                options: [
+                    "Referral",
+                    "Letter of interest",
+                    "Leave letter",
+                    "Letter of absence"
+                ],
+                answer: 0,
+                exp: "Referencing a contact/employee at the company makes it a referral cover letter[cite: 128, 129]."
             },
             {
                 q: "Shilpa is applying for a job online. She sends her application by email. What is she supposed to mention in the subject line to make it easy for the employer to find her email?",
-                options: ["Shilpa- Age", "Shilpa- Job Position", "Previous experience", "Education qualification"],
+                options: [
+                    "Shilpa-Age",
+                    "Shilpa-Job Position",
+                    "Education qualification",
+                    "Pervious experience"
+                ],
                 answer: 1,
-                exp: "Including her name and the job position applied for in the email subject line helps recruiters sort and locate her application quickly. Clear subject lines improve visibility."
-            },
-            {
-                q: "Latha's uncle works in the company where she has applied for job. He gives her his employee details to her. What type of cover letter will Latha write?",
-                options: ["Referral", "Leave letter", "Letter of absence", "Letter of interest"],
-                answer: 0,
-                exp: "When applying through an existing employee's contact or recommendation, it is a referral application/cover letter. Mentioning the referrer connects her application to an internal contact."
-            },
-            {
-                q: "A introduction letter is a:",
-                options: ["e-mail", "Cover letter", "Mail", "Letter"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q100: (b) Cover letter. A cover letter introduces you and explains why you suit the opportunity."
+                exp: "Including her name and the job position in the subject line helps employers locate the email easily[cite: 128, 129]."
             }
         ]
-    },
+    }
 
-    {
-        year: "1st",
-        chapter: "5. Career Development & Goal Setting",
-        questions: [
-            {
-                q: "An occupation undertaken for a long period and with opportunities for progress is called:",
-                options: ["Work", "Career", "Job", "None"],
-                answer: 1,
-                exp: "A career spans the long-term path of roles, learning, and growth an individual pursues over time. Unlike a single short-term task or job, it involves ongoing development and advancement."
-            },
-            {
-                q: "Nithya has a set goal to get 75% in her 10th exam. This is a _____ goal.",
-                options: ["smart", "great", "star", "real"],
-                answer: 0,
-                exp: "Aiming for a clear percentage (75%) in a defined exam gives Nithya a specific, measurable target to work toward. That clarity makes it a smart goal."
-            },
-            {
-                q: "Balance in _____ is important to have a healthy and happy life.",
-                options: ["job satisfaction", "career demand", "work-life", "salary"],
-                answer: 2,
-                exp: "Balancing work commitments with personal rest, family, and health prevents burnout over the long run. Healthy work-life balance supports both well-being and steady performance."
-            },
-            {
-                q: "Raghu's father had a typewriting press/shop. Now, he is replacing typewriters with _____",
-                options: ["Phones", "Computer", "Radio", "TV"],
-                answer: 1,
-                exp: "Computers and word-processing software have replaced manual typewriters in offices and typing shops. Adapting to modern digital tools keeps a business relevant as technology changes."
-            },
-            {
-                q: "Sanjay is working as a college principal. He may have multiple _____ over the years.",
-                options: ["issues", "tours", "jobs", "field"],
-                answer: 2,
-                exp: "Over the course of a long career, a person often holds several different jobs or positions with growing responsibilities. Each role adds experience toward overall career growth."
-            },
-            {
-                q: "Latha is planning to join a beauty salon. But she is not very sure about this profession. What should she do?",
-                options: ["Discuss with Professionals", "Discuss with classmates", "Discuss with parents", "Discuss with strangers"],
-                answer: 0,
-                exp: "Speaking with people already working in the field gives realistic insight into daily work, training, and career prospects. Informed advice helps Latha decide with confidence."
-            },
-            {
-                q: "Things that one loves to do are called:",
-                options: ["Job", "Abilities", "Interests", "Work"],
-                answer: 2,
-                exp: "Activities and subjects that naturally capture your attention and enjoyment are your interests. Knowing your interests helps guide you toward satisfying work and learning."
-            },
-            {
-                q: "Suraj has finished his ITI course. He can create a career path that helps him progress towards his _____ and _____ .",
-                options: ["cooking and painting", "goals and Objectives", "singing and dancing", "strengths and weakness"],
-                answer: 1,
-                exp: "A structured career path turns training into steady steps toward a person's broader goals and specific objectives. Planning ahead keeps skill-building focused on real targets."
-            },
-            {
-                q: "Nisha loves cooking. But she is good at dancing. Her ability is:",
-                options: ["cooking", "dancing", "singing", "painting"],
-                answer: 1,
-                exp: "While cooking is what she enjoys (her interest), dancing is what she performs well—making dancing her ability. Separating interests from abilities helps build a realistic career plan."
-            },
-            {
-                q: "Which is not a way to collect data about a career?",
-                options: ["Playing cricket", "Career guidance agencies", "Magazines", "News papers"],
-                answer: 0,
-                exp: "Career guidance agencies, newspapers, and industry magazines provide useful information about roles, qualifications, and job trends. Playing cricket is a sport/recreation rather than a career research source."
-            },
-            {
-                q: "A _____ path is a series of jobs to help you progress towards your goals.",
-                options: ["career", "unsatisfying", "foot", "work"],
-                answer: 0,
-                exp: "A career path connects roles and experiences over time in a direction that moves you closer to your goals. Each step builds competence for the next stage."
-            },
-            {
-                q: "One must choose the career path based on the changing _____ .",
-                options: ["Abilities", "Cities", "Interests", "Market demands"],
-                answer: 3,
-                exp: "Job markets shift as industries adopt new technologies and skills, so checking market demands keeps a career choice practical. Matching skills to real demand improves employment prospects."
-            },
-            {
-                q: "SMART stands for _____ .",
-                options: [
-                    "Specific, Measurable, Achievable, Relevant, and Time-Bound.",
-                    "Specific, Measurable, Achievable, Relevant, and Trim",
-                    "Specific, Measurable, Archive, Relevant, and Time-Bound.",
-                    "Specific, Memorable, Achievable, Relevant, and Time-Bound."
-                ],
-                answer: 0,
-                exp: "SMART goals are Specific, Measurable, Achievable, Relevant, and Time-Bound. Using this framework turns vague wishes into actionable, trackable plans."
-            },
-            {
-                q: "Creating _____ posters can give a lot of clarity on the career.",
-                options: ["Career pathway", "Work", "Ability", "Interest"],
-                answer: 0,
-                exp: "Mapping out steps, skills, and milestones on a career pathway poster makes your progression visually clear. Seeing the stages side by side helps organize preparation."
-            },
-            {
-                q: "Activities that one is good at and can do are called:",
-                options: ["Abilities", "Passion", "Interests", "None"],
-                answer: 0,
-                exp: "Abilities are the practical skills and tasks you can perform effectively. Identifying your abilities helps you choose roles where you can deliver strong results."
-            },
-            {
-                q: "Prem has completed his fashion design course. Which of the following he must consider choosing a career path?",
-                options: ["Abilities", "Interests", "Passion", "All of them"],
-                answer: 3,
-                exp: "Choosing a strong career path benefits from considering what you enjoy (interests/passion) alongside what you can do well and market opportunities. All of these matter when planning ahead."
-            },
-            {
-                q: "A process by which we can understand changing world of work is:",
-                options: ["Trends", "Market Scan", "Demands", "Career pathways"],
-                answer: 1,
-                exp: "A market scan involves researching current openings, industry shifts, and employer expectations in the world of work. It helps align training and job search with real opportunities."
-            },
-            {
-                q: "We should choose our career based on our:",
-                options: ["disadvantages", "strengths", "workplace", "weakness"],
-                answer: 1,
-                exp: "Building a career around your strengths plays to what you do well and can develop further. Strengths give you a solid foundation for confidence and growth."
-            },
-            {
-                q: "The source of information for a market scan can be:",
-                options: ["Industry visits", "Internet", "Alumni", "All of them"],
-                answer: 3,
-                exp: "Information for a market scan can come from online research, visiting workplaces/industries, and speaking with alumni or professionals. Combining sources gives a fuller picture."
-            },
-            {
-                q: "Siddhu is planning to start his career. He should have:",
-                options: ["career plan", "resume", "education", "All of them"],
-                answer: 3,
-                exp: "Starting a career goes more smoothly when you have relevant education/skills, a clear career plan, and a ready resume. All three support effective job entry."
-            },
-            {
-                q: "Everything that we do outside work is:",
-                options: ["Personal life", "Tuition", "Professional life", "Dislikes"],
-                answer: 0,
-                exp: "Time spent with family, resting, pursuing hobbies, and handling personal matters outside job duties makes up personal life. Keeping it healthy supports overall balance."
-            },
-            {
-                q: "A clear plan and action taken for your life is:",
-                options: ["career plan", "Personal life", "Career", "None"],
-                answer: 0,
-                exp: "A career plan outlines your target direction, required skills, milestones, and concrete steps to reach them. Taking action on that plan turns goals into progress."
-            },
-            {
-                q: "The goal that someone plan to achieve within a year is called a:",
-                options: ["steps", "long term goal", "century", "none"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q23: (b) long term goal. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Jack is very good at MS excel. When he must apply for job based on his _____",
-                options: ["Abilities", "Interests", "Decision", "Mood"],
-                answer: 0,
-                exp: "Strong proficiency in MS Excel is a practical skill/ability that Jack can highlight when applying for relevant roles. Matching job applications to your abilities improves your fit."
-            },
-            {
-                q: "Ramesh wanted to collect 50 stamps in 6 months. So, he started by collecting two stamps every week. This is a _____ goal.",
-                options: ["short-term", "long term", "life-time", "unrealistic"],
-                answer: 0,
-                exp: "A six-month target broken into weekly steps is a short-term goal with a clear timeline and pace. Steady weekly progress makes the overall target manageable."
-            }
-        ]
-    },
 
-    {
-        year: "1st",
-        chapter: "6. Communication Skills",
-        questions: [
-            {
-                q: "We can share our thoughts, ideas and feelings through _____ .",
-                options: ["Communication", "Watching", "Reading", "Hearing"],
-                answer: 0,
-                exp: "Communication is the process of exchanging thoughts, ideas, feelings, and information between people. Watching, reading, and hearing are individual senses or activities rather than the full exchange process."
-            },
-            {
-                q: "Samuel meets his co-worker Jerry everyday in office. When we are with a co-worker, we should not stand or sit _____ to him.",
-                options: ["Too close", "Minimum distance", "Very Far", "Never"],
-                answer: 0,
-                exp: "Standing or sitting too close can invade personal space and make a co-worker uncomfortable in an office setting. Maintaining comfortable professional spacing respects personal boundaries."
-            },
-            {
-                q: "Which among these is not a type of communication?",
-                options: ["Non-Verbal", "Visual", "Verbal", "Sorrow"],
-                answer: 3,
-                exp: "Verbal, non-verbal, and visual are standard types/modes of communication. Sorrow is an emotion or feeling rather than a communication mode."
-            },
-            {
-                q: "Letter is a form of _____ communication.",
-                options: ["Spoken", "Non-verbal", "Written", "Telephone"],
-                answer: 2,
-                exp: "A letter uses written words on paper or digital text to convey messages, making it written communication. It provides a clear record of what was communicated."
-            },
-            {
-                q: "The way we sit, our facial expression and body language show _____ communication.",
-                options: ["Non- verbal", "Strength", "Physical fitness", "None"],
-                answer: 0,
-                exp: "Posture, facial expressions, gestures, and body movement convey meaning without spoken or written words. Together, these form non-verbal communication."
-            },
-            {
-                q: "Shouting shows we are angry. Talking very slowly shows we are tired or sleepy. What part of non-verbal communication helps us to understand this?",
-                options: ["Hand movements", "Smile", "Tone of voice", "Eye movements"],
-                answer: 2,
-                exp: "Volume, speed, pitch, and vocal inflection are part of tone of voice (paralanguage). They reveal mood or energy level alongside the words spoken."
-            },
-            {
-                q: "Forms of verbal communication _____ .",
-                options: ["Speaking", "Written", "Both (a) and (b)", "Learning"],
-                answer: 2,
-                exp: "Verbal communication involves using words—either by speaking aloud or by writing them down. Both speaking and written words are forms of verbal communication."
-            },
-            {
-                q: "Tom received a letter, but it did not have any details of who sent it. The letter was missing the _____ address.",
-                options: ["Receiver's", "Sender's", "Subject", "Greetings"],
-                answer: 1,
-                exp: "Because Tom received the letter, the receiver's address worked, whereas details about who sent it were missing. That means the sender's address was left out."
-            },
-            {
-                q: "Seetha is speaking to her customers to understand how to impreove her business. What type of ommunication is this?",
-                options: ["Verbal Communication", "No Communication", "Non-Verbal Communication", "Written communication"],
-                answer: 0,
-                exp: "Speaking directly with customers uses spoken words to exchange questions and feedback. That makes it verbal communication."
-            },
-            {
-                q: "You can speak to your friend _____",
-                options: ["Informally", "Formally", "Quietly", "None"],
-                answer: 0,
-                exp: "Conversations with close friends are relaxed and casual, which is informal communication. Formal communication is better suited for official meetings, interviews, or managers."
-            },
-            {
-                q: "Effective communication needs to be:",
-                options: ["Clear", "Simple", "Complete", "All of the above"],
-                answer: 3,
-                exp: "Strong workplace communication is clear, easy to follow (simple), and includes all necessary details (complete). Combining clarity, simplicity, and completeness prevents misunderstandings."
-            },
-            {
-                q: "A formal letter can be used for _____ purposes.",
-                options: ["Boring", "Official", "Fighting", "Friendhship"],
-                answer: 1,
-                exp: "Formal letters follow a structured format for business, workplace, academic, or government matters. Official communication is their primary purpose."
-            },
-            {
-                q: "Raj and Tej talk to each other only on the phone. What type of communication is this?",
-                options: ["Non-Verbal Communication", "Sign communication", "Verbal Communication", "Written communication"],
-                answer: 2,
-                exp: "Talking over a phone call uses spoken words to converse, which is a form of verbal communication. Even without seeing each other, spoken language carries the message."
-            },
-            {
-                q: "\"Reg\" in the letter means _____ .",
-                options: ["Regarding", "Greetings", "Subject", "Body"],
-                answer: 0,
-                exp: "In letters and memos, 'Reg.' or 'Re:' stands for 'Regarding', indicating the topic or subject the letter is about. It helps readers quickly identify the main point."
-            },
-            {
-                q: "Verbal communication is the use of _____ .",
-                options: ["Maths", "Words", "Sign", "Images"],
-                answer: 1,
-                exp: "Verbal communication relies on words—whether spoken aloud or written down—to share meaning. Signs, images, and numbers without words fall outside word-based verbal expression."
-            },
-            {
-                q: "Sam wanted to apply for a job. He thought of writing a cover letter to the company. But his friend suggested to attach _____ with the cover letter.",
-                options: ["Leave", "Brochure", "Formal", "Resume"],
-                answer: 3,
-                exp: "A cover letter introduces an applicant and is paired with a resume summarizing education, skills, and experience. Attaching a resume gives the employer full candidate details."
-            },
-            {
-                q: "Nitya wanted to discuss an issue with her teammates. What type of communication is it?",
-                options: ["Written", "Verbal", "Video", "Image"],
-                answer: 1,
-                exp: "Discussing a workplace issue with teammates involves talking and exchanging ideas using words. That makes it verbal communication."
-            },
-            {
-                q: "Distance between yourself and the other person is called _____ .",
-                options: ["Spatial distance", "Informal", "Relationship", "Close"],
-                answer: 0,
-                exp: "Physical spacing between people in an interaction is referred to as spatial distance. Appropriate distance varies with setting, culture, and relationship."
-            },
-            {
-                q: "Cherry is going for an interview. What should she not do?",
-                options: ["Wear formal dress", "Apply too much makeup or perfume", "Wear clean clothes", "Take her resume"],
-                answer: 1,
-                exp: "Dressing neatly in formal attire and bringing a resume are good interview habits. Heavy perfume or excessive makeup can be distracting in a close interview setting."
-            },
-            {
-                q: "Clear communication leads to _____ .",
-                options: ["Opposite work", "Different work", "Slow work", "Faster work"],
-                answer: 3,
-                exp: "When instructions and expectations are clear from the start, people spend less time clarifying confusion and complete tasks faster. Clear communication reduces rework and delays."
-            },
-            {
-                q: "Which is not a type of communication?",
-                options: ["Non-verbal", "Written", "Verbal", "Driving"],
-                answer: 3,
-                exp: "Verbal, written, and non-verbal are forms of communication. Driving is operating a vehicle rather than a type of communication."
-            },
-            {
-                q: "Which is not a type of non-verbal communication?",
-                options: ["E-mail", "Hand movements", "Facial expression", "Eye-contact"],
-                answer: 0,
-                exp: "Hand movements, facial expressions, and eye contact are wordless non-verbal cues. An e-mail uses written text, so it is written/verbal communication."
-            },
-            {
-                q: "Formal communication is used at _____ .",
-                options: ["House", "Party", "Friend", "Workplace"],
-                answer: 3,
-                exp: "Formal communication is standard in offices, workplaces, and official settings where polite, structured language is expected. Casual settings like parties or home use informal speech."
-            },
-            {
-                q: "Tina and Lyra's team are working together to finish the school painting project. What should both the teams do to finish the project?",
-                options: ["Resist", "Argue", "Share responsibility", "Fight"],
-                answer: 2,
-                exp: "Sharing tasks and responsibility helps teams coordinate smoothly and finish a group project on time. Arguing, resisting, or fighting slows progress and harms teamwork."
-            },
-            {
-                q: "Whenever we are communicating we have to be dressed appropriately, maintain our body language and maintain _____ .",
-                options: ["Make up", "Shout", "Eye contact", "None"],
-                answer: 2,
-                exp: "Appropriate dress, open body language, and steady eye contact support confident, attentive communication. Shouting disrupts conversations and undermines professionalism."
-            },
-            {
-                q: "Priya recieved costructive (helpful) criticism from her manager about her latest project. What should she do?",
-                options: ["Understand", "Thank her manager", "Listen", "All the above"],
-                answer: 3,
-                exp: "When receiving helpful feedback, listening carefully, understanding the points, and thanking the manager shows maturity. All three actions help turn feedback into improvement."
-            },
-            {
-                q: "At workplace, communication must follow the _____",
-                options: ["Text", "Ideas", "6Cs", "Close"],
-                answer: 2,
-                exp: "Workplace communication guidelines commonly emphasize the 6Cs (such as clear, concise, concrete, correct, coherent, and complete). Following these principles keeps messages effective."
-            },
-            {
-                q: "If a person recieves harsh, unfair and very negative criticism, they feel very unhappy. What type of criticism is this?",
-                options: ["Fair Criticism", "Helpful criticism", "Unfair criticism", "None"],
-                answer: 2,
-                exp: "Harsh, unfair, or purely negative remarks that do not help someone improve are considered unfair criticism. Constructive feedback aims to guide improvement respectfully."
-            },
-            {
-                q: "Surya and his team of 10 members are in a meeting. Surya is speaking in Hindi. 6 members in his team understand Hindi. 4 members do not understand Hindi. What should Surya not do?",
-                options: ["Talking", "Remove 4 members", "Meeting his team", "Speak in Hindi"],
-                answer: 1,
-                exp: "Excluding or removing team members because of a language gap harms inclusion and teamwork. Instead, Surya should use a shared language or translate so everyone participates."
-            },
-            {
-                q: "Ram, Vinay and Sandeep are working as a team to finish the geography project. Vinay is sharing his thoughts. What are Vinay and Sandeep supposed to do?",
-                options: ["Listen actively", "Go around the school", "Play", "None"],
-                answer: 0,
-                exp: "When a teammate shares ideas during project work, listening actively helps capture useful points and avoids repeating work. Distractions or walking away stall team progress."
-            },
-            {
-                q: "Different people work together on the same task is called _____ .",
-                options: ["Teamwork", "Meeting", "Discussion", "Project"],
-                answer: 0,
-                exp: "People collaborating together toward a shared task or goal is teamwork. Effective teamwork combines individual strengths for a common outcome."
-            },
-            {
-                q: "Negative comments made about our action or performance is called _____ .",
-                options: ["Congragulations", "Appreciation", "Criticism", "Reward"],
-                answer: 2,
-                exp: "Negative remarks or judgment directed at a person's actions, work, or performance are called criticism. Congratulations, appreciation, and rewards recognize positive effort."
-            },
-            {
-                q: "Sharing will help everyone feel involved and _____",
-                options: ["Sad", "Happy", "Motivated", "Close"],
-                answer: 2,
-                exp: "Openly sharing information and ideas makes team members feel valued, included, and motivated to contribute. Secrecy or one-way control often lowers morale."
-            },
-            {
-                q: "Organizations communicate mainly through _____",
-                options: ["Letters", "E-mails", "Unfamiliar words", "Project"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q34: (b) E-mails. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Argument or disagreement between two groups of people is called _____",
-                options: ["happiness", "conflict", "teamwork", "none"],
-                answer: 1,
-                exp: "Disagreements, clashing views, or arguments between individuals or groups are called conflict. Handling conflict constructively keeps teams working together."
-            },
-            {
-                q: "We start communicating when we are _____",
-                options: ["Parents", "Adults", "Children", "Old"],
-                answer: 2,
-                exp: "People begin communicating from early childhood through sounds, gestures, expressions, and language. Communication skills continue growing throughout life."
-            },
-            {
-                q: "Conflict in workplace affects _____",
-                options: ["Get more salary", "Ability to work", "Clean the office", "Common"],
-                answer: 1,
-                exp: "Unresolved workplace conflict creates tension and distraction, which affects people's ability to work together smoothly. Resolving issues early protects productivity."
-            },
-            {
-                q: "The concept of _____ best describes importance of teamwork.",
-                options: ["unity", "synergy", "group", "team"],
-                answer: 1,
-                exp: "Synergy means the combined effort of a team achieves more than individuals working apart in isolation. It captures why effective teamwork is so valuable."
-            },
-            {
-                q: "James had to meet his team members Suraj, Reena and Nagma on Friday. James called Suraj and Reena. But he did not inform Nagma. This is an example of _____",
-                options: ["Poor communication", "Stress", "Typing error", "Poor listening"],
-                answer: 0,
-                exp: "Leaving a team member out of meeting details is a clear lapse in sharing information, which is poor communication. Keeping all relevant members informed prevents missed meetings."
-            },
-            {
-                q: "Shwetha and Rakshit are coworkers. They are angry with each other because they have not completed a project propely. Which is a good way to resolve such conflicts in the workplace?",
-                options: ["Remove members", "Find different ways to solve the problem", "Give police complaint", "Beat each other"],
-                answer: 1,
-                exp: "Focusing calmly on practical ways to fix the project delay helps resolve workplace conflict constructively. Blame or hostility only makes the situation worse."
-            },
-            {
-                q: "Vishu has to send some secret, official documents to his manager. How should he not send it?",
-                options: ["Whatsapp", "Speed Post", "Directly meet his manager and give", "Email"],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q41: (a) Whatsapp. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Exchange of ideas happen through _____ .",
-                options: ["Communication", "Watching", "Listening", "Singing"],
-                answer: 0,
-                exp: "Exchanging ideas, thoughts, and information between people is what communication is all about. Listening is one part of receiving, while communication covers the full exchange."
-            },
-            {
-                q: "During Criticism we must remain _____ and _____ to the person.",
-                options: ["shout and cry", "calm and listen", "happy and Joyful", "fight and cry"],
-                answer: 1,
-                exp: "Staying calm and listening carefully during feedback or criticism helps you hear useful points without escalating tension. Emotional outbursts make productive dialogue harder."
-            },
-            {
-                q: "Vinod met his new manager at his workplace. He had to _____ himself first.",
-                options: ["thank", "introduce", "praise", "appreciate"],
-                answer: 1,
-                exp: "When meeting a new manager or colleague for the first time, introducing yourself politely is the natural first step. It establishes who you are and your role."
-            },
-            {
-                q: "Kishore's manager gave him positive and negative feedback. Kishore is feeling confused. What should he do next?",
-                options: [
-                    "Try to understand the negative points given by the manager.",
-                    "Try to understand the positive points given by his manager.",
-                    "Calm down and think.",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "When feedback feels overwhelming or confusing, pausing calmly, reviewing both strengths and areas to improve, and clarifying helps. All three steps support clear next action."
-            },
-            {
-                q: "Conflict usually creates _____ .",
-                options: ["Negative emotions", "Happy emotions", "Positive emotions", "Fight"],
-                answer: 0,
-                exp: "Disagreements and friction at work often trigger frustration, anger, or stress—which are negative emotions. Recognizing this helps address issues calmly and constructively."
-            },
-            {
-                q: "Rita talks to her customers. But she is unable to understand what they say. What should she do?",
-                options: ["Improve her listening skills", "Fight with customers", "Stop talking to them", "Stop her business"],
-                answer: 0,
-                exp: "If Rita struggles to follow what customers say, strengthening her listening skills and asking clarifying questions helps most. Better listening improves service and prevents errors."
-            },
-            {
-                q: "Satish always argues with his manager when his manager gives him feedback. What do you do Satish would do?",
-                options: ["Listen and understand", "Feel nervous", "Get angry", "Avoid his manager"],
-                answer: 0,
-                exp: "Listening carefully to understand the feedback before responding is far more productive than arguing. It helps Satish learn what can be improved."
-            },
-            {
-                q: "You are scared to communicate with others. What are some ways to solve this problem?",
-                options: [
-                    "Find your strengths about communication",
-                    "Find ways to improve & learn more about your weakness",
-                    "Find your weakness about communication",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Overcoming hesitation in communication starts with knowing what you already do well, identifying weak spots, and practicing ways to improve. All three steps build confidence."
-            },
-            {
-                q: "You are unable to share your message properly in an email. Which skill should you improve?",
-                options: [
-                    "Writting communication", 
-                    "Reading", 
-                    "Speaking", 
-                    "Playing"],
-                answer: 0,
-                exp: "Emails rely on clear text, structure, and tone, so improving written communication helps convey messages accurately. Practicing concise, well-organized writing makes emails easier to understand."
-            }
-        ]
-    },
-
-    {
-        year: "1st",
-        chapter: "7. Diversity and Inclusion",
-        questions: [
-            {
-                q: "Physical body and the sexual organs that we are born with refers to person's _____ .",
-                options: ["gender", "sex", "biodata", "age"],
-                answer: 1,
-                exp: "Biological characteristics, physical anatomy, and reproductive organs present at birth define a person's sex. Gender refers more broadly to social and cultural roles, identities, and expectations."
-            },
-            {
-                q: "People of different sex, gender, caste, class, culture, age, physical appearance, education, abilities must feel _____",
-                options: [
-                    "safe and respected",
-                    "unsafe and worried",
-                    "unsafe and bullied",
-                    "threatened and policed"
-                ],
-                answer: 0,
-                exp: "An inclusive society and workplace ensures every individual feels safe, valued, and respected regardless of background or identity. Mutual respect builds trust and equal participation."
-            },
-            {
-                q: "Boys are often discouraged from expressing their _____",
-                options: ["thoughts", "emotions", "joyness", "ideas"],
-                answer: 1,
-                exp: "Social stereotypes often pressure boys to hide feelings like sadness, fear, or vulnerability rather than expressing emotions openly. Allowing healthy emotional expression supports overall well-being."
-            },
-            {
-                q: "Anita and her partner are paid the same salary for the same job. This is a good example of _____",
-                options: [
-                    "discrimination",
-                    "gender equality",
-                    "jealousy",
-                    "stereotype"
-                ],
-                answer: 1,
-                exp: "Equal pay for equal work—regardless of gender—demonstrates gender equality in the workplace. It ensures fairness and values ability and output equally."
-            },
-            {
-                q: "Azim wants to learn dancing and challange gender stereotype. It is completely _____",
-                options: ["impossible", "irrelavant", "opposite", "okay"],
-                answer: 3,
-                exp: "Pursuing interests like dance or any hobby regardless of gender expectations is completely okay. Challenging rigid stereotypes lets people develop their genuine talents."
-            },
-            {
-                q: "Equality means in the same situation, people have the _____ .",
-                options: [
-                    "same status",
-                    "same opportunities",
-                    "same rights",
-                    "all of these"
-                ],
-                answer: 3,
-                exp: "Equality in equivalent situations means people share equal rights, equal opportunities, and equal standing without unfair bias. All three elements belong to true equality."
-            },
-            {
-                q: "In India, more _____ under the age of 5 do not get enough nourishment.",
-                options: ["girls", "boys", "animals", "men"],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q7: (a) girls. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "\" _____ is a belief/idea which may not be true.\"",
-                options: ["Gender", "Sex", "Stereotype", "Feminine"],
-                answer: 2,
-                exp: "A stereotype is an oversimplified, generalized belief or assumption about a group of people that may not reflect reality or individual differences. Questioning stereotypes helps judge people fairly as individuals."
-            },
-            {
-                q: "Julee is treated differently due to her skin colour. It is _____ .",
-                options: ["discrimination", "jealous", "sexual Harassment", "fight"],
-                answer: 0,
-                exp: "Treating someone unfairly or unequally because of skin color or appearance is discrimination. Fair treatment judges people by their work and character instead."
-            },
-            {
-                q: "Tanvi's team has many barriers to having a diverse workforce. This may lead to _____ .",
-                options: ["peace", "conflicts", "stability", "productivity"],
-                answer: 1,
-                exp: "Unaddressed barriers, exclusion, or misunderstandings within a team can spark friction and conflicts. Overcoming barriers helps teams collaborate smoothly."
-            },
-            {
-                q: "\"Ajaa says women are better teachers than men. Sunita stops her and said that you cannot say something like this because it is _____ \".",
-                options: ["idea", "suggestion", "opinion", "discrimination"],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q11: (d) discrimination. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Even though Roopa is highly efficient at her job, her manager gives most of the field/travel related projects to Ramesh. This can be an example of",
-                options: ["stereotype", "angry", "trust", "stress"],
-                answer: 0,
-                exp: "Assigning field or travel roles based on gender assumptions rather than a person's proven efficiency reflects a gender stereotype. Role assignments should match capability and merit."
-            },
-            {
-                q: "Irrespective of their gender identities; all people must have the same rights. This is called _____",
-                options: [
-                    "Gender equality",
-                    "Gender Descrimination",
-                    "Gender Stereotype",
-                    "Gender rights"
-                ],
-                answer: 0,
-                exp: "Equal rights, responsibilities, and opportunities across all gender identities define gender equality. It forms a core principle of fairness and inclusion."
-            },
-            {
-                q: "_____ is a serious issue that affects an individual's mental, emotional, physical wellbeing in the workplace.",
-                options: [
-                    "Meeting with the manager",
-                    "Company rules",
-                    "Sexual harassment",
-                    "Travel leave"
-                ],
-                answer: 2,
-                exp: "Workplace sexual harassment is a serious violation of dignity and safety that harms mental, emotional, and physical well-being. Safe workplaces enforce strict zero-tolerance policies."
-            },
-            {
-                q: "Neena is born as differently abled. Her teachers must treat her _____",
-                options: ["unevenly", "differently", "equally", "unlike"],
-                answer: 2,
-                exp: "Treating a differently abled student equally with dignity and respect—while providing needed support or access—fosters inclusion. Fairness ensures every learner can participate."
-            },
-            {
-                q: "Discrimination can make a person feel _____",
-                options: ["disturbed", "weak", "divided", "all of the above"],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q16: (c) divided. Discrimination creates social division and alienates people from one another."
-            },
-            {
-                q: "Workplace is a place where employees from different backgrounds are hired and they work in a safe and respectful environment. This is an example of _____ .",
-                options: ["diversity", "emotions", "thoughts", "ideas"],
-                answer: 0,
-                exp: "Hiring people from varied backgrounds and supporting them in a safe, respectful setting reflects workplace diversity. It brings different viewpoints together on a team."
-            },
-            {
-                q: "A diverse workplace increases _____ .",
-                options: ["productivity", "stress", "tension", "workload"],
-                answer: 0,
-                exp: "When people with varied skills and perspectives work together respectfully, teams often solve problems better and boost productivity. Inclusion turns variety into stronger output."
-            },
-            {
-                q: "\" _____ can lead to division of people, communites and families.\"",
-                options: ["Ego", "Anger", "Discrimination", "Gender"],
-                answer: 2,
-                exp: "Unfair bias and discrimination separate people by group or background, leading to division within communities and families. Respect and fairness keep relationships stronger."
-            },
-            {
-                q: "Meena is not comfortable talking to her colleagues in English. This is an example of",
-                options: [
-                    "cultural barrier",
-                    "caste barrier",
-                    "communication barrier",
-                    "gender barrier"
-                ],
-                answer: 2,
-                exp: "Discomfort or difficulty speaking in a particular language at work creates a communication barrier. Supporting clear, accessible communication helps everyone share ideas."
-            },
-            {
-                q: "Women and men are often not paid the same salary for the same job. This is known as _____",
-                options: [
-                    "Learning gap",
-                    "Wage gap",
-                    "Gender gap",
-                    "Nutrition gap"
-                ],
-                answer: 1,
-                exp: "A difference in pay between men and women performing equal work is known as the wage gap (or gender pay gap). Equal pay for equal work addresses this disparity."
-            },
-            {
-                q: "\"The practice of including people with respect and empathy is called _____ \".",
-                options: ["inclusion", "culture", "conflict", "gender"],
-                answer: 0,
-                exp: "Actively welcoming and valuing everyone with empathy and respect is inclusion. It ensures all team members have a voice and belong."
-            },
-            {
-                q: "Under POSH, a workplace is a",
-                options: [
-                    "all places visited by the employee for the purpose of work",
-                    "transportation provided by the employer",
-                    "office space",
-                    "all of these"
-                ],
-                answer: 3,
-                exp: "Under the POSH Act, a workplace covers the main office as well as employer-provided transport and any site visited for work duties. All listed settings fall under its scope."
-            },
-            {
-                q: "Inclusion in a workplace happens when every member of the company gets the same _____ at work.",
-                options: ["chances", "nutrition", "culture", "age"],
-                answer: 0,
-                exp: "Workplace inclusion gives every employee fair chances to participate, contribute, and grow. Equal access to opportunities helps everyone thrive."
-            },
-            {
-                q: "As per the POSH Act, any workplace that has 10 or more employees must constitute an _____",
-                options: [
-                    "Internal Committee (IC)",
-                    "Police Station",
-                    "Employees",
-                    "Help desk"
-                ],
-                answer: 0,
-                exp: "Under the POSH Act (2013), organizations with 10 or more employees are required to set up an Internal Committee (IC) to handle complaints fairly and confidentially."
-            },
-            {
-                q: "Subir wants to celebrate all festivals at the workplace. This shows that he is _____",
-                options: ["inclusive", "disciplined", "silent", "productive"],
-                answer: 0,
-                exp: "Recognizing and celebrating diverse cultural festivals respects different backgrounds across the team. That mindset shows Subir is inclusive."
-            },
-            {
-                q: "The word Chairperson needs to be used instead of Chairman. This is a pracitce of _____",
-                options: ["angry", "attitude", "ego", "inclusion"],
-                answer: 3,
-                exp: "Using gender-neutral job titles like 'Chairperson' instead of 'Chairman' promotes inclusion and equal representation. Language choices can help avoid gender bias."
-            },
-            {
-                q: "The Indian government passed the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act in 2013. In simpler terms, it is also called _____ .",
-                options: ["SHWW", "PPR", "SOS", "POSH"],
-                answer: 3,
-                exp: "The 2013 law on preventing, prohibiting, and redressing sexual harassment of women at work is commonly referred to as POSH. It sets legal safeguards and complaint mechanisms."
-            },
-            {
-                q: "An inclusive environment is needed for happiness and _____ at work.",
-                options: ["ideas", "growth", "stereotype", "wage gap"],
-                answer: 1,
-                exp: "When employees feel included and respected, they can learn, contribute, and advance—supporting both happiness and growth at work."
-            },
-            {
-                q: "Sexual Harassment at workplace can happen at",
-                options: [
-                    "office whatsapp group",
-                    "office online meeting",
-                    "office",
-                    "all of these"
-                ],
-                answer: 3,
-                exp: "Workplace harassment is not limited to physical office rooms; it can also occur in online meetings or work chat/WhatsApp groups. Therefore, 'all of these' applies."
-            }
-        ]
-    },
-
-    {
-        year: "1st",
-        chapter: "8. Financial and Legal Literacy",
-        questions: [
-            {
-                q: "Financial literacy is understanding the way money is",
-                options: ["Spent", "Invested", "Saved", "All of them"],
-                answer: 3,
-                exp: "Financial literacy involves knowing how to manage money across spending, saving, and investing wisely. Understanding all three helps make informed financial choices in daily life."
-            },
-            {
-                q: "Online banking is also called _____ .",
-                options: ["Office banking", "Home banking", "Net banking", "Self banking"],
-                answer: 2,
-                exp: "Accessing bank accounts, transferring funds, and paying bills over the internet is commonly called net banking or online banking. It allows banking anytime without visiting a branch."
-            },
-            {
-                q: "Sunitha earns ten thousand every month. She keeps two thousand aside. She will use this money in case of _____ .",
-                options: ["Emergencies", "Bills", "Travel", "Party"],
-                answer: 0,
-                exp: "Setting aside a portion of monthly income builds a safety cushion for unexpected emergencies such as sudden medical or urgent needs. Regular saving provides financial security."
-            },
-            {
-                q: "Avinash needs to know about his last month transactions. How can he get these details?",
-                options: ["Passbook", "Credit card", "Debit Card", "Cheque book"],
-                answer: 0,
-                exp: "A passbook (or account statement) records deposits, withdrawals, and balances over time. Updating or checking the passbook shows past transaction history."
-            },
-            {
-                q: "Gopi spends his salary on movies, groceries, house rent and clothes. Where can he reduce his expenses to save some money.",
-                options: ["House rent", "Clothes", "Movies", "Groceries"],
-                answer: 2,
-                exp: "Entertainment like movies is a discretionary want rather than an essential survival need like rent or basic food. Cutting back on movies is a practical way to save money."
-            },
-            {
-                q: "Institution licensed by the government to keep money safe is _____ .",
-                options: ["Panchayat", "Bank", "Hospital", "Assembly"],
-                answer: 1,
-                exp: "Banks are regulated financial institutions licensed to accept deposits, keep money safe, and provide banking services. They also offer accounts, transfers, and loans."
-            },
-            {
-                q: "Disha wants to pay money to the her loan account. How can she do it without going to the bank?",
-                options: ["Online transfer", "Close account", "Open bank account", "Withdraw from ATM"],
-                answer: 0,
-                exp: "An online transfer (via net banking, UPI, or mobile banking) lets Disha pay her loan installment remotely. It saves travel time without visiting a physical branch."
-            },
-            {
-                q: "When a person deposits a fixed sum of money every month, it is _____ account.",
-                options: ["Recurring Deposit", "Current Account", "Saving Account", "Fixed Deposit"],
-                answer: 0,
-                exp: "A Recurring Deposit (RD) lets a depositor put aside a fixed amount every month for a set tenure and earn interest. It encourages disciplined monthly saving."
-            },
-            {
-                q: "Things that are needed for survival are _____ .",
-                options: ["Needs", "Savings", "Expenses", "Wants"],
-                answer: 0,
-                exp: "Essentials required to live and function—such as food, water, shelter, and basic clothing—are needs. Wants are extra items or comforts beyond basic survival."
-            },
-            {
-                q: "Arya has joined a new company. They want him to open a _____ account so that they can credit his salary.",
-                options: ["Recurring deposit", "Fixed deposit", "Salary account", "Current account"],
-                answer: 2,
-                exp: "A salary account is opened specifically for receiving monthly wages or salary from an employer. It is designed for regular payroll credits and everyday personal banking."
-            },
-            {
-                q: "Costly things that are not essential for our survival are",
-                options: ["Wants", "Needs", "Luxuries", "Savings"],
-                answer: 2,
-                exp: "Expensive, non-essential items that go beyond basic needs are luxuries. Keeping luxuries in check helps maintain a healthy budget."
-            },
-            {
-                q: "Financial transactions can happen in _____ .",
-                options: ["Digital loan", "Cash coupon", "Loan", "Digital transactions"],
-                answer: 3,
-                exp: "Financial transactions—such as paying bills, buying goods, or transferring money—can be carried out electronically through digital transactions. Digital channels make payments fast and traceable."
-            },
-            {
-                q: "All financial activity can be done through a _____ .",
-                options: ["Bank", "College", "Workplace", "School"],
-                answer: 0,
-                exp: "A bank provides core financial services including deposits, withdrawals, transfers, payments, and loans. That makes a bank the central institution for financial activity."
-            },
-            {
-                q: "Indu booked her railway ticket from the website and paid using online banking. What type of transaction is it?",
-                options: ["Cash Payment", "Digital transactions", "Credit", "Amount"],
-                answer: 1,
-                exp: "Paying online via net banking on a website is an electronic/digital transaction rather than physical cash. It processes payment directly between accounts."
-            },
-            {
-                q: "Net banking is done on a computer through a _____ .",
-                options: ["Friend", "Cashier", "Phone", "Website"],
-                answer: 3,
-                exp: "On a computer browser, net banking is accessed through the bank's official website. Logging into the secure bank portal lets users manage accounts online."
-            },
-            {
-                q: "Money borrowed from bank or a person is _____",
-                options: ["Gift", "Tax", "Interest", "Loan"],
-                answer: 3,
-                exp: "Money borrowed with an agreement to repay it—usually with interest over time—is a loan. A gift is not repaid, and tax is a mandatory government levy."
-            },
-            {
-                q: "We can use net banking for",
-                options: ["Transfer funds", "Pay bills", "Checking statement", "All of them"],
-                answer: 3,
-                exp: "Net banking supports transferring funds, paying utility or loan bills, and checking account statements. All three functions are common online banking features."
-            },
-            {
-                q: "Jannu logged into her bank using her friend's laptop. What should she do to the website?",
-                options: ["Logged In", "Log out", "keep Logged in", "Leave the page"],
-                answer: 1,
-                exp: "Always logging out when finished on someone else's or a shared device protects your account from unauthorized access. Simply closing or leaving the tab is not as safe as logging out."
-            },
-            {
-                q: "Rajesh wants to save 6000 every year for his old age. How much should he save every month?",
-                options: ["50", "500", "100", "6000"],
-                answer: 1,
-                exp: "Dividing ₹6,000 across 12 months equals ₹500 per month (6000 ÷ 12 = 500). Saving ₹500 monthly reaches the yearly target steadily."
-            },
-            {
-                q: "Online payment app used on mobile device is",
-                options: ["Digital wallets", "App", "Credit", "Deposits"],
-                answer: 0,
-                exp: "Mobile payment apps that store funds or link accounts/UPI for quick payments are known as digital wallets. They allow convenient cashless payments from a phone."
-            },
-            {
-                q: "Karthik has joined a new company. His salary is 3 lakh per year. This is his _____ salary.",
-                options: ["Basic", "Net", "Approximate", "Gross"],
-                answer: 3,
-                exp: "Total annual compensation before deductions (such as taxes or PF) is referred to as gross salary. Net salary (take-home pay) is what remains after deductions."
-            },
-            {
-                q: "A square, black and a white code that can be scanned with the camera is a _____ .",
-                options: ["QR code", "Login", "Password", "User ID"],
-                answer: 0,
-                exp: "A two-dimensional black-and-white square matrix code read by a camera or scanner is a QR (Quick Response) code. It is widely used for payments, links, and tickets."
-            },
-            {
-                q: "Regular payment made by the employer to the employee is _____ .",
-                options: ["Debt", "Loan", "Salary", "Appraisal"],
-                answer: 2,
-                exp: "Scheduled pay given by an employer to an employee for work performed is a salary. An appraisal is a performance review, while debt or loan involves borrowed money."
-            },
-            {
-                q: "On a bank holiday, which of these methods cannot be used by Shahab for money transfer?",
-                options: ["Google pay", "BHIM app", "Bank deposit", "Money transfer"],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q24: (c) Bank deposit. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Deductions should be paid from the _____ .",
-                options: ["Gross salary", "Earnings", "Net Salary", "Basic Salary"],
-                answer: 0,
-                exp: "Payroll deductions—such as tax, insurance, or provident fund contributions—are subtracted from gross earnings/salary to arrive at net pay. That leaves the net take-home amount."
-            },
-            {
-                q: "Which among these is not a digital wallet?",
-                options: ["PayTM", "BHIM UPI", "Google pay", "Internet explorer"],
-                answer: 3,
-                exp: "Internet Explorer is a web browser rather than a digital wallet or payment app. PayTM, BHIM UPI, and Google Pay are digital payment/wallet platforms."
-            },
-            {
-                q: "The government collects _____ from the citizens.",
-                options: ["Loan", "Tax", "Conveyance", "Deductions"],
-                answer: 1,
-                exp: "Governments collect taxes from citizens and businesses to fund public infrastructure, healthcare, education, and services. Paying tax is a key civic responsibility."
-            },
-            {
-                q: "Pragathi downloaded the bank app on her mobile. She should not share her _____ with anyone.",
-                options: ["MPIN", "OTP", "Password", "All of them"],
-                answer: 3,
-                exp: "Mobile PINs (MPIN), One-Time Passwords (OTPs), and account passwords are secret security credentials. Sharing any of them with others puts your bank funds at risk."
-            },
-            {
-                q: "Simon's company calculated the income tax and paid on behalf of him. This is called _____ .",
-                options: ["House rent allowance", "TDS", "Interest", "NPS"],
-                answer: 1,
-                exp: "Tax Deducted at Source (TDS) is tax collected/deducted at the point of payment—such as an employer deducting income tax before paying salary. It helps collect tax systematically."
-            },
-            {
-                q: "Sam opened a new shop. Which of these methods can he use to receive payments into his account?",
-                options: ["Money order", "QR code", "Bank deposit", "Loan"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q30: (b) QR code. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "The amount put aside without being spent is _____ .",
-                options: ["Savings", "Tax", "Bill", "Deductions"],
-                answer: 0,
-                exp: "Money kept aside from income rather than spent on current consumption is savings. Savings build reserves for future goals and emergencies."
-            },
-            {
-                q: "Which among these is not good saving habit?",
-                options: ["Shopping on websites", "Clearing goals", "Tracking your expenses", "Saving money in bank"],
-                answer: 0,
-                exp: "Tracking expenses, keeping clear goals, and saving money in a bank support healthy finances. Unplanned shopping on websites tends to drain savings instead of building them."
-            },
-            {
-                q: "On Smartphone we can do mobile banking through _____ .",
-                options: ["Website", "Mobile app", "Bank", "IFSC"],
-                answer: 1,
-                exp: "On a smartphone, banking services are most commonly accessed through the bank's official mobile app. Mobile apps provide quick transfers, balance checks, and alerts."
-            },
-            {
-                q: "Abhi wants to teach his 10 year old daughter to save money from the pocket money she receives. Which option is the best?",
-                options: ["Loan", "RD account", "Piggy bank", "Spending money"],
-                answer: 2,
-                exp: "A piggy bank is a simple, hands-on way for a young child to store spare coins and pocket money. It helps build early saving habits in an easy, visual way."
-            },
-            {
-                q: "Ravi went out shopping, but he forgot to carry his wallet. How can he pay for his bills?",
-                options: ["Digital wallets", "Credit", "Loan", "Banking"],
-                answer: 0,
-                exp: "If he has his phone, paying through a digital wallet or mobile payment app lets him settle bills without a physical wallet. Cashless mobile options provide a convenient backup."
-            },
-            {
-                q: "The loan can be repaid in _____ .",
-                options: ["Small amount", "Delayed", "Full amount", "Free"],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q36: (a) Small amount. Loans are commonly repaid over time in periodic installments."
-            },
-            {
-                q: "Money put aside for a big expense many years from now is _____ saving.",
-                options: ["Long term", "Vacation", "Goal", "Doctor"],
-                answer: 0,
-                exp: "Saving toward a major future goal several years ahead is long-term saving. Long-term planning gives time for steady contributions and compounding."
-            },
-            {
-                q: "Rita wants to complete her higher education from a good university. Which loan should she apply for?",
-                options: ["Personal loan", "Home loan", "Education loan", "Auto loan"],
-                answer: 2,
-                exp: "An education loan is specifically designed to cover tuition, study materials, and college or university expenses. Home and auto loans apply to housing and vehicles."
-            },
-            {
-                q: "Paul just got hired and received his employment letter. He is supposed to read it carefully and sign as it is a _____ .",
-                options: ["Certificate", "Legal binding document", "Poster", "Marks card"],
-                answer: 1,
-                exp: "An employment contract or offer/appointment letter sets formal terms of employment and carries legal obligations once accepted/signed. Reading every clause carefully before signing protects both sides."
-            },
-            {
-                q: "Knowledge and awareness of laws is called _____ .",
-                options: ["RTI", "Legal literacy", "Constitution", "Awareness"],
-                answer: 1,
-                exp: "Understanding basic laws, legal rights, and civic responsibilities is called legal literacy. It empowers citizens to act lawfully and seek help when needed."
-            },
-            {
-                q: "Online portal set up by the government to make any government related complaints is _____ .",
-                options: ["Public grievances portal", "Public informing portal", "Place grievances portal", "Public information portal"],
-                answer: 0,
-                exp: "A public grievances portal enables citizens to submit, track, and follow up on complaints or issues with government departments online. It improves transparency and service response."
-            },
-            {
-                q: "RTI means",
-                options: ["Right to Insurance", "Road transport institute", "Right to inform", "Right to Information"],
-                answer: 3,
-                exp: "RTI stands for the Right to Information, a law that empowers citizens to request information from public authorities. It promotes openness and accountability in governance."
-            },
-            {
-                q: "Priya's mother had to undergo an expensive surgery. She was able to pay for it through her",
-                options: ["Vehicle insurance", "Life insurance", "Home insurance", "Medical insurance"],
-                answer: 3,
-                exp: "Medical (health) insurance covers hospitalization, surgery, and medical treatment costs according to policy terms. It protects families from sudden high healthcare expenses."
-            },
-            {
-                q: "Sudha just delivered a baby. For how can she take a maternity leave entitled to her as an employee?",
-                options: ["5 months", "2 months", "26 weeks", "One year"],
-                answer: 2,
-                exp: "Under the Maternity Benefit Act in India, eligible female employees are entitled to paid maternity leave of up to 26 weeks for the first two surviving children. This supports maternal and infant care."
-            },
-            {
-                q: "The price we pay for borrowing money is _____ .",
-                options: ["Hidden charges", "Interest", "Loan", "Processing charges"],
-                answer: 1,
-                exp: "Interest is the cost or fee charged by a lender for using borrowed money over a period of time. It is usually calculated as a percentage of the principal."
-            },
-            {
-                q: "Why is personal budgeting important for someone starting their first job or stipend?",
-                options: [
-                    "It tracks income and expenses, prevents overspending, and supports savings",
-                    "It guarantees you never pay bills",
-                    "It replaces keeping track of bank balances",
-                    "It is only useful for billionaires"
-                ],
-                answer: 0,
-                exp: "A budget balances needs, savings, and discretionary spending so you stay financially steady."
-            },
-            {
-                q: "Which habit helps protect you from online financial scams and UPI fraud?",
-                options: [
-                    "Never sharing OTPs, PINs, or passwords, and verifying payment requests",
-                    "Entering your UPI PIN to receive money",
-                    "Clicking unknown links from strangers",
-                    "Sharing bank card CVV publicly"
-                ],
-                answer: 0,
-                exp: "You never need to enter a UPI PIN to receive funds, and OTPs/PINs should always stay confidential."
-            },
-            {
-                q: "What is an emergency fund?",
-                options: [
-                    "Money set aside for unexpected expenses like medical needs, job gaps, or urgent repairs",
-                    "Money borrowed at high interest for impulse shopping",
-                    "Funds locked away with no access ever",
-                    "Unpaid taxes"
-                ],
-                answer: 0,
-                exp: "An emergency fund provides a financial cushion during sudden setbacks without high-cost debt."
-            },
-            {
-                q: "Why should workers understand basic labor and workplace rights?",
-                options: [
-                    "To know fair wages, working conditions, safety protections, and lawful procedures",
-                    "To ignore contracts and safety rules",
-                    "To avoid keeping employment records",
-                    "Because rules never apply to trainees"
-                ],
-                answer: 0,
-                exp: "Knowing basic legal and labor provisions helps workers protect their rights and follow lawful practices."
-            },
-            {
-                q: "Keeping copies of offer letters, salary slips, IDs, and training certificates is useful because:",
-                options: [
-                    "They serve as official records for verification, benefits, and career progression",
-                    "They take up space for no reason",
-                    "Banks never ask for proof",
-                    "They are only needed once in a lifetime"
-                ],
-                answer: 0,
-                exp: "Organized personal and employment records simplify verification, PF/banking tasks, and future applications."
-            }
-        ]
-    },
-
-    {
-        year: "1st",
-        chapter: "9. Essential Digital Skills",
-        questions: [
-            {
-                q: "If one can use a computer and the internet comfortably. It is called _____ Literacy.",
-                options: ["Cultural Literacy", "Sports Literacy", "Digital Literacy", "Language Literacy"],
-                answer: 2,
-                exp: "Being able to use computers, smartphones, and the internet effectively and safely is digital literacy. It helps people work, learn, and communicate in modern workplaces."
-            },
-            {
-                q: "Rajesh does not know how to connect to earphones using Bluetooth. What can he do?",
-                options: ["Use google search", "Purchase new earphones", "Throw away the earphones", "Sell the earphones"],
-                answer: 0,
-                exp: "Looking up step-by-step instructions through a search engine helps Rajesh pair his Bluetooth earphones quickly without spending extra money. Self-directed searching is a key digital skill."
-            },
-            {
-                q: "Which of the following is done without the help of the internet?",
-                options: ["Cooking", "Watching videos", "Searching online jobs", "Creating a Digital Resume"],
-                answer: 0,
-                exp: "Cooking is a real-world physical activity that does not require an internet connection to perform. Streaming videos and searching online job portals depend on internet access."
-            },
-            {
-                q: "Which of the following devices can be connected using bluetooth?",
-                options: ["Ear phones", "Speakers", "Mouse", "All of the above"],
-                answer: 3,
-                exp: "Bluetooth is a short-range wireless technology supported by wireless earphones, speakers, and computer mice. All three can pair wirelessly over Bluetooth."
-            },
-            {
-                q: "Saleem needs to talk about digital skills that are required at work. Which of these works needs digital skills?",
-                options: [
-                    "Creating and editing documents and worksheets",
-                    "Creating and editing worksheets",
-                    "Communicating through emails and chat",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Working with documents and spreadsheets as well as sending emails or chat messages all rely on digital skills. Every option listed involves everyday workplace digital tasks."
-            },
-            {
-                q: "Rashmi just bought a new laptop since her computer stopped working. Which part of the laptop does the same function as the mouse?",
-                options: ["Trackpad", "KeyBoard", "Speakers", "Desktop"],
-                answer: 0,
-                exp: "On a laptop, the touch-sensitive trackpad moves the cursor and performs clicks and scrolling just like a mouse. The keyboard types text, and speakers output sound."
-            },
-            {
-                q: "In which of the following tasks, do we need digital literacy?",
-                options: [
-                    "Creating a resume",
-                    "Finding information online",
-                    "Communication through emails",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Digital literacy helps you format a resume digitally, research information online, and send professional emails. All three tasks require basic computer and internet skills."
-            },
-            {
-                q: "What is the brain of a Computer?",
-                options: ["Trackpad", "Monitor", "Web Camera", "Central Processing Unit"],
-                answer: 3,
-                exp: "The Central Processing Unit (CPU) executes instructions, performs calculations, and coordinates data across the computer. That central control role earns it the nickname 'brain of the computer'."
-            },
-            {
-                q: "Safeena wants to talk to her friend on a video call. Which of the following is necessary in a desktop computer?",
-                options: ["Remote", "Printer", "Trackpad", "Web Camera"],
-                answer: 3,
-                exp: "A video call captures your live video feed, which requires a web camera (along with a microphone and speakers/headset). Printers and remotes are not needed for video calling."
-            },
-            {
-                q: "Krishna is a teacher, he wants to conduct classes online. Which of these devices can he use?",
-                options: ["Laptop", "Computer", "Tablet", "All of the above"],
-                answer: 3,
-                exp: "Online classes can be hosted or attended using a laptop, a desktop computer, or a tablet with camera, audio, and internet access. All three devices support online teaching."
-            },
-            {
-                q: "While using a desktop computer, where is the power button usually present?",
-                options: ["On the keyboard", "On the CPU", "On the Mouse", "On the speaker"],
-                answer: 1,
-                exp: "On a standard desktop setup, the main power button is located on the system unit/cabinet (often referred to as the CPU box). Monitors also have their own separate power switch."
-            },
-            {
-                q: "Which of the following is not a part of a desktop Computer?",
-                options: ["Web Camera", "Antenna", "Monitor", "Mouse"],
-                answer: 1,
-                exp: "A monitor, mouse, and optional web camera are common desktop computer components or peripherals. An antenna is not a standard part of a desktop computer."
-            },
-            {
-                q: "_____ is the most commonly used word for switching off a computer.",
-                options: ["switch on", "hang up", "Shut Down", "Power on"],
-                answer: 2,
-                exp: "'Shut Down' closes open programs and powers off the operating system safely. Using Shut Down prevents data corruption compared to cutting power abruptly."
-            },
-            {
-                q: "What does CPU stand for?",
-                options: ["Central power unit", "Cost per unit", "Central Processing Unit", "Cutting power unit"],
-                answer: 2,
-                exp: "CPU stands for Central Processing Unit, the core processor that runs instructions and handles processing tasks. It is a fundamental computer hardware term."
-            },
-            {
-                q: "Sonu wants to connect a device wirelessly to a computer. Which technology can he use?",
-                options: ["Bluetooth", "Switches", "USB", "Wire"],
-                answer: 0,
-                exp: "Bluetooth enables short-range wireless connections between compatible devices without physical cables. USB and wires require a physical cable connection."
-            },
-            {
-                q: "_____ is the software that is put in a computer so that one can use it.",
-                options: ["Operating System", "App Store", "Software", "Settings"],
-                answer: 0,
-                exp: "An Operating System (OS)—such as Windows or Linux—manages hardware and lets users run programs and interact with the computer. Without an OS, general applications cannot run."
-            },
-            {
-                q: "Each new page in the excel worksheet is called a",
-                options: ["Sheet", "Column", "Row", "Cell"],
-                answer: 0,
-                exp: "In a spreadsheet workbook, each individual tab or page is called a worksheet or sheet. Sheets contain rows and columns that intersect to form individual cells."
-            },
-            {
-                q: "Full form for OS",
-                options: ["Operating System", "Opening Software", "Opening Screen", "Original System"],
-                answer: 0,
-                exp: "OS stands for Operating System, the foundational system software that controls computer hardware and provides a user interface. It bridges hardware and user applications."
-            },
-            {
-                q: "Nayan wants to search for a file quickly. Which feature can he use?",
-                options: ["Click on 'Type here to search'", "Start", "Bluetooth", "Play Store"],
-                answer: 0,
-                exp: "Using the search box ('Type here to search') lets you locate files, folders, and apps by typing keywords quickly. It saves digging through folders manually."
-            },
-            {
-                q: "What is the shortcut key for Undo?",
-                options: ["Ctrl+Z", "Ctrl+U", "Ctrl+I", "Ctrl+B"],
-                answer: 0,
-                exp: "Pressing Ctrl + Z undoes the most recent action or edit in most Windows applications. Ctrl + B is bold, Ctrl + I is italic, and Ctrl + U is underline."
-            },
-            {
-                q: "What is the shortcut key to save a file?",
-                options: ["Ctrl+S", "Ctrl+V", "Ctrl+P", "Ctrl+X"],
-                answer: 0,
-                exp: "Pressing Ctrl + S saves changes to the current file quickly. Ctrl + V pastes, Ctrl + P prints, and Ctrl + X cuts selected content."
-            },
-            {
-                q: "Mohit wants to move from one cell to another. He can do that by using the _____ on the keyboard.",
-                options: ["Ctrl+Z", "Arrow keys", "A1,B1,C1 ...", "Ctrl+B"],
-                answer: 1,
-                exp: "The keyboard arrow keys (Up, Down, Left, Right) move the active cell selection across a spreadsheet grid. Tab and Enter also move between cells."
-            },
-            {
-                q: "Nimal wants to transfer files from one location to another on her laptop. Which of the following can be done to do so?",
-                options: [
-                    "Click on escape button",
-                    "Select the file, press Ctrl X and Ctrl V to paste it",
-                    "Click on power off button",
-                    "Click on backspace button"
-                ],
-                answer: 1,
-                exp: "Cutting with Ctrl + X and pasting with Ctrl + V moves a file from one folder to another. Copying with Ctrl + C and pasting keeps a copy in both places."
-            },
-            {
-                q: "Krupa wants to safeguard the information on her system. Which of the following are safe ways to save information on a computer?",
-                options: [
-                    "Always close/lock your computer when you are not using it",
-                    "Save your files with a clear name.",
-                    "Set a strong password for your computer.",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Using a strong password, locking the screen when away, and naming files clearly protect data and keep work organized. All three habits support safe computer use."
-            },
-            {
-                q: "Krish typed the sentence soon, he realized that the previous sentence was correct. Which option can he use to change it back?",
-                options: ["Print", "Save", "Undo", "Cut"],
-                answer: 2,
-                exp: "Undo reverses a recent typing mistake or accidental edit so you can restore the previous state. It is one of the most helpful editing commands."
-            },
-            {
-                q: "_____ is a band that will be at the top of the MS Word screen.",
-                options: ["Menu Bar", "Space Bar", "Task Bar", "Start bar"],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q26: (a) Menu Bar. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "In MS Word, you can change the text in the document to look different. This process is called",
-                options: ["Saving", "Printing", "Deleting", "Formatting"],
-                answer: 3,
-                exp: "Formatting changes the visual appearance of text—such as font style, size, color, bold/italic, alignment, and spacing. It makes documents cleaner and easier to read."
-            },
-            {
-                q: "Joseph wants to make the letters in the words slant to one side. Which option should he use?",
-                options: ["Underline", "Italic", "Bold", "Numbered List"],
-                answer: 1,
-                exp: "Italic text slants letters slightly to the right to add emphasis or distinguish titles/terms. Bold makes strokes thicker, and underline adds a line beneath text."
-            },
-            {
-                q: "The _____ tab helps to change the type of page (portrait or landscape).",
-                options: ["Layout", "Design", "Insert", "Review"],
-                answer: 0,
-                exp: "Page orientation (Portrait or Landscape), margins, and page setup live under the Layout tab in Word. Choosing the right orientation fits tables and wide content cleanly."
-            },
-            {
-                q: "Amira wants to underline the title of her document. Which shortcut key should she use?",
-                options: ["Ctrl+B", "Ctrl+S", "Ctrl+U", "Ctrl+I"],
-                answer: 2,
-                exp: "Ctrl + U toggles underlining on selected text in Word and most text editors. Ctrl + B applies bold and Ctrl + I applies italics."
-            },
-            {
-                q: "Which of these is the shortcut for making the text bold?",
-                options: ["Ctrl+U", "Ctrl+B", "Ctrl+S", "Ctrl+I"],
-                answer: 1,
-                exp: "Ctrl + B makes selected text bold so headings or key terms stand out clearly. Ctrl + S saves, Ctrl + I italicizes, and Ctrl + U underlines."
-            },
-            {
-                q: "Riya does not know which version of windows is installed on her laptop. How can she identify the version?",
-                options: [
-                    "By looking at the opening screen",
-                    "By uninstalling the windows",
-                    "By shutting down the computer",
-                    "By reinstalling the windows"
-                ],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q32: (a) By looking at the opening screen. System settings/About Windows also show exact version details."
-            },
-            {
-                q: "What is the shortcut key for Print?",
-                options: ["Ctrl+B", "Ctrl+U", "Ctrl+Z", "Ctrl+P"],
-                answer: 3,
-                exp: "Pressing Ctrl + P opens the print dialog in browsers, Word, and many other applications. It is a standard shortcut for printing documents."
-            },
-            {
-                q: "_____ is a tool to organize a large amount of data in an easy and understandable way.",
-                options: ["Excel", "Paint", "Chrome", "Print"],
-                answer: 0,
-                exp: "Microsoft Excel organizes structured data into rows, columns, tables, formulas, and charts for clear analysis. Paint is for basic drawing, and Chrome is a web browser."
-            },
-            {
-                q: "Paul wants to save his word document of a project. Which layout format should he use for all official documents?",
-                options: ["Landscape", "Portrait", "Cut", "Undo"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q35: (b) Portrait. Portrait (vertical) is standard for most formal reports and letters."
-            },
-            {
-                q: "Which of the following can be done using Excel?",
-                options: [
-                    "Make complicated calculations with numbers",
-                    "Print the document",
-                    "Save the document",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Excel handles numerical calculations and formulas while also letting you save workbooks and print sheets. All three actions are supported."
-            },
-            {
-                q: "Which of the following is the most common operating system?",
-                options: ["MS Office", "Router", "Printer", "Windows"],
-                answer: 3,
-                exp: "Microsoft Windows is one of the most widely used personal computer operating systems. MS Office is application software, while a router and printer are hardware devices."
-            },
-            {
-                q: "Harsha has selected a single line of cells from top to bottom. She has selected a _____ .",
-                options: ["Row", "Page", "Column", "Cell"],
-                answer: 2,
-                exp: "A vertical selection running from top to bottom in a worksheet is a column (labeled by letters like A, B, C). Rows run horizontally from left to right."
-            },
-            {
-                q: "On a computer, a file can be created using which of these applications?",
-                options: ["MS Excel", "MS Powerpoint", "MS Word", "All of the above"],
-                answer: 3,
-                exp: "MS Word creates document files, MS Excel creates spreadsheet workbooks, and MS PowerPoint creates presentations. All three are file-creating office applications."
-            },
-            {
-                q: "What happens when we use this function? =SUM(B4:G4)",
-                options: [
-                    "The numbers in cells from B4 to G4 are added",
-                    "The number from B4 will be copied",
-                    "The number from G4 will be copied",
-                    "The number in B4 is deleted"
-                ],
-                answer: 0,
-                exp: "=SUM(B4:G4) adds up all numeric values across the cell range from B4 through G4. It automates total calculations quickly."
-            },
-            {
-                q: "What is the shortcut key to copy a file?",
-                options: ["Ctrl+C", "Ctrl+S", "Ctrl+X", "Ctrl+P"],
-                answer: 0,
-                exp: "Ctrl + C copies selected files or text to the clipboard without removing the original. Ctrl + X cuts, Ctrl + S saves, and Ctrl + P prints."
-            },
-            {
-                q: "_____ a profile can show your education qualification, your skills and your experience.",
-                options: ["Google mail", "Whatsapp", "Linkedin", "Telegram"],
-                answer: 2,
-                exp: "LinkedIn is a professional networking platform where users build profiles showing education, skills, work experience, and career updates. Email and messaging apps serve different purposes."
-            },
-            {
-                q: "Which of the following is the symbol of Autosum?",
-                options: ["Σ", "→", "Y", "Z"],
-                answer: 0,
-                exp: "The Greek capital letter sigma (Σ) represents AutoSum in spreadsheet software to add selected numbers automatically. Clicking Σ inserts a SUM formula quickly."
-            },
-            {
-                q: "Maya wants to find the capital city for germany, she can use which of the following search engines to find the information?",
-                options: ["Bing", "Yahoo", "Google", "All of the above"],
-                answer: 3,
-                exp: "Google, Bing, and Yahoo are all web search engines that can look up general facts such as a country's capital city. Any of them can find the answer."
-            },
-            {
-                q: "Trisha entered a number in E column and row 5. What is the name of that cell.",
-                options: ["E", "E1", "E5", "5"],
-                answer: 2,
-                exp: "Spreadsheet cell references combine the column letter first followed by the row number. Column E and row 5 intersect at cell E5."
-            },
-            {
-                q: "Which of the following app is not used for chatting, video calls and group calls",
-                options: ["Whatsapp", "Telegram", "Instagram", "None of the above"],
-                answer: 3,
-                exp: "WhatsApp, Telegram, and Instagram all support messaging and calling features, so none of the listed options fits 'not used'. Therefore, 'None of the above' applies."
-            },
-            {
-                q: "Which of the following tasks can be done using the internet?",
-                options: [
-                    "Create a digital resume and forward to the different companies",
-                    "Learning any new things to upskill us",
-                    "Information about the job openings",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "The internet lets you research job openings, take online learning courses to upskill, and share resumes with employers. All three tasks use online resources."
-            },
-            {
-                q: "Which of the following is universal ID card.",
-                options: ["PAN Card", "Bank Credit card", "Aadhaar Card", "Employers ID card"],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q48: (c) Aadhaar Card. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Jerry wants to use a mobile data connection to access the Internet on other devices. To which device can she connect the data?",
-                options: ["Tablet", "TV", "Desktop", "Radio"],
-                answer: 0,
-                exp: "A mobile hotspot can share cellular data with a nearby tablet (or laptop/phone) over Wi-Fi. A standard radio does not use mobile data internet."
-            },
-            {
-                q: "_____ website can be used to find information on schemes and initiatives across all sectors, from tourism to employment to agriculture.",
-                options: [
-                    "http://www.swayam.gov.in/",
-                    "http://www.india.gov.in",
-                    "\" http://www.igod.gov.in\"",
-                    "http://www.education.gov.in/"
-                ],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q50: (c) \" http://www.igod.gov.in\". It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Ram wants to use the Wi-Fi connection. Which of the following statements is correct?",
-                options: [
-                    "Connect to any Wi-Fi connection you are familiar with.",
-                    "Do not connect to any Wifi Connection that doesn't need a password. It may not be safe.",
-                    "Connect your device to any WiFi connection that you are not familiar with.",
-                    "Connect your device to any WiFi connection shared by stranger."
-                ],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q51: (a) Connect to any Wi-Fi connection you are familiar with. Connecting to trusted networks is safer than random open or unknown networks."
-            },
-            {
-                q: "Anju wants to upskill her in designing and stiching, which of the following portals will be relvant for the same?",
-                options: [
-                    "http://www.swayam.gov.in/",
-                    "\"http://www.india.gov.in/\"",
-                    "\"http://www.igod.gov.in \"",
-                    "None of the above"
-                ],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q52: (a) http://www.swayam.gov.in/. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "We need an _____ and a search engine to access the information on the web.",
-                options: ["Internet connection", "Data cable", "Mouse", "Keyboard"],
-                answer: 0,
-                exp: "An active internet connection is required to reach websites and search engines over the web. Without connectivity, search engines cannot load results."
-            },
-            {
-                q: "What happens when we use this function? =AVERAGE(B4:G4)",
-                options: [
-                    "The average of numbers in cells from B4 to G4 is calculated",
-                    "The number from B4 will be copied",
-                    "The number in B4 is deleted",
-                    "The number from G4 will be copied"
-                ],
-                answer: 0,
-                exp: "=AVERAGE(B4:G4) calculates the arithmetic mean of the numbers across cells B4 through G4. It sums those values and divides by the count of entries."
-            },
-            {
-                q: "Jyothi understands that all the information is stored on 'web pages'. What is the role of web pages?",
-                options: [
-                    "'Web pages' act as a search engine",
-                    "'Web pages' act as a internet",
-                    "'Web pages' act as a library",
-                    "None of the above"
-                ],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q55: (a) 'Web pages' act as a search engine. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Which of the following are the ways to connect your device to the internet?",
-                options: [
-                    "Use a printer",
-                    "Using a wifi or mobile data connection",
-                    "Use a mouse",
-                    "Use bluetooth"
-                ],
-                answer: 1,
-                exp: "Connecting to a Wi-Fi network or using mobile data provides network access to the internet. Printers and mice are peripheral devices rather than internet connections."
-            },
-            {
-                q: "Which website to use to book the train tickets?",
-                options: [
-                    "https://myaadhaar.uidai.gov.in",
-                    "\"http://www.india.gov.in/\"",
-                    "http://www.irctc.co.in/",
-                    "\" http://www.igod.gov.in\""
-                ],
-                answer: 2,
-                exp: "IRCTC (irctc.co.in) is the official Indian Railways ticketing portal for booking train tickets online. UIDAI handles Aadhaar services."
-            },
-            {
-                q: "_____ is called the library of internet.",
-                options: ["Hardware", "Search Engine", "Software", "Mouse"],
-                answer: 1,
-                exp: "A search engine indexes and helps locate vast amounts of information across web pages, acting like a searchable index or library of the web. Hardware and software are system components."
-            },
-            {
-                q: "Priya wants to apply for her aadhaar card as its an important document to be submitted while joining a new job, which of the following government portal will be helpful for her?",
-                options: [
-                    "https://myaadhaar.uidai.gov.in",
-                    "\"http://www.india.gov.in/\"",
-                    "\"http://www.swayam.gov.in/\"",
-                    "All of the above"
-                ],
-                answer: 0,
-                exp: "The official UIDAI portal (myaadhaar.uidai.gov.in) provides Aadhaar services and information. SWAYAM focuses on online courses."
-            },
-            {
-                q: "Which of the following are the top benefits of using the internet?",
-                options: [
-                    "safety",
-                    "access to information",
-                    "Speed of communication",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Fast communication and wide access to information are major advantages of the internet when practiced safely. Option (d) matches the printed answer key."
-            },
-            {
-                q: "Which of the following is not a social media app?",
-                options: ["Whatsapp", "Linkedin", "Instagram", "Amazon"],
-                answer: 3,
-                exp: "Amazon is an e-commerce/shopping platform rather than a social media or networking app. WhatsApp, LinkedIn, and Instagram are social/communication platforms."
-            },
-            {
-                q: "Vanaja wants to save her excel workbook. How can she do it?",
-                options: [
-                    "By closing the sheet",
-                    "By pressing Ctrl and S on the keyboard",
-                    "By writing it",
-                    "By deleting it"
-                ],
-                answer: 1,
-                exp: "Pressing Ctrl + S (or using File > Save) saves the workbook to disk. Closing without saving can lose recent changes."
-            },
-            {
-                q: "Naina wants to take a few safety Measures on Social media. What is that refers to?",
-                options: [
-                    "Do not share personal information",
-                    "Do not send a rude or mean comments",
-                    "Do not share information with unknown",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Protecting personal details, avoiding sharing sensitive info with strangers, and keeping interactions respectful are key social media safety habits. All three practices help stay safe online."
-            },
-            {
-                q: "It is very important to use the correct words to tell the search engine what to look for. These are called _____ .",
-                options: ["Keywords", "Website", "internet", "Web page"],
-                answer: 0,
-                exp: "The specific search terms or words you type into a search engine are called keywords. Choosing clear keywords returns more relevant results."
-            },
-            {
-                q: "Ridhima wants to post something in her social media, what she has to follow to be safe on social media?",
-                options: [
-                    "Avoid sharing address",
-                    "Avoid sharing locations",
-                    "Avoid sharing any password",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Never posting passwords, home addresses, or real-time location details protects privacy and personal security online. All three precautions are essential."
-            },
-            {
-                q: "Which of the following is a smart device?",
-                options: ["Smart Phone", "Smart TV", "Smart Watch", "All of the above"],
-                answer: 3,
-                exp: "Smartphones, smart TVs, and smartwatches run connected software/apps and offer smart features beyond basic devices. All three are smart devices."
-            },
-            {
-                q: "Which of the following is not an example of using social media and internet in an impactful and successful way?",
-                options: [
-                    "Sharing Jokes on a particular religion",
-                    "Mentoring and supporting people",
-                    "Encouraging people to donate money for the social cause",
-                    "Sharing verified news"
-                ],
-                answer: 0,
-                exp: "Mentoring others, supporting charitable causes, and sharing verified news use online platforms constructively. Posting jokes targeting a specific religion can cause offense or division."
-            },
-            {
-                q: "Preeti wants to find a video on pasta recipe. Which of the following mobile app can she use for the same?",
-                options: ["Email", "Whatsapp", "YouTube", "Mobile Banking"],
-                answer: 2,
-                exp: "YouTube is a video platform where users search and watch how-to and tutorial videos, including recipes. Email, WhatsApp, and mobile banking serve different purposes."
-            },
-            {
-                q: "Rama has started using Social Media, which of the following Acts she must not do as responsible usage?",
-                options: [
-                    "Posting Personal Information Publicly",
-                    "Searching Jobs online",
-                    "Connecting with professionals from her field",
-                    "Use social media to find the latest information."
-                ],
-                answer: 0,
-                exp: "Posting personal details publicly exposes privacy and increases identity or safety risks. Job searching, professional networking, and following reliable updates are constructive uses."
-            },
-            {
-                q: "The _____ is a few words that can quickly tell what the email is about.",
-                options: ["Inbox", "Subject", "Compose", "ID"],
-                answer: 1,
-                exp: "The email subject line gives a brief summary of the message topic so the recipient knows what it is about before opening. Inbox holds received mail, and Compose starts a new message."
-            },
-            {
-                q: "Laws for activities on the internet is called.",
-                options: ["labour laws", "cyber laws", "Criminal laws", "environment protection laws"],
-                answer: 1,
-                exp: "Laws governing digital transactions, online data, electronic records, and computer-related offenses are called cyber laws."
-            },
-            {
-                q: "While creating a Gmail account 'Create an account for myself' option will be choosen to _____ .",
-                options: [
-                    "Create a company account",
-                    "Create a Personal account",
-                    "create a bussiness account",
-                    "None of the above"
-                ],
-                answer: 1,
-                exp: "Choosing 'For my personal use' / 'Create an account for myself' sets up an individual personal account rather than a business or organization account."
-            },
-            {
-                q: "_____ is a tool that blocks unsafe pages when you are using a search engine.",
-                options: ["Google", "Telegram", "Safe search", "Web page"],
-                answer: 2,
-                exp: "SafeSearch is a search filter setting designed to filter out explicit or unsafe web content in search results."
-            },
-            {
-                q: "Choose the mobile app form the following options.",
-                options: ["YouTube", "Facebook", "Linkedin", "All of the above"],
-                answer: 3,
-                exp: "YouTube, Facebook, and LinkedIn all have mobile apps available on smartphones. All three belong to the options listed."
-            },
-            {
-                q: "Ritika has received a message for bank transaction that was not done by her and her friends have asked her to file a complaint under cyber crime. Which of the following portal will be filling the complaint?",
-                options: [
-                    "www.cybercrime.gov.in",
-                    "www.indiacybercrime.gov.in",
-                    "www.ccrime.gov.in",
-                    "www.cybercrimeindia.gov.in"
-                ],
-                answer: 0,
-                exp: "Unauthorized financial or cyber fraud incidents in India are reported through the official national cybercrime portal (cybercrime.gov.in). Reporting promptly helps authorities trace and act on fraudulent transactions."
-            },
-            {
-                q: "A mobile application or App is a software that is made to be used on a _____ .",
-                options: [
-                    "Washing machine",
-                    "Calculator",
-                    "smart device like a smartphone or tablet",
-                    "All of the above"
-                ],
-                answer: 2,
-                exp: "Mobile apps are software programs built to run on smart devices such as smartphones and tablets. They provide dedicated interfaces and features for mobile users."
-            },
-            {
-                q: "Which of the following formats of an Email ID is correct?",
-                options: [
-                    "Joseph@outlook.gmail",
-                    "Joseph@gmail.com",
-                    "joseph@gmail",
-                    "gmail@joseph.com"
-                ],
-                answer: 1,
-                exp: "A valid email address has a username, a single '@' symbol, and a complete domain name with a top-level domain like '.com'. 'Joseph@gmail.com' follows standard email format."
-            },
-            {
-                q: "Radha wants to use social media for her professional growth. She can join groups according to her _____ .",
-                options: ["Qualification", "Skin colour", "career or subject interests", "Age"],
-                answer: 2,
-                exp: "Joining professional communities aligned with her career path or subject interests helps Radha learn industry practices and network with peers. Focusing on relevant topics supports career growth."
-            },
-            {
-                q: "_____ is an organisation that uses digital technology to help people in rural India.",
-                options: [
-                    "Digital Empowerment (DE)",
-                    "Digital Empowerment Foundation (DEF)",
-                    "Digital Education Fund (DEF)",
-                    "Digital Education Foundation (DEF)"
-                ],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q79: (b) Digital Empowerment Foundation (DEF). It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Azim has received a new mail from his teacher. Where can he check the mail received?",
-                options: ["Inbox", "Draft", "Sent", "Compose"],
-                answer: 0,
-                exp: "Incoming emails arrive in the Inbox folder of an email client. Sent stores messages already sent, Draft holds unsent work, and Compose starts a new email."
-            },
-            {
-                q: "The safe search tool can be switched on and off for any search engine by changing the _____ .",
-                options: ["Settings", "Computer/Device", "Web page", "View Mode"],
-                answer: 0,
-                exp: "Search engine preferences and content filters like SafeSearch are adjusted inside the search settings menu. Changing settings updates how results are filtered."
-            },
-            {
-                q: "_____ are the most convenient way to do something online.",
-                options: ["Mobile apps", "Monitor", "Desktop", "Keypad"],
-                answer: 0,
-                exp: "Mobile apps offer quick, portable access to everyday online tasks like payments, messaging, and learning right from a phone. Monitors and keypads are hardware parts."
-            },
-            {
-                q: "What does SMART tips for internet safety stands for?",
-                options: [
-                    "Stay Simple Meet Up Acceptable Reachable Tell about yourself",
-                    "Stay Safe Don't Meet up Accepting Files Reliable Tell Someone",
-                    "Stay Simple Manageable Attractive Reasonable Timely",
-                    "None of the above"
-                ],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q83: (b) Stay Safe Don't Meet up Accepting Files Reliable Tell Someone. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Before sharing the information on social media THINK questions to be asked by oneself;",
-                options: ["Is it Necessary?", "Is it Helpful?", "Is it True?", "All of the above"],
-                answer: 3,
-                exp: "Checking whether a post is true, helpful, and necessary before sharing prevents misinformation and unnecessary oversharing online. All three questions support responsible posting."
-            },
-            {
-                q: "Kirti attended a guest lecture. How can she utilize her mobile phone to understand the difficult words?",
-                options: [
-                    "Shopping app",
-                    "Use a dictionary app",
-                    "Cosmetics store app",
-                    "Grocery app"
-                ],
-                answer: 1,
-                exp: "A dictionary app lets Kirti look up definitions, pronunciation, and usage of unfamiliar words quickly during or after a lecture. Shopping or grocery apps do not serve that purpose."
-            },
-            {
-                q: "Which of the following is used to send a copy of an email to another person without the original receiver of the email knowing?",
-                options: ["Subject", "CC(Carbon Copy)", "Attach file", "To"],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q86: (d) To. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Choose the most appropriate things that an alexa can do.",
-                options: [
-                    "Call phones",
-                    "Play Music",
-                    "Check the weather",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Voice assistants like Alexa can play music, check weather updates, and place calls or set reminders via voice commands. All three actions are supported features."
-            },
-            {
-                q: "Alexa is a _____ assistant.",
-                options: [
-                    "Digital voice controlled",
-                    "Home Assistant",
-                    "Office Assistant",
-                    "None of the above"
-                ],
-                answer: 0,
-                exp: "Alexa is a digital voice-controlled virtual assistant that responds to spoken commands and questions. It uses voice recognition and cloud services to perform tasks."
-            },
-            {
-                q: "Internet is the best place to be a _____",
-                options: [
-                    "Self learner",
-                    "Continuous learner",
-                    "Life long learner",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Online tutorials, courses, articles, and communities support self-paced, continuous, and lifelong learning. All three descriptions apply to using the internet to learn."
-            },
-            {
-                q: "Komal wants to regularly montior her body conditions like temperature and heartbeat. Which of the following device can help her?",
-                options: ["Calculator", "Siri", "Mobile Phone", "Smart watch"],
-                answer: 3,
-                exp: "Smartwatches often include built-in sensors to track health metrics such as heart rate and activity on the wrist. A basic calculator cannot monitor body vitals."
-            },
-            {
-                q: "Which of the following feature in not available in online meeting tools.",
-                options: [
-                    "Display participants contact number",
-                    "Everyone can turn on the camera on their own devices",
-                    "Everyone can speak to each other and hear each other.",
-                    "After the meeting, the online meeting can be closed and ended."
-                ],
-                answer: 0,
-                exp: "Online meeting platforms let participants use cameras/audio and end sessions, while protecting privacy rather than displaying personal phone numbers to everyone. Option (a) matches the answer key."
-            },
-            {
-                q: "Which of the following Website is to learn new languages for free?",
-                options: [
-                    "Codeacademy",
-                    "Duolingo",
-                    "Linkedin",
-                    "All of the above"
-                ],
-                answer: 1,
-                exp: "Duolingo is a well-known platform for practicing and learning new languages, often with free tiers. Codecademy focuses on programming/coding skills."
-            },
-            {
-                q: "Post-covid we adopted the virtual world. Meeting that happen online through the internet are called as_____ .",
-                options: [
-                    "Online meeting",
-                    "Offline Meeting",
-                    "Physical Meeting",
-                    "None of the above"
-                ],
-                answer: 0,
-                exp: "Meetings held over the internet using video or audio conferencing tools are called online meetings. Physical or offline meetings take place in person."
-            },
-            {
-                q: "To find list of Participants in a Zoom meeting, click on participants option on _____ of the screen",
-                options: ["Left Side", "Bottom", "Top", "Right Side"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q94: (b) Bottom. In Zoom's toolbar, controls like Participants typically appear along the bottom bar (or More menu on mobile)."
-            },
-            {
-                q: "Which of the following websites is helpful in learning and career growth",
-                options: [
-                    "Khan Academy",
-                    "Coursera",
-                    "Codecademy",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Khan Academy, Coursera, and Codecademy all offer structured lessons, courses, or skill-building resources useful for learning and career growth. All three fit."
-            },
-            {
-                q: "Khan Academy is the most recommended website for_____ .",
-                options: [
-                    "free online material on school subjects like economics, physics, algebra, etc.",
-                    "learning a new language for free",
-                    "online meetings",
-                    "job search"
-                ],
-                answer: 0,
-                exp: "Khan Academy is widely known for free educational lessons and practice across subjects like math, physics, economics, and science. Language practice or job boards are different platforms."
-            },
-            {
-                q: "Sam wants to learn computer coding skills for free and his friend has recommended_____ website for the same",
-                options: ["Khan Academy", "NPTEL", "Duolingo", "Codecademy"],
-                answer: 3,
-                exp: "Codecademy focuses specifically on interactive computer coding and programming skills. Duolingo focuses on spoken languages."
-            },
-            {
-                q: "Meena is using google meet for the first time. She can use the same login account details as her _____ .",
-                options: ["Bank account", "Amazon account", "Gmail account", "Zoho account"],
-                answer: 2,
-                exp: "Google Meet runs on a Google account, so Meena can sign in using her existing Gmail/Google account credentials. Bank or shopping accounts are separate."
-            },
-            {
-                q: "For online meetings, you can share _____ , for the people to join the meeting.",
-                options: [
-                    "Location",
-                    "email id",
-                    "Personal mobile number",
-                    "Meeting Link or ID"
-                ],
-                answer: 3,
-                exp: "Participants join virtual meetings using a meeting link or meeting ID (and passcode if set). Sharing a physical street address does not join an online call."
-            },
-            {
-                q: "Mark the voice-controlled digital assistant in the below list.",
-                options: ["Siri", "Google Assistant", "Alexa", "All of the above"],
-                answer: 3,
-                exp: "Siri, Google Assistant, and Alexa are all voice-controlled digital assistants across devices. All three belong in this category."
-            },
-            {
-                q: "What is the main function of an operating system (such as Windows or Linux)?",
-                options: [
-                    "Manage hardware resources, files, and run applications",
-                    "Replace the physical CPU and RAM",
-                    "Provide free internet without a connection",
-                    "Clean dust off the monitor"
-                ],
-                answer: 0,
-                exp: "An operating system coordinates hardware, memory, file systems, and user applications."
-            },
-            {
-                q: "Which practice keeps your accounts and computer safer from malware and unauthorized access?",
-                options: [
-                    "Using strong unique passwords, enabling two-factor authentication, and keeping software updated",
-                    "Using '123456' across every account",
-                    "Downloading cracked software from untrusted sites",
-                    "Disabling firewall and security updates permanently"
-                ],
-                answer: 0,
-                exp: "Strong passwords, two-factor authentication, timely updates, and trusted downloads sharply reduce cyber risk."
-            },
-            {
-                q: "What is phishing?",
-                options: [
-                    "A deceptive message or fake link trying to trick you into revealing passwords or sensitive info",
-                    "A type of spreadsheet formula",
-                    "A hardware cooling fan",
-                    "A backup drive format"
-                ],
-                answer: 0,
-                exp: "Phishing uses urgent or familiar-looking emails, messages, or pages to steal credentials or data."
-            },
-            {
-                q: "Why is backing up important files (to external storage or cloud) recommended?",
-                options: [
-                    "It protects data against accidental deletion, hardware failure, or ransomware",
-                    "It makes files larger so they load slower",
-                    "It deletes original files automatically",
-                    "It prevents using passwords"
-                ],
-                answer: 0,
-                exp: "Regular backups ensure critical documents and projects can be recovered if a device fails or is compromised."
-            },
-            {
-                q: "When sending a formal email with an attachment at work, you should:",
-                options: [
-                    "Write a clear subject line, brief message, verify the attachment, and check recipient addresses",
-                    "Leave the subject blank and attach the wrong file",
-                    "Send confidential files to public groups by mistake",
-                    "Use unclear text-message shorthand"
-                ],
-                answer: 0,
-                exp: "A clear subject, accurate attachment, and double-checked recipients make workplace email reliable."
-            }
-        ]
-    },
-
-    {
-        year: "1st",
-        chapter: "10. Entrepreneurship Skills",
-        questions: [
-            {
-                q: "Raju wants to start a Textile shop, which of the following is the first step?",
-                options: ["Purchase New Fabrics", "Rent a Shop", "Business Plan", "Hire Staff"],
-                answer: 2,
-                exp: "Before renting space, buying inventory, or hiring staff, Raju needs a clear business plan outlining costs, target customers, and operations. A business plan guides every later step."
-            },
-            {
-                q: "What are the duties of an entreprenuer?",
-                options: ["Managing finances and budgets", "Managing the business", "Talking to customers", "All of the above"],
-                answer: 3,
-                exp: "An entrepreneur oversees daily operations, manages budgets and finances, and interacts with customers to understand needs and grow the business. All three responsibilities are part of running a venture."
-            },
-            {
-                q: "Qualities of a strong entrepreneur are :",
-                options: ["Building relationship with customers", "Learning from Failures", "Working hard", "All of the above"],
-                answer: 3,
-                exp: "Strong entrepreneurs put in consistent effort, learn from setbacks, and build lasting relationships with customers. All three qualities support long-term business resilience."
-            },
-            {
-                q: "Pratibha wants to start a Biriyani Hotel. What will she need first?",
-                options: ["Business plan", "Food Items", "Name Board", "Kitchen Equipments"],
-                answer: 0,
-                exp: "Planning the menu, costs, location, and setup in a business plan comes before buying food stock, equipment, or signage. A solid plan helps avoid costly mistakes early on."
-            },
-            {
-                q: "An Entrepreneur can help the society by :",
-                options: ["Marketing the product", "Work with a team of people", "Seeking new Opportunities", "Creating Job Opportunities"],
-                answer: 3,
-                exp: "As a venture grows, entrepreneurs create employment for workers and suppliers, benefiting local families and the wider community. Job creation is a major social contribution of entrepreneurship."
-            },
-            {
-                q: "What is the most important skill needed for a successful Entreprenuer?",
-                options: ["Serving the Society", "Earning Money", "Having an Entrepreneurial Mindset", "Expanding markets"],
-                answer: 2,
-                exp: "An entrepreneurial mindset—curiosity, initiative, adaptability, and problem-solving—enables an entrepreneur to spot opportunities and handle challenges over time. It drives sustainable decision-making."
-            },
-            {
-                q: "Shaheen wants good cooks to work in her hotel. What is a proper way to hire them?",
-                options: ["By asking his Relatives", "By advertising the Job", "By reaching other hotel staffs", "None of the above"],
-                answer: 1,
-                exp: "Advertising the job opening reaches wider, qualified candidates with relevant kitchen experience. Clear hiring channels help attract skilled staff fairly."
-            },
-            {
-                q: "An Entrepreneur runs a business mainly to :",
-                options: ["Work", "Gain Experience", "Support other business person", "Earn Profits"],
-                answer: 3,
-                exp: "While businesses can serve customers and society, earning sustainable profits is a core commercial goal of running an enterprise. Profit keeps the business viable and able to grow."
-            },
-            {
-                q: "What is Entrepreneurship?",
-                options: ["Managing Career", "Starting a new Career", "Running your own business", "Supporting a Business person"],
-                answer: 2,
-                exp: "Entrepreneurship involves starting, organizing resources for, and running your own business venture while taking on risk. It turns ideas into an operating enterprise."
-            },
-            {
-                q: "Pooja started a foodcourt which gave good profit, with many customers. One year later, her customers reduced. What should Pooja do to solve this problem?",
-                options: ["Change the Cooking Style", "Collect the Feedback from the Customers", "Change her business", "Close the Food court"],
-                answer: 1,
-                exp: "Gathering customer feedback reveals why footfall dropped—such as pricing, service speed, menu variety, or quality. Listening to customers helps target real fixes before making drastic changes."
-            },
-            {
-                q: "A person who hires other people for their business is an:",
-                options: ["Employee", "Self-Employed", "Entrepreneur", "Employer"],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q11: (c) Entrepreneur. In general employment terms, a person or business that hires workers is also an employer."
-            },
-            {
-                q: "Lakshmi plans to start a beauty parlor. What kind of information should she NOT collect in the Market Scan?",
-                options: [
-                    "Information on clothes and shoes",
-                    "Information on cost of materials for the beauty parlor",
-                    "Information on types of customers",
-                    "Information on shop location and rent"
-                ],
-                answer: 0,
-                exp: "For a beauty parlor, salon material costs, local customer profiles, and shop rent/location are relevant market scan details. Clothes and shoes market data is unrelated to her service."
-            },
-            {
-                q: "Vidya is single-handedly selling homemade pickles to her neighbors. Who is Vidya?",
-                options: ["Entrepreneur", "Self-employed", "Seller", "Distributor"],
-                answer: 1,
-                exp: "Working for oneself by making and selling homemade goods directly rather than working for a boss makes Vidya self-employed. Self-employment creates income directly from your own work."
-            },
-            {
-                q: "An Entrepreneur needs to maintain good _____ with his customers.",
-                options: ["Behavior", "Relationship", "Communication", "Friendship"],
-                answer: 1,
-                exp: "Building trust, reliability, and ongoing customer relationships encourages repeat business and positive referrals. Strong customer relationships support long-term retention."
-            },
-            {
-                q: "How does Market Scan help a business?",
-                options: [
-                    "Help understand about other similar business",
-                    "Give an idea about the customers",
-                    "Help to make the business plan",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "A market scan helps identify competitors/similar businesses, understand customer preferences, and shape a realistic business plan. All three benefits guide smarter planning."
-            },
-            {
-                q: "Shilpa wants to start a soap-making company. What kind of questions should she NOT ask her customers?",
-                options: [
-                    "Do you like to eat chats?",
-                    "Which types of soaps do you buy?",
-                    "How much do you pay for soap?",
-                    "Do you use soap?"
-                ],
-                answer: 0,
-                exp: "Questions about soap usage, preferred types, and price points help validate demand for a soap business. Asking whether customers like eating chaat is unrelated to her product."
-            },
-            {
-                q: "Market Scan can be conducted to find out :",
-                options: [
-                    "Information on new trends",
-                    "Information on competitors",
-                    "Information on customers' need",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Scanning the market gathers insight into customer needs, competitor offerings, and emerging industry trends. Together, this information helps position a business effectively."
-            },
-            {
-                q: "Product and service are two things that can be sold. Product is what can be seen, touched and used. Service is what we _____ .",
-                options: ["Pay with Gpay", "Feel, Experience and Enjoy", "Buy from vegetable shop", "Do not enjoy"],
-                answer: 1,
-                exp: "Unlike a physical product you can touch and take home, a service is an intangible action or experience you receive and feel—such as a repair, salon visit, or consultation."
-            },
-            {
-                q: "What is Self - Employment?",
-                options: [
-                    "Sell food items",
-                    "Freelancing or running a business rather than working for an employer",
-                    "Business person",
-                    "Entrepreneur"
-                ],
-                answer: 1,
-                exp: "Self-employment means earning a living independently through freelancing, trade work, or running your own small business instead of being on someone else's payroll."
-            },
-            {
-                q: "Customer's needs can be understood through :",
-                options: ["Customer Survey", "Talking to our family", "Selling", "Customer service"],
-                answer: 0,
-                exp: "Asking targeted questions and observing real buyers through a customer survey helps uncover what customers actually need and value. It provides direct market insight."
-            },
-            {
-                q: "What are the qualities of an entrepreneur that a self-employed person also needs to have?",
-                options: ["Problem Solving", "Creative Thinking", "Customer Service", "All of the above"],
-                answer: 3,
-                exp: "Both entrepreneurs and self-employed workers rely on creative thinking, problem-solving, and good customer service to keep work running smoothly. All three qualities are valuable."
-            },
-            {
-                q: "Customers like a product or service because of :",
-                options: ["Good Quality", "Feel of the product or service", "Price", "All of the above"],
-                answer: 3,
-                exp: "Customers weigh quality, fair pricing, and overall experience/satisfaction when choosing a product or service. All three factors influence customer choice."
-            },
-            {
-                q: "\"Pawan provides AC repair services at a fixed fee. He has a contract with a local AC store - The store refers him to customers who need to repair their AC Who is Pawan?\"",
-                options: ["Contract Job", "Entrepreneur", "Internship", "Self-Employed"],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q23: (d) Self-Employed. Pawan provides his independent repair skill and service across referred customers."
-            },
-            {
-                q: "Roopa wants to start a new business. But she is not sure which product she should choose to start her business. What will be her basic research to finalize her product?",
-                options: [
-                    "Buying products from others",
-                    "Search how to advertise the product",
-                    "Loan from Banks",
-                    "Reserach on products & services that customers are currently using"
-                ],
-                answer: 3,
-                exp: "Studying what customers already buy, use, and need helps Roopa spot gaps and pick a relevant product. Market research should come before marketing or taking loans."
-            },
-            {
-                q: "Market scan covers :",
-                options: [
-                    "Analyze customer needs and anticipate competitive actions",
-                    "Customer interaction",
-                    "Understaning the Business market",
-                    "Market research"
-                ],
-                answer: 0,
-                exp: "A market scan examines customer demand and competitive dynamics across the market to inform business decisions. Anticipating competition and tracking customer needs are central to it."
-            },
-            {
-                q: "Product is an object that can be :",
-                options: ["Touched", "Seen", "Seen, Touched and Used", "Used"],
-                answer: 2,
-                exp: "A physical product is tangible—it can be seen, touched, and used by the buyer. That tangibility distinguishes physical goods from services."
-            },
-            {
-                q: "What do customers want from any product or service?",
-                options: ["Customers satisfaction", "Quality", "Good price", "All of the above"],
-                answer: 3,
-                exp: "Customers generally look for reliable quality, a fair price, and overall satisfaction with what they buy. All three elements matter in customer decisions."
-            },
-            {
-                q: "Select the example of a service from the options:",
-                options: ["Masala Dosa", "Mobile Repair", "Chicken Kabab", "Water Bottle"],
-                answer: 1,
-                exp: "Mobile repair is work/skill performed to fix a device—an intangible service. Masala dosa, chicken kabab, and a water bottle are tangible physical goods."
-            },
-            {
-                q: "Select the example of a product from the options:",
-                options: ["Parlor service", "Home painting", "Shirt", "Bike repair"],
-                answer: 2,
-                exp: "A shirt is a physical, tangible item that can be seen, touched, and worn, making it a product. Parlor work, painting, and bike repair are services."
-            },
-            {
-                q: "Unique Selling Proposition or USP of a business plan refers to :",
-                options: [
-                    "A special budget for the business",
-                    "A new customer for the business",
-                    "A special or different idea for a business",
-                    "An old business is updated"
-                ],
-                answer: 2,
-                exp: "A Unique Selling Proposition (USP) is what makes a product or business distinct and valuable compared to alternatives. It gives customers a clear reason to choose it."
-            },
-            {
-                q: "A good business idea for a young or new entrepreneur should be sustainable. This means:",
-                options: [
-                    "It has many details",
-                    "It has budget",
-                    "It is easy to use",
-                    "It is planned for the present and future business growth"
-                ],
-                answer: 3,
-                exp: "Sustainability in business planning means the venture can operate responsibly today while remaining viable and adaptable for future growth. Short-term gain alone is not enough."
-            },
-            {
-                q: "Geetha wants to start a tailoring shop (boutique). Her trainer asked her to do a Market Scan. Geetha should do the Market Scan in :",
-                options: [
-                    "Beauty Parlours",
-                    "Bakery sector",
-                    "Tailoring and Textile Industry",
-                    "Packing company"
-                ],
-                answer: 2,
-                exp: "Because Geetha plans to open a boutique/tailoring shop, researching the tailoring and textile segment gives directly relevant local insights. Other sectors do not match her business."
-            },
-            {
-                q: "Low Investment business plan means :",
-                options: [
-                    "The plan should be simple",
-                    "The plan needs a small amount to start a business",
-                    "The plan is a new idea",
-                    "The plan should start immediately"
-                ],
-                answer: 1,
-                exp: "A low-investment business idea or plan requires relatively little starting capital/money to launch. It helps beginners start with lower financial risk."
-            },
-            {
-                q: "Sharvan serves as a delivery agent delivering tomatoes from a farmer to a company that makes tomato sauce. What is Sharvan's job?",
-                options: ["Seller", "Buyer", "Distributor", "Service Provider"],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q34: (d) Service Provider. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "A _____ is a document with complete strategy for the business.",
-                options: ["Business plan", "Action Plan", "Strategy Report", "Stakholder Report"],
-                answer: 0,
-                exp: "A business plan documents the business idea, market research, operations, marketing, and financial strategy in one place. It serves as a roadmap for starting and running the business."
-            },
-            {
-                q: "The business idea should _____ .",
-                options: [
-                    "Save the world",
-                    "Fulfill needs or solve problems",
-                    "Satisfy only my needs",
-                    "None of the above"
-                ],
-                answer: 1,
-                exp: "Practical businesses succeed when they solve real customer problems or fulfill genuine market needs. Solving useful problems creates value customers will pay for."
-            },
-            {
-                q: "_____ is not a part of a good business plan.",
-                options: [
-                    "Weather Report",
-                    "Customer Analysis",
-                    "Marketing Strategy",
-                    "Budget"
-                ],
-                answer: 0,
-                exp: "Customer analysis, marketing strategy, and budget are core sections of a business plan. A daily weather report is not a standard component of a business plan."
-            },
-            {
-                q: "Tom wants to start a shop shop selling books, pens etc. Which is the best place to have his shop?",
-                options: [
-                    "Near the river",
-                    "At his house",
-                    "Near college and schools",
-                    "Near fish market"
-                ],
-                answer: 2,
-                exp: "Students and teachers near schools and colleges regularly buy books, notebooks, and pens. Placing a stationery/book shop near educational institutions matches strong customer demand."
-            },
-            {
-                q: "How can we understand what customers want?",
-                options: [
-                    "By doing research on customer needs",
-                    "Selling a new product",
-                    "By advertising the business",
-                    "By moving to a new business"
-                ],
-                answer: 0,
-                exp: "Researching customer needs—through surveys, conversations, and observation—shows what buyers actually look for. Advertising promotes an offering, while research uncovers demand."
-            },
-            {
-                q: "_____ cost increases or decreases depending on how much we produce or sell.",
-                options: ["Variable", "Total", "Fixed", "Maintenance"],
-                answer: 0,
-                exp: "Variable costs change in direct proportion to production or sales volume—such as raw materials or packaging per unit. Fixed costs stay steady regardless of output volume."
-            },
-            {
-                q: "A _____ is a short and effective presentation to describe the business.",
-                options: [
-                    "Communication",
-                    "Customer Analysis",
-                    "Return on Investment",
-                    "Business Pitch"
-                ],
-                answer: 3,
-                exp: "A business pitch is a concise, persuasive overview explaining the problem, solution, market opportunity, and business model. It is used to introduce a venture quickly."
-            },
-            {
-                q: "A Business pitch is presented to investors who helps us with _____ , _____ and _____ .",
-                options: [
-                    "Customer and Quality",
-                    "Plan and Marketing",
-                    "Profilt and Loss",
-                    "Money, Resources, and Mentoring Support"
-                ],
-                answer: 3,
-                exp: "Investors and advisors can support a venture with funding (money), resources, connections, and mentoring guidance. That helps a new business grow and overcome early hurdles."
-            },
-            {
-                q: "Which document is not required to complete UDYAM/MSME registration?",
-                options: [
-                    "Aadhar Card",
-                    "Income Tax Return",
-                    "PAN Card",
-                    "Blood Certificate"
-                ],
-                answer: 3,
-                exp: "Identity/business registration details like Aadhaar and PAN are standard for MSME/Udyam registration. A blood certificate is unrelated to business registration."
-            },
-            {
-                q: "Shyna wants to start a masala powder business. She is presenting a business pitch to the bank manager. How long should her business picth be?",
-                options: ["2 to 3 mins", "15 mins", "10 mins", "1 min"],
-                answer: 0,
-                exp: "A concise pitch of around 2 to 3 minutes delivers the core idea, cost/return basics, and purpose clearly without losing attention. Keeping it brief and focused works well."
-            },
-            {
-                q: "Price is an improtant part of marketing. Price means :",
-                options: [
-                    "Rate of a product in rupees",
-                    "Marketing",
-                    "Promotion",
-                    "Raw Materials"
-                ],
-                answer: 0,
-                exp: "In marketing and commerce, price is the amount of money (rate in rupees) a customer pays to buy a product or service. Setting the right price balances value and profitability."
-            },
-            {
-                q: "Any small business run by a single person is called as :",
-                options: [
-                    "Partnershipa",
-                    "Multinational Unit",
-                    "Sole Proprietorship",
-                    "Private Limited"
-                ],
-                answer: 2,
-                exp: "A business owned and operated by a single individual is a sole proprietorship. It is simple to start and gives the owner direct control."
-            },
-            {
-                q: "Which among the following is not a part of 7P's of marketing :",
-                options: ["Packaging", "Price", "Product", "Pickles"],
-                answer: 3,
-                exp: "Product, price, place, promotion, people, process, and physical evidence/packaging belong to marketing concepts. Pickles is a food item rather than a marketing 'P'."
-            },
-            {
-                q: "_____ is run by Govt. of India to implement rules and regulations of the enterprises.",
-                options: ["NIMI", "MSME", "MSDE", "DGT"],
-                answer: 1,
-                exp: "The Ministry of Micro, Small and Medium Enterprises (MSME) oversees policies, schemes, and support for MSMEs in India. It helps enterprises register, access credit, and grow."
-            },
-            {
-                q: "_____ part of a business plan has details of money retated details of the whole business.",
-                options: [
-                    "Customer Analysis",
-                    "Business Succession Plan",
-                    "Product Details",
-                    "Costing"
-                ],
-                answer: 3,
-                exp: "Costing and financial planning cover startup costs, operating expenses, pricing, revenue, and profit projections for the business. It shows whether the venture is financially sound."
-            },
-            {
-                q: "Rahim is filing tax for the first time for his business. Which of these elements are NOT needed for filing tax?",
-                options: [
-                    "PAN Card",
-                    "Aadhar Card",
-                    "Birth Certificate",
-                    "Income Tax Return"
-                ],
-                answer: 2,
-                exp: "Tax filing uses taxpayer identification and income/financial records such as PAN and Aadhaar. A birth certificate is not a standard tax-filing document."
-            },
-            {
-                q: "Who can support Entrepreneurs by providing business schemes and loans at low interest rates?",
-                options: [
-                    "Startup Investors",
-                    "Customers",
-                    "Banks",
-                    "Friends"
-                ],
-                answer: 2,
-                exp: "Banks and financial institutions provide business loans, credit facilities, and government-backed lending schemes at structured interest rates. They help fund working capital or expansion."
-            },
-            {
-                q: "Giving festival offers, free samples and price discounts are _____ in marketing.",
-                options: [
-                    "Packaging",
-                    "Physical evidence",
-                    "Promotion",
-                    "Place"
-                ],
-                answer: 2,
-                exp: "Discounts, free samples, and seasonal/festival offers are promotional tactics used to attract buyers and boost sales. They fall under the 'Promotion' element of marketing."
-            },
-            {
-                q: "Bindu has started a small auto repair shop. She is the only properitor for the business. Which kind of business it is?",
-                options: [
-                    "Private Limited",
-                    "Multinational Unit",
-                    "Partnership",
-                    "Sole Proprietorship"
-                ],
-                answer: 3,
-                exp: "Because Bindu is the sole owner/proprietor running a single small business, it is a sole proprietorship. She keeps profits and bears business responsibility directly."
-            },
-            {
-                q: "Marketing helps the customer to learn about:",
-                options: [
-                    "Availability",
-                    "Special Discounts",
-                    "Price",
-                    "All of the above"
-                ],
-                answer: 3,
-                exp: "Marketing informs customers about what is available, how much it costs, and any special offers or discounts. All three details help buyers decide."
-            },
-            {
-                q: "Total cost is equal to ?",
-                options: [
-                    "Investment + Fixed Cost",
-                    "Variable Cost + Discount",
-                    "Variable Cost + Fixed cost",
-                    "Fixed Salary + ROI"
-                ],
-                answer: 2,
-                exp: "In basic cost accounting, total cost equals fixed costs plus variable costs (Total Cost = Fixed Cost + Variable Cost). Knowing total cost is essential for setting profitable prices."
-            },
-            {
-                q: "_____ is about the competition in the online or offline market.",
-                options: [
-                    "Competitor Analysis",
-                    "People Analysis",
-                    "Customer Analysis",
-                    "Budget plan"
-                ],
-                answer: 0,
-                exp: "Studying rival businesses, their pricing, strengths, and customer offerings online or offline is competitor analysis. It helps differentiate your product or service."
-            },
-            {
-                q: "Preeti is renting a kitchen to run a Paratha Shop, The rent of the kitchen is _____ cost?",
-                options: ["Total", "Variable", "Fixed", "Admin"],
-                answer: 2,
-                exp: "Monthly shop or kitchen rent stays the same regardless of how many parathas are sold that month, making it a fixed cost. Variable costs rise or fall with output volume."
-            },
-            {
-                q: "In a business, _____ is the money involved to build a product.",
-                options: ["Cost", "Price", "Profit", "Discount"],
-                answer: 0,
-                exp: "The money spent on materials, labor, and resources to make or deliver a product is its cost. Price is what customers pay, and profit is what remains after costs."
-            },
-            {
-                q: "_____ is the money we invest in producing a product or service.",
-                options: [
-                    "Product Price",
-                    "Product Cost",
-                    "Business revenue",
-                    "Business Pitch"
-                ],
-                answer: 1,
-                exp: "Product cost represents the expenses incurred to produce a good or provide a service. Tracking product cost accurately protects profit margins."
-            },
-            {
-                q: "Mani is a painter and he buys new brushes and tins for painting. What type of cost it is?",
-                options: [
-                    "Total Cost",
-                    "Variable Cost",
-                    "Fixed Cost",
-                    "Maintenance"
-                ],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q60: (c) Fixed Cost. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Joy started a homemade pickle business. He has not been able to get profit in the first 2 months. What should he do?",
-                options: [
-                    "Borrow money",
-                    "End his business",
-                    "Find for reasons for his failure & learn from them",
-                    "Get angry"
-                ],
-                answer: 2,
-                exp: "Early months of a new business often take time to build demand and cover initial costs. Reviewing what went wrong, adjusting costs or marketing, and learning helps improve results."
-            },
-            {
-                q: "Who can apply for a MUDRA loan to start a business?",
-                options: [
-                    "A baby",
-                    "A shopkeeper",
-                    "A teacher",
-                    "A politician"
-                ],
-                answer: 1,
-                exp: "Pradhan Mantri MUDRA Yojana (PMMY) supports non-corporate, non-farm micro and small enterprises—such as shopkeepers, artisans, and small service/trade businesses. Eligible small business owners can apply through participating lenders."
-            },
-            {
-                q: "A _____ is a new business, which later grows into a big company.",
-                options: ["Parlours", "Hotels", "NSIC", "Start Up"],
-                answer: 3,
-                exp: "A startup is a newly established venture built around an innovative idea, product, or scalable business model with potential for growth. Many startups begin small and scale over time."
-            },
-            {
-                q: "Entrepreneurs learn from their success as well as their _____ .",
-                options: [
-                    "Failures",
-                    "Profit",
-                    "Friends",
-                    "Business Pitch"
-                ],
-                answer: 0,
-                exp: "Mistakes and early failures highlight gaps in planning, pricing, or execution that can be corrected. Learning from both wins and setbacks is vital for entrepreneurs."
-            },
-            {
-                q: "Individuals who invest their money in a business are called as :",
-                options: [
-                    "Partners",
-                    "Sole Proprietorship",
-                    "Business Plan",
-                    "Angel Investors"
-                ],
-                answer: 3,
-                exp: "Affluent individuals who provide early-stage capital—often alongside guidance—to startups or new businesses in exchange for equity or returns are angel investors."
-            },
-            {
-                q: "A product name that has been officially registered with the Trademark Registry of India is called :",
-                options: [
-                    "Trademark",
-                    "Marked",
-                    "Registered",
-                    "Token"
-                ],
-                answer: 0,
-                exp: "A brand name, logo, or symbol officially registered as intellectual property identifying a business's goods or services is a trademark. Registration helps protect brand identity."
-            },
-            {
-                q: "_____ supports entrepreneurs to get loans under several schemes in district level.",
-                options: [
-                    "National small industries corporation (NSIC)",
-                    "SIDO",
-                    "District Industry Centres (DIC)",
-                    "SSLC"
-                ],
-                answer: 2,
-                exp: "District Industry Centres (DICs) operate at the district level to assist local entrepreneurs with guidance, registrations, schemes, and credit linkages."
-            },
-            {
-                q: "The word funding means :",
-                options: [
-                    "Saving and Spending",
-                    "Money for shopping",
-                    "Money to start a business",
-                    "Bank account"
-                ],
-                answer: 2,
-                exp: "In entrepreneurship, funding refers to financial capital or money raised to start, operate, or expand a business venture."
-            },
-            {
-                q: "The secret to growing your business is to choose the right _____ to support your growth.",
-                options: ["Clothes", "Friends", "Loss", "Team"],
-                answer: 3,
-                exp: "A capable, reliable team with complementary skills helps execute operations, serve customers, and scale work effectively as a business grows."
-            },
-            {
-                q: "Wahid wants to register his product under a trademark. What is the benefit of getting a trademark for your product?",
-                options: [
-                    "No one else can use the same product name",
-                    "He can sell it at higher rate",
-                    "He will get a lot of success",
-                    "He can take many loans"
-                ],
-                answer: 0,
-                exp: "A registered trademark gives exclusive rights over that brand/product mark for covered goods or services, preventing unauthorized use of the same mark to confuse buyers."
-            },
-            {
-                q: "What does entrepreneurship primarily involve?",
-                options: [
-                    "Identifying opportunities, organizing resources, and creating value through a venture",
-                    "Avoiding all planning and risk assessment",
-                    "Copying a business without understanding customers",
-                    "Relying solely on guesswork"
-                ],
-                answer: 0,
-                exp: "Entrepreneurship turns an opportunity or problem solution into a structured venture while managing risk."
-            },
-            {
-                q: "Why is understanding customer needs important before starting a small business?",
-                options: [
-                    "A product or service succeeds when it solves a real need people value",
-                    "Customers never care about quality or price",
-                    "Market research wastes time",
-                    "Only the owner's opinion matters"
-                ],
-                answer: 0,
-                exp: "Checking real customer demand helps avoid building something nobody wants or is willing to pay for."
-            },
-            {
-                q: "What is a basic business cost distinction?",
-                options: [
-                    "Fixed costs (like rent) vs. variable costs (like raw materials per unit)",
-                    "Profit vs. revenue being identical",
-                    "Expenses vs. savings being the same",
-                    "There are no costs in a service business"
-                ],
-                answer: 0,
-                exp: "Distinguishing fixed costs from variable costs helps price services accurately and calculate break-even."
-            },
-            {
-                q: "Good customer service in a local trade or repair business builds:",
-                options: [
-                    "Repeat customers, word-of-mouth referrals, and trust",
-                    "Complaints and bad reviews",
-                    "Unnecessary delays",
-                    "Higher dispute rates"
-                ],
-                answer: 0,
-                exp: "Honest pricing, clear timelines, and dependable follow-up earn repeat business and referrals."
-            },
-            {
-                q: "What is an MVP or early prototype useful for?",
-                options: [
-                    "Testing a concept early and gathering feedback before heavy investment",
-                    "Skipping customer testing completely",
-                    "Replacing accounting",
-                    "Guaranteeing zero changes later"
-                ],
-                answer: 0,
-                exp: "An early version lets you test usability and gather real feedback early at lower cost."
-            }
-        ]
-    },
-
-    {
-        year: "1st",
-        chapter: "11. Customer Service",
-        questions: [
-            {
-                q: "Service given to the customer before, during or after a purchase is ___.",
-                options: ["Customer service", "Management Service", "Auto Service", "None of these"],
-                answer: 0,
-                exp: "Customer service covers support, guidance, and assistance provided to buyers before, during, and after buying a product or service. Good service helps solve issues and build trust."
-            },
-            {
-                q: "A person who buys a product is a ___.",
-                options: ["Student", "Customer", "Services", "Seller"],
-                answer: 1,
-                exp: "An individual or organization that purchases goods or services from a shop or business is a customer. The seller is the person or business offering them for sale."
-            },
-            {
-                q: "\"Caring for customers is key to growing your business. What does this mean?\"",
-                options: ["Care for what customers want", "Don't care for market", "Care in hospital", "Care for keys"],
-                answer: 0,
-                exp: "Paying attention to what customers need, value, and experience helps keep them satisfied and coming back. Meeting customer needs is central to growing a business."
-            },
-            {
-                q: "Growth of business is based on how you ___ customers.",
-                options: ["Take feedback from customers", "Help customers", "Talk to cusomers", "All of the above"],
-                answer: 3,
-                exp: "Communicating politely with customers, helping them effectively, and collecting their feedback all strengthen a business. Together, these habits support repeat sales and steady growth."
-            },
-            {
-                q: "Pushpa and Kavya have opened a shop for baby clothes in Bangalore and Chennai. Bangalore outlet is gaining more popularity and profit? How is it?",
-                options: [
-                    "Good customer relationship in Bangalore shop",
-                    "There are more babies in Bangalore",
-                    "Chennai is very hot",
-                    "No reasons"
-                ],
-                answer: 0,
-                exp: "Strong customer service and friendly relationships at the Bangalore store encourage repeat visits and positive recommendations. Good customer relationships directly boost popularity and profit."
-            },
-            {
-                q: "Meena sells milk packets. One day, she got a dissatisfied (unhappy) customer because the milk was spoilt. What should Meena not do now?",
-                options: [
-                    "Quickly give another packet of milk",
-                    "Say sorry to the customer",
-                    "Make sure the customer is happy",
-                    "Get angry with the customer"
-                ],
-                answer: 3,
-                exp: "Apologizing politely and replacing a spoilt packet helps resolve an unhappy customer's issue constructively. Getting angry with the customer only escalates frustration and damages trust."
-            },
-            {
-                q: "A customer who buys a product for the first time is ___.",
-                options: ["Vendor", "Bargaining customer", "New customers", "Researching customers"],
-                answer: 2,
-                exp: "Someone making a purchase from a business for the very first time is a new customer. Welcoming new customers well gives a strong first impression."
-            },
-            {
-                q: "A dissatisfied customer means ___.",
-                options: ["Beautiful customer", "Happy customer", "Unhappy customer", "Old customer"],
-                answer: 2,
-                exp: "Dissatisfied means not pleased or satisfied with a product, price, or service experience. Therefore, a dissatisfied customer is an unhappy customer."
-            },
-            {
-                q: "Ravi has a customer who bargains a lot. Customer wants to buy a dress which costs 500 rupees. But customer wants to pay only 300 rupees. What should Ravi do?",
-                options: [
-                    "Give the dress for 300 rupees",
-                    "Tell the customer to go away",
-                    "Talk to the customer and sell the dress for 400 rupees",
-                    "Do nothing"
-                ],
-                answer: 2,
-                exp: "Talking politely to find a middle ground—such as ₹400—helps keep the sale and preserve the customer relationship without taking an excessive loss. Dismissing the buyer loses a potential customer."
-            },
-            {
-                q: "Harish has taken up his family business of ironing clothes. His customers are not happy with the service. What should Harish do to make his business better?",
-                options: [
-                    "Increase the cost",
-                    "Stop the business",
-                    "Change the business",
-                    "Give better customer service"
-                ],
-                answer: 3,
-                exp: "When customers are unhappy with service quality, improving care, punctuality, and quality of work directly addresses the issue. Better customer service helps win back trust."
-            },
-            {
-                q: "Probing for customer needs means ___.",
-                options: [
-                    "Get angry with the customer",
-                    "To celebrate with customers",
-                    "To ask customers what they need",
-                    "To give discount"
-                ],
-                answer: 2,
-                exp: "Probing in customer service means asking thoughtful, helpful questions to understand what the buyer actually needs or prefers. It guides you toward the right recommendation."
-            },
-            {
-                q: "___ is a way to understand the customer's needs and emotions by asking questions.",
-                options: ["Explaining", "Probing", "Apologize", "Understanding"],
-                answer: 1,
-                exp: "Asking targeted questions to uncover what a customer is looking for and how they feel about an option is called probing. It helps tailor service to real needs."
-            },
-            {
-                q: "Loyal Customers are those who ___",
-                options: [
-                    "Keep coming back to the same shop",
-                    "New customers",
-                    "Hate the shop",
-                    "Ask for more discount"
-                ],
-                answer: 0,
-                exp: "Loyal customers consistently return to the same business because they trust its quality and service. Repeat patronage is a strong sign of customer satisfaction."
-            },
-            {
-                q: "Sudha buys vegetables from Karthik's shop. She is happy about the quality and pricing goods. She can help Karthik's business improve by ___.",
-                options: [
-                    "Sharing good words about the shop",
-                    "Hating Karthik",
-                    "Watching the shop",
-                    "Buying vegetables in other shop"
-                ],
-                answer: 0,
-                exp: "Satisfied customers who recommend a shop to friends, neighbors, and family bring new buyers through word of mouth. Sharing positive feedback helps small businesses grow."
-            },
-            {
-                q: "Sales person tells the customer \"the offer exists today only\". This sales technique is called ___",
-                options: ["Now or never closes", "Question closes", "Close down", "Lock down"],
-                answer: 0,
-                exp: "Creating urgency by stating a special offer is available for a limited time—such as today only—is a 'now or never' closing technique. It encourages prompt purchase decisions."
-            },
-            {
-                q: "Simple selling techniques every sales person should know and practice are ___.",
-                options: ["Cross selling", "Customer", "Lying", "Buying"],
-                answer: 0,
-                exp: "Suggesting related or complementary items that fit a customer's purchase—such as cross-selling—is a standard sales technique. Honesty and helpfulness build lasting trust."
-            },
-            {
-                q: "Closing sales technique is an essential skill for a ___.",
-                options: ["Sales person", "Manager", "Child", "Clerk"],
-                answer: 0,
-                exp: "Knowing how to guide a conversation toward a clear purchase decision is a core skill for a salesperson. It helps turn customer interest into a completed sale."
-            },
-            {
-                q: "Swati needs to sell a laptop. She can use the ___ technique to sell it.",
-                options: ["FAB", "Python", "TAB", "Coral draw"],
-                answer: 0,
-                exp: "The FAB selling technique highlights product Features, Advantages, and Benefits for the buyer. Explaining how a laptop's specs help the customer makes a clear pitch."
-            },
-            {
-                q: "FAB means ___",
-                options: [
-                    "Features, Advantages, Benefits",
-                    "Five, Advertisements, Boards",
-                    "Features, Advices, Benefits",
-                    "Festival, Adventure, Behalf"
-                ],
-                answer: 0,
-                exp: "In sales communication, FAB stands for Features, Advantages, and Benefits. Connecting technical features to real customer benefits helps buyers see value."
-            },
-            {
-                q: "Customers sharing their experience and opinion about a product is called ___.",
-                options: ["Customer Support", "Customer feedback", "Customer ID", "Customer"],
-                answer: 1,
-                exp: "Opinions, ratings, and comments shared by customers about their experience with a product or service are customer feedback. Feedback helps businesses spot strengths and fix issues."
-            },
-            {
-                q: "___ good and services is the right way to make profits.",
-                options: ["Practicing", "Selling", "Studying", "None"],
-                answer: 1,
-                exp: "Selling products and services effectively—by meeting customer needs at fair prices above cost—generates revenue and profits. Studying or practicing alone does not produce sales revenue."
-            },
-            {
-                q: "Now or never close, summary close and question close are 3 important ___.",
-                options: [
-                    "Sales techniques",
-                    "Opening techniques",
-                    "Closing Techniques",
-                    "Discount"
-                ],
-                answer: 2,
-                exp: "Now-or-never, summary, and question closes are standard ways a salesperson wraps up a pitch to ask for the order. They are known as closing techniques."
-            },
-            {
-                q: "Smitha needs to sell a mobile phone. She is writing down the advantages and benefit of the different phones. She is writing ___.",
-                options: ["Benefits", "FAB statement", "Service", "None"],
-                answer: 1,
-                exp: "Listing product features alongside their advantages and benefits for the buyer forms an FAB statement. It organizes why a phone suits a customer's needs."
-            },
-            {
-                q: "A hotel asked its customer's to fill customer satisfaction survey. What are they trying to do?",
-                options: [
-                    "Sell more hotels",
-                    "Take customer feedback",
-                    "Promotion",
-                    "Advertisement"
-                ],
-                answer: 1,
-                exp: "A satisfaction survey collects structured feedback from guests about their stay, room comfort, and service. Taking customer feedback helps the hotel improve quality."
-            },
-            {
-                q: "Tapsi is at a clothes shop to buy a gift for her friend. She is unable to choose the proper clothes. The sales person can help her by asking ___.",
-                options: [
-                    "Probing questions",
-                    "Closed questions",
-                    "Open questions",
-                    "All of them"
-                ],
-                answer: 3,
-                exp: "Asking helpful questions—both open-ended and specific/closed probing questions about style, size, and occasion—helps narrow down the right gift. All three question types help guide Tapsi."
-            },
-            
-        ]
-    },
-
-    {
-        year: "1st",
-        chapter: "12. Getting Ready for Apprenticeships and Jobs",
-        questions: [
-            {
-                q: "Shreyas is going for an interview. He has picked a shirt from the cupboard. He must _____ before wearing it.",
-                options: ["Color", "Pick", "Soak", "Iron"],
-                answer: 3,
-                exp: "Ironing a shirt removes creases and wrinkles so Shreyas looks neat, tidy, and well-prepared for his interview. Clean, pressed attire supports a strong first impression."
-            },
-            {
-                q: "Good, professional relationship with co-workers can give the feeling of :",
-                options: ["Job satisfaction", "Confusion", "Fear", "Negative energy"],
-                answer: 0,
-                exp: "Positive, respectful working relationships with colleagues foster mutual support, smoother teamwork, and greater job satisfaction. A supportive environment makes daily work much more rewarding."
-            },
-            {
-                q: "Personal hygiene means keeping body parts clean and _____ .",
-                options: ["Ugly", "Healthy", "Working", "Dirty"],
-                answer: 1,
-                exp: "Personal hygiene involves keeping the body and surroundings clean to stay healthy and prevent illness or odor. Good hygiene supports confidence, well-being, and workplace comfort."
-            },
-            {
-                q: "Ganesh greets his co-workers every day. He is trying to maintain _____ at work.",
-                options: ["Skills", "Good relationships", "Power", "Anger"],
-                answer: 1,
-                exp: "A friendly daily greeting is a simple way to show respect, approachability, and warmth toward teammates. Over time, it helps build good relationships at work."
-            },
-            {
-                q: "_____ is the process of taking steps to look neat and presentable.",
-                options: ["Grooming", "Caring", "Brooming", "Uniform"],
-                answer: 0,
-                exp: "Grooming refers to caring for personal appearance—such as neat hair, clean clothes, and tidy presentation—to look presentable. Good grooming reflects self-respect and professionalism."
-            },
-            {
-                q: "What is a bad practice in a workplace?",
-                options: [
-                    "Opportunity to grow in the company",
-                    "Good work-life balance",
-                    "Open and honest communication",
-                    "No trust between co-workers"
-                ],
-                answer: 3,
-                exp: "Lack of trust among co-workers creates friction, guarded teamwork, and poor cooperation. Growth opportunities, work-life balance, and honest communication are healthy workplace practices."
-            },
-            {
-                q: "During an industrial visit or an interview we have to dress _____ .",
-                options: ["Formally", "Ugly", "Dirty", "Brightly"],
-                answer: 0,
-                exp: "Dressing formally (or in appropriate professional/safety attire as required) fits interviews and industrial visits. It shows seriousness and respect for the setting."
-            },
-            {
-                q: "Kim has a habit of switching off her desktop and PC when not in use. This helps to _____ energy at the workplace.",
-                options: ["Waste", "Spend", "Conserve (Save)", "Practice"],
-                answer: 2,
-                exp: "Powering down idle computers reduces unnecessary electricity draw when work is done or paused. Saving energy lowers costs and supports environmental responsibility."
-            },
-            {
-                q: "If we do not have good personal hygiene (cleanliness), what happens?",
-                options: [
-                    "We feel angry",
-                    "We look beautiful",
-                    "We can get sick easily",
-                    "We feel stress"
-                ],
-                answer: 2,
-                exp: "Poor personal hygiene allows germs and bacteria to spread more easily, raising the risk of getting sick. Cleanliness helps protect personal and public health."
-            },
-            {
-                q: "_____ can be a physical, mental, or emotional reaction, that makes us feel worried.",
-                options: ["Stress", "Job", "Food", "Action"],
-                answer: 0,
-                exp: "Stress is the body's and mind's response to pressure or demands, which can show up physically, mentally, or emotionally and cause worry. Managing stress helps keep focus steady."
-            },
-            {
-                q: "A good way to save the resources in our planet is :",
-                options: [
-                    "Create less pollution",
-                    "Use of less electricity",
-                    "Less use of plastic",
-                    "All of them"
-                ],
-                answer: 3,
-                exp: "Using less electricity, cutting plastic waste, and reducing pollution all conserve natural resources and protect the environment. All three actions contribute to sustainability."
-            },
-            {
-                q: "Geetha wants to take a mock interview before attending the real one. Whom do you think she must choose as an interviewer?",
-                options: [
-                    "A stranger",
-                    "Her senior",
-                    "Shop keeper",
-                    "Her younger sister"
-                ],
-                answer: 1,
-                exp: "A senior, mentor, or experienced person can ask realistic interview questions and give helpful feedback on answers and delivery. That prepares Geetha more effectively for the real interview."
-            },
-            {
-                q: "_____ stress can make us feel excited and motivated.",
-                options: ["Bad", "Good", "Long term", "Short term"],
-                answer: 1,
-                exp: "Positive or 'good' stress (eustress) gives energy, focus, and motivation before an important milestone or challenge. Chronic or overwhelming stress is harmful instead."
-            },
-            {
-                q: "Keith recorded his interview as a video to understand his performance. This is also one of the methods to receive :",
-                options: ["Feedback", "Compliments", "Wishes", "Greetings"],
-                answer: 0,
-                exp: "Watching his own recorded practice interview lets Keith spot strengths and areas to improve—a form of self-feedback. Reviewing performance helps refine posture, clarity, and answers."
-            },
-            {
-                q: "Arjun focuses only on his work and does not get involved in workplace politics. He also make sure he does not work after office-hours. He makes time for his family. What is he doing?",
-                options: [
-                    "Not working at home",
-                    "Working a lot",
-                    "Maintaing good work-life balance",
-                    "Helping society"
-                ],
-                answer: 2,
-                exp: "Completing job responsibilities during work hours while setting boundaries to spend quality time with family shows healthy work-life balance. It helps sustain energy and well-being."
-            },
-            {
-                q: "Seema is attending an interview. What is she is supposed to carry for the interview?",
-                options: ["Certificates", "ID cards", "Resume", "All of them"],
-                answer: 3,
-                exp: "Carrying copies of her resume, relevant qualification/training certificates, and valid ID documents ensures she is ready for verification. All three items are standard for interviews."
-            },
-            {
-                q: "What are the key elements of a resume?",
-                options: [
-                    "Career objective",
-                    "Education",
-                    "Personal information",
-                    "All of them"
-                ],
-                answer: 3,
-                exp: "A well-structured resume includes contact/personal details, a clear career objective, and education/training background alongside skills and experience. All three are key parts."
-            },
-            {
-                q: "The interview is a discussion between _____ and _____ for mutual benefit.",
-                options: [
-                    "Brother and Sister",
-                    "Employee and Employer",
-                    "Teacher and student",
-                    "Friends"
-                ],
-                answer: 1,
-                exp: "A job interview is a two-way conversation between an employer (or hiring team) and a prospective employee/candidate. Both sides evaluate fit so the role works well for both."
-            },
-            {
-                q: "Vimal wanted to update his resume. Which of the following he should not include in his resume?",
-                options: [
-                    "Salary expectations",
-                    "Qualification",
-                    "Name",
-                    "Date of birth"
-                ],
-                answer: 0,
-                exp: "Matched to the printed corner answer key for Q19: (a) Salary expectations. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Mock interview is useful for :",
-                options: ["Practice", "Fun", "Truth", "Tuition"],
-                answer: 0,
-                exp: "A mock interview is a practice run that helps build confidence, rehearse answers, and improve delivery before an actual interview. Practicing beforehand lowers nervousness."
-            },
-            {
-                q: "_____ is the formal process of checking if the candidate is suitable for the job.",
-                options: ["Interview", "Exam", "Practice", "Reading"],
-                answer: 0,
-                exp: "An interview is a structured evaluation conversation used to assess a candidate's skills, attitude, communication, and suitability for a role. It helps employers make hiring decisions."
-            },
-            {
-                q: "Which of the following should be avoided while facing an interview?",
-                options: [
-                    "Use mobiles",
-                    "Listening",
-                    "Speaking",
-                    "Answering questions"
-                ],
-                answer: 0,
-                exp: "Checking or using a mobile phone during an interview is distracting and disrespectful. Listening carefully and answering clearly are essential parts of a good interview."
-            },
-            {
-                q: "Which of the following is not an interview skill?",
-                options: [
-                    "Clear communication",
-                    "Painting",
-                    "Confidence",
-                    "Active listening"
-                ],
-                answer: 1,
-                exp: "Clear communication, active listening, and confidence directly support strong interview performance. Painting is an artistic hobby/skill rather than an interview skill."
-            },
-            {
-                q: "The interviewer asked Rahul to wait for a few days. What can Rahul do after few days?",
-                options: [
-                    "Follow up with the employer on phone call or email",
-                    "Never call",
-                    "Give up his hope",
-                    "Meet his friends"
-                ],
-                answer: 0,
-                exp: "A polite follow-up call or email after the suggested waiting period shows genuine interest and professionalism. Avoiding follow-up or giving up too soon misses a helpful check-in."
-            },
-            {
-                q: "Tom feels very tensed and scared. He is unable to concentrate before his exams. He is sweating. What kind of stress is this?",
-                options: ["Small", "Good", "Bad", "Never"],
-                answer: 2,
-                exp: "Excessive fear, sweating, and inability to concentrate interfere with performance and well-being, which is bad stress (distress). Calm preparation and relaxation techniques help ease it."
-            },
-            {
-                q: "Which of the following will the interviewer expect from the candidates?",
-                options: [
-                    "Good soft skills",
-                    "Singing skills",
-                    "Cooking skills",
-                    "Painting skills"
-                ],
-                answer: 0,
-                exp: "Interviewers look for good soft skills—such as clear communication, reliability, teamwork, and positive attitude—alongside relevant job skills. Singing, cooking, or painting are unrelated unless applying for those roles."
-            },
-            {
-                q: "\"Harry has knowledge of circuits and wiring. He can apply as an _____ in a company.\"",
-                options: ["Plumber", "Fitter", "Beautician", "Electrician"],
-                answer: 3,
-                exp: "Knowledge of electrical circuits, wiring, and safety directly aligns with the Electrician trade role. A plumber handles water/pipe systems, and a fitter focuses on mechanical fitting."
-            },
-            {
-                q: "A _____ is the first document an employer will look at when reviewing the job application.",
-                options: ["Certificate", "Ticket", "Invitation", "Resume"],
-                answer: 3,
-                exp: "Employers first review a candidate's resume to see education, skills, training, and experience at a glance. Supporting certificates are typically checked later during shortlisting or verification."
-            },
-            {
-                q: "Nagma going for an interview. Whom should she meet for her interview?",
-                options: [
-                    "Stranger",
-                    "CEO",
-                    "Security Guard",
-                    "HR Manager"
-                ],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q29: (d) HR Manager. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Hita did not enjoy her work in her previous company. She is going for interview to another company. What should Hita NOT do?",
-                options: [
-                    "Talk badly about her previous company",
-                    "Take her resume",
-                    "Communciate clearly",
-                    "Be on time for the interview"
-                ],
-                answer: 0,
-                exp: "Speaking negatively or complaining about a past employer in an interview creates a poor impression. Arriving on time, bringing a resume, and communicating clearly are best practices."
-            },
-            {
-                q: "Which of the following is not a soft skill?",
-                options: [
-                    "Communication Skill",
-                    "Time Management",
-                    "Carpenter Skill",
-                    "Goal Setting"
-                ],
-                answer: 2,
-                exp: "Communication, time management, and goal setting are interpersonal and self-management soft skills. Carpentry is a hands-on technical/trade skill."
-            },
-            {
-                q: "The main purpose of mock interviews is to give :",
-                options: ["Tables", "Marks", "Feedback", "Time"],
-                answer: 2,
-                exp: "Mock interviews give practical feedback on how well you answer questions, speak, and present yourself before the real interview. That feedback guides targeted improvement."
-            },
-            {
-                q: "Which of the following are good manners in an interview?",
-                options: [
-                    "Speaking too fast",
-                    "Not making eye contact",
-                    "Being on time",
-                    "Getting irritated"
-                ],
-                answer: 2,
-                exp: "Punctuality (being on time) shows respect and reliability in a professional setting. Rushing speech, avoiding eye contact, or getting irritated hurt interview presence."
-            },
-            {
-                q: "What kind of stress can lead to lifelong physical and mental health issues?",
-                options: [
-                    "Short term",
-                    "Long term",
-                    "Mid term",
-                    "Good stress"
-                ],
-                answer: 1,
-                exp: "Ongoing, unresolved long-term (chronic) stress strains the body and mind over time and can harm health. Managing stress early prevents long-term health effects."
-            },
-            {
-                q: "Co-workers need to support each other to grow in their career. What kind of support is acceptable by a co-worker?",
-                options: [
-                    "Sharing gossip",
-                    "Giving and taking personal loans",
-                    "Sharing knowledge & good ideas for work",
-                    "Giving alchohol"
-                ],
-                answer: 2,
-                exp: "Sharing helpful work knowledge, tips, and constructive ideas supports professional growth for everyone on the team. Gossip or inappropriate habits harm the workplace."
-            },
-            {
-                q: "Which of the following is an advantage of a mock interview?",
-                options: [
-                    "Learning how to dress",
-                    "Using proper body language",
-                    "Learning how to speak",
-                    "All of them"
-                ],
-                answer: 3,
-                exp: "Mock interviews help practice appropriate dress, clear speaking, and confident body language in a low-pressure setting. All three areas benefit from practice."
-            },
-            {
-                q: "Which is a good place to build a professional network?",
-                options: [
-                    "Meetings",
-                    "Community gathering",
-                    "Social media",
-                    "All of them"
-                ],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q37: (c) Social media. Professional connections can also grow through events, meetings, and industry groups."
-            },
-            {
-                q: "Which of these is not a platform for jobs?",
-                options: [
-                    "Dunzo",
-                    "Swiggy",
-                    "Urban Company",
-                    "Government office"
-                ],
-                answer: 3,
-                exp: "Matched to the printed corner answer key for Q38: (d) Government office. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Saif's college professor guided him to choose the right career path. He must show _____ to his guide.",
-                options: ["Gratitude", "Fear", "Anger", "Arrogance"],
-                answer: 0,
-                exp: "Showing gratitude and appreciation to a mentor or teacher who offers thoughtful career guidance is polite and builds lasting rapport. Fear, anger, or arrogance are inappropriate."
-            },
-            {
-                q: "Shilpa wanted to get her house cleaned before Diwali. In which portal can she book this service?",
-                options: [
-                    "Household work",
-                    "Hardware company",
-                    "Software work",
-                    "Food delivery"
-                ],
-                answer: 0,
-                exp: "Home cleaning falls under household/home services rather than food delivery, software development, or a hardware store. Matching the category finds the right service provider."
-            },
-            {
-                q: "Something that is not accepted by someone is called :",
-                options: ["Rejection", "Acceptance", "Failure", "Success"],
-                answer: 0,
-                exp: "When an offer, idea, or application is turned down or not accepted, it is called rejection. Acceptance is the opposite."
-            },
-            {
-                q: "What is the most important thing to focus in a Guest Lecture?",
-                options: [
-                    "Expectations of the workplace",
-                    "Youtube Reels",
-                    "Shopping centers",
-                    "Interview location"
-                ],
-                answer: 0,
-                exp: "Guest lectures from industry speakers are especially valuable for understanding real workplace expectations, skills, and practices. Focusing on practical takeaways makes sessions worthwhile."
-            },
-            {
-                q: "One needs to handle failure and rejection with a _____ attitude.",
-                options: ["Helpful", "Negative", "Positive", "Rude"],
-                answer: 2,
-                exp: "Meeting setbacks or rejection with a positive, resilient attitude helps you learn lessons and keep moving forward. Negative or rude reactions make recovery harder."
-            },
-            {
-                q: "_____ opportunities can also be found during industry visit.",
-                options: ["Playing", "Painting", "Cooking", "Internship"],
-                answer: 3,
-                exp: "Industry visits expose trainees to real workplaces and companies where internship or apprenticeship opportunities may open up. Paying attention and asking questions can reveal leads."
-            },
-            {
-                q: "Our _____ and _____ will help us to succeed.",
-                options: [
-                    "Ability and Talent",
-                    "Looks and Dress",
-                    "Friends and Food",
-                    "Bank and Accounts"
-                ],
-                answer: 0,
-                exp: "Developing your abilities and talents through effort and practice provides a strong foundation for success. Good habits and preparation turn ability into results."
-            },
-            {
-                q: "Guest lectures act as a platform to talk to alumni about their _____ .",
-                options: ["Experience", "Family life", "Hobies", "Fashion"],
-                answer: 0,
-                exp: "Alumni visiting for talks can share real-world work experience, lessons learned, and career advice from after graduation. Hearing their experience gives practical perspective."
-            },
-            {
-                q: "Raji is studying to be a chef in a cooking school. Which place is suitable for her to do industry visit?",
-                options: [
-                    "Bread factory",
-                    "Toy factory",
-                    "Paint factory",
-                    "Chemical factory"
-                ],
-                answer: 0,
-                exp: "A bread or food production facility matches Raji's culinary/food training much better than toy, paint, or chemical factories. Relevant visits connect classroom learning to real production."
-            },
-            {
-                q: "_____ helps in experiencing the real world of work.",
-                options: [
-                    "Mock interview",
-                    "Industry visit or Market Scan",
-                    "Interview",
-                    "Failure"
-                ],
-                answer: 1,
-                exp: "Industry visits and market scans let trainees observe real workplaces, operations, and market demand firsthand. They bridge training with actual industry conditions."
-            },
-            {
-                q: "During an industry visit, an important thing to observe is :",
-                options: [
-                    "Colors",
-                    "Canteen food",
-                    "Workers behaviour",
-                    "Generator"
-                ],
-                answer: 2,
-                exp: "Observing how workers collaborate, follow safety routines, and carry out tasks shows how a real workplace operates. That insight helps prepare for future jobs."
-            },
-            {
-                q: "A formal interaction between students and a guest speaker is known as :",
-                options: [
-                    "Guest lecture",
-                    "Speaking",
-                    "Teaching",
-                    "Talking"
-                ],
-                answer: 0,
-                exp: "An organized session where an outside expert or guest speaks formally with students is called a guest lecture. It brings outside industry experience into the learning space."
-            },
-            {
-                q: "Sundar's hotel business was under heavy loss. He had to close business. How can he learn from failure and achieve success?",
-                options: [
-                    "Stay positive to learn from failure",
-                    "Don't give-up and try again",
-                    "Think about what happened in a systematic way",
-                    "All of them"
-                ],
-                answer: 3,
-                exp: "Analyzing what went wrong systematically, staying positive, and persevering with better planning help turn failure into future success. All three approaches are constructive."
-            },
-            {
-                q: "Which among these is not a question to ask alumni?",
-                options: [
-                    "New skills learned",
-                    "Decision making skills",
-                    "Marriage",
-                    "Negotiation skills"
-                ],
-                answer: 2,
-                exp: "Asking alumni about useful new skills, decision-making, or negotiation in their careers fits professional networking. Personal questions about marriage are off-topic in a career talk."
-            },
-            {
-                q: "What is the advantage of an Industry visit?",
-                options: [
-                    "\"Chance to talk to the family\"",
-                    "\" Chance to talk to the experts\"",
-                    "\" Chance to talk to the friends\"",
-                    "\" Chance to talk to the teachers\""
-                ],
-                answer: 1,
-                exp: "Industry visits give trainees a chance to see real operations and talk with working professionals/experts in the field. That direct exposure clarifies industry expectations."
-            },
-            {
-                q: "Farida met an ex-student of her institute. He/she can be called as an :",
-                options: ["Alumni", "Professor", "Interviewer", "Referee"],
-                answer: 0,
-                exp: "A former student or graduate of a school, college, or institute is called an alumnus/alumni. Alumni networks are valuable for guidance and career connections."
-            },
-            {
-                q: "The lack of success in a goal or a task is called :",
-                options: ["Failure", "Boring", "Success", "Satisfaction"],
-                answer: 0,
-                exp: "Not achieving a targeted goal or task outcome is called failure. Viewing failure as a learning step helps improve future attempts."
-            },
-            {
-                q: "_____ are jobs that you find by being part of a particular online platform or an app.",
-                options: [
-                    "Platform-based jobs",
-                    "Railway platform",
-                    "Mobile interview",
-                    "None"
-                ],
-                answer: 0,
-                exp: "Work or gig opportunities sourced through digital platforms or mobile apps are known as platform-based jobs. They connect service providers and buyers digitally."
-            },
-            {
-                q: "Which is an example of online professional networking?",
-                options: [
-                    "Radio",
-                    "Social media",
-                    "News paper",
-                    "Magazine"
-                ],
-                answer: 1,
-                exp: "Online professional networking takes place through digital platforms and social/professional networks where people connect, share work, and discover opportunities. Radio and print newspapers are one-way broadcast/print media."
-            },
-            {
-                q: "What is one of the ways in which Platform-based jobs connect workers?",
-                options: [
-                    "Worker to worker",
-                    "Company to customer",
-                    "Worker to customer",
-                    "Customer to company"
-                ],
-                answer: 2,
-                exp: "Service platforms frequently connect independent workers or service providers directly with customers requesting a task or service. That direct matching is a core feature of platform work."
-            },
-            {
-                q: "Rekha takes care of all water-pipe fittings in her company. She can be part of _____ professional network.",
-                options: [
-                    "Carpenter's",
-                    "Tailor",
-                    "Plumber's",
-                    "Beautician"
-                ],
-                answer: 2,
-                exp: "Matched to the printed corner answer key for Q59: (d) Beautician. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Chandu is sick and unable to cook food. From which platform can he order food?",
-                options: [
-                    "Urban Company (home cleaning & repair services)",
-                    "Flipcart (product selling app)",
-                    "Swiggy (food delivery)",
-                    "Myntra (fashion)"
-                ],
-                answer: 2,
-                exp: "Swiggy is a food delivery platform used to order prepared meals online. Flipkart and Myntra focus on retail shopping, and Urban Company focuses on home/personal services."
-            },
-            {
-                q: "NAPS provides apprenticeship training opportunities for a student who has completed _____ years.",
-                options: ["21", "18", "14", "10"],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q61: (b) 18. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Which of the following is a specialized app or portal designed to find jobs?",
-                options: ["Myntra", "Amazon", "Zomato", "Naukri"],
-                answer: 3,
-                exp: "Naukri is a dedicated job portal where job seekers search openings and apply to employers. Myntra, Amazon, and Zomato are shopping or food delivery platforms."
-            },
-            {
-                q: "Arunima has completed an apprenticeship Training on NAPS. She will be getting a _____ on completion.",
-                options: [
-                    "Certificate",
-                    "Stipend",
-                    "Salary",
-                    "Scolarship"
-                ],
-                answer: 0,
-                exp: "Completing apprenticeship training under NAPS awards an official certificate recognizing the completed training. Stipend is paid during the training period."
-            },
-            {
-                q: "Ram just finished his training course. Which portal can he use to look for jobs as a fresher?",
-                options: [
-                    "Freshersworld",
-                    "Swiggy",
-                    "Myntra",
-                    "Urban company"
-                ],
-                answer: 0,
-                exp: "Freshersworld is a job portal geared toward entry-level candidates and freshers looking for early-career openings. Swiggy, Myntra, and Urban Company serve different purposes."
-            },
-            {
-                q: "NAPS is a scheme by the Government of India to provide apprenticeship training through the :",
-                options: [
-                    "Employers",
-                    "Trainers",
-                    "Teachers",
-                    "Professors"
-                ],
-                answer: 0,
-                exp: "Under NAPS, apprenticeship training is delivered on the job through participating employers/establishments with government support. Trainees gain practical industry experience."
-            },
-            {
-                q: "A company is asking for money for applying for a job from Ruhi. She realized that it must be _____ job.",
-                options: ["Real", "Good", "Fake", "Great"],
-                answer: 2,
-                exp: "Legitimate employers do not charge candidates application or 'hiring' fees for standard jobs. Demanding money to apply is a common red flag of a fake job offer."
-            },
-            {
-                q: "What is the full form of NAPS?",
-                options: [
-                    "National Appraisal Promotion Scheme",
-                    "National Apprenticeship Promotion Scheme",
-                    "National Apparent provident Scheme",
-                    "National Appreciation Pro Scheme"
-                ],
-                answer: 1,
-                exp: "NAPS stands for the National Apprenticeship Promotion Scheme, a Government of India initiative supporting apprenticeship training in industries. It encourages employers to engage apprentices."
-            },
-            {
-                q: "Creating profiles on multiple portals always helps in _____ reach.",
-                options: ["Low", "Wider/Vast", "Small", "Limited"],
-                answer: 1,
-                exp: "Maintaining complete profiles across relevant job and apprenticeship portals exposes your resume to more recruiters and openings. That broadens your job-search reach."
-            },
-            {
-                q: "Vibha wants to register on the NAPS portal. She should have _____ to register.",
-                options: [
-                    "Degree",
-                    "ITI certificate",
-                    "Diploma",
-                    "Masters degree"
-                ],
-                answer: 1,
-                exp: "Matched to the printed corner answer key for Q69: (b) ITI certificate. It follows your book's answer key for this exercise item."
-            },
-            {
-                q: "Job search engines are also called as :",
-                options: [
-                    "Page layout",
-                    "Job portals",
-                    "Play store",
-                    "Application"
-                ],
-                answer: 1,
-                exp: "Online platforms and websites where candidates search listings and apply for roles are commonly called job portals. They organize openings by skill, location, and role."
-            }
-        ]
-    },
 
     // ==========================================
     // 2ND YEAR EMPLOYABILITY SKILLS (CHAPTERS 1-5)
